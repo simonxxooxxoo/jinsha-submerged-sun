@@ -1,0 +1,1790 @@
+{
+  "source": {
+    "name": "Fish Kit by Nachat (models from Real Fishing Simulator VR)",
+    "license": "CC0-1.0",
+    "licenseFile": "licenses/fish-kit-CC0.txt",
+    "v1": "https://cda-social.github.io/fish/kit/fish-kit.zip",
+    "v2": "https://cda-social.github.io/aquarium/fish/v2/<id>.glb",
+    "note": "Geometry, _FIN/_PIV and extras.swim are unchanged from the source GLBs; the photo atlases were re-encoded to KTX2 (see ktx2).",
+    "aquariumKit": {
+      "name": "Fish Kit from Nachat's Aquarium (なちゃっと水族館)",
+      "license": "CC0-1.0",
+      "licenseFile": "licenses/fish-kit-aquarium-CC0.txt",
+      "manifest": "https://cda-social.github.io/aquarium/kit/manifest.json",
+      "note": "2048×1280 photo atlases downscaled to 1024×640 WebP (same as the v1 kit); geometry, _FIN/_PIV and extras.swim unchanged. Per-file source URL and original sha256 are recorded."
+    },
+    "ktx2": "2026-12-10: base-colour atlases re-encoded to KTX2 ETC1S (alpha kept where the fins use it) with tools/ktx2-encode-models.mjs --base etc1s. Re-running tools/build-fish-manifest.mjs or the import scripts restores WebP copies.",
+    "meshopt": "EXT_meshopt_compression. Identical vertex attributes, _FIN, _PIV, extras.swim and KTX2 atlas bytes. Checked by tools/asset-proof/fish.mjs."
+  },
+  "axes": "snout +X, back +Y, flank ±Z, metres; custom attributes _FIN (part, weight, -) and _PIV (pectoral hinge)",
+  "totalBytes": 20224888,
+  "species": [
+    {
+      "id": "katakuchi",
+      "kit": "v1",
+      "names": {
+        "ja": "カタクチイワシ",
+        "en": "Japanese anchovy",
+        "zh": "日本鳀"
+      },
+      "length": 0.13,
+      "swim": {
+        "snout": 0.065,
+        "length": 0.13,
+        "lambda": 1,
+        "freq": 3,
+        "amp": 0.72,
+        "env": [
+          0.015,
+          -0.07,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "katakuchi.glb",
+        "bytes": 222632,
+        "sha256": "1679adc51a144a5207f0359c138bf84d5d37bf521ecfcb8c5507c81984766965",
+        "triangles": 4926,
+        "vertices": 2526
+      },
+      "lo": {
+        "file": "katakuchi_lo.glb",
+        "bytes": 173652,
+        "sha256": "af7a50181630b93904b308322382fed87b2ab4ff212f7f5b6f4faed62a015a2d",
+        "triangles": 688,
+        "vertices": 385
+      }
+    },
+    {
+      "id": "maiwashi",
+      "kit": "v2",
+      "names": {
+        "ja": "マイワシ",
+        "en": "Japanese sardine",
+        "zh": "远东拟沙丁鱼"
+      },
+      "length": 0.2,
+      "swim": {
+        "snout": 0.1,
+        "length": 0.2,
+        "lambda": 1,
+        "freq": 3,
+        "amp": 0.72,
+        "env": [
+          0.015,
+          -0.07,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "maiwashi.glb",
+        "bytes": 512112,
+        "sha256": "3482304505cac8b2e762cccf6f2bb7a9927081a04fcffacac78c91f157bfac17",
+        "triangles": 4890,
+        "vertices": 2516
+      },
+      "lo": {
+        "file": "maiwashi_lo.glb",
+        "bytes": 463104,
+        "sha256": "2a9d9d406220e5fda1d616131dea2d449e14c5340ced6b35b43656ced524557d",
+        "triangles": 666,
+        "vertices": 375
+      }
+    },
+    {
+      "id": "aji",
+      "kit": "v1",
+      "names": {
+        "ja": "アジ",
+        "en": "Horse mackerel",
+        "zh": "竹荚鱼"
+      },
+      "length": 0.25,
+      "swim": {
+        "snout": 0.12499999999999999,
+        "length": 0.25,
+        "lambda": 1,
+        "freq": 2.4,
+        "amp": 0.75,
+        "env": [
+          0.015,
+          -0.07,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "aji.glb",
+        "bytes": 223304,
+        "sha256": "fc18ef22808c3b73c2e41faeea1440a840017060aaae07fa77a6dba1b3f3e1cb",
+        "triangles": 5068,
+        "vertices": 2622
+      },
+      "lo": {
+        "file": "aji_lo.glb",
+        "bytes": 172192,
+        "sha256": "d214dc765929a8488ac58ea2e4fc186a2235a22691dfe4eb3534878cf7ee10d2",
+        "triangles": 706,
+        "vertices": 400
+      }
+    },
+    {
+      "id": "saba",
+      "kit": "v1",
+      "names": {
+        "ja": "サバ",
+        "en": "Chub mackerel",
+        "zh": "鲐鱼"
+      },
+      "length": 0.35,
+      "swim": {
+        "snout": 0.175,
+        "length": 0.35,
+        "lambda": 1,
+        "freq": 2.2,
+        "amp": 0.72,
+        "env": [
+          0.01,
+          -0.06,
+          0.15
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "saba.glb",
+        "bytes": 225548,
+        "sha256": "a58b5dffe81555b1b8c0a3474cf7e17b63200668241b0ef767298fe57e8b44b9",
+        "triangles": 4926,
+        "vertices": 2518
+      },
+      "lo": {
+        "file": "saba_lo.glb",
+        "bytes": 176440,
+        "sha256": "f8e707851fb795b1d3816d440177e4dbe4f2f08cf647b669658e2d9403558b4d",
+        "triangles": 688,
+        "vertices": 385
+      }
+    },
+    {
+      "id": "kamasu",
+      "kit": "v1",
+      "names": {
+        "ja": "カマス",
+        "en": "Barracuda",
+        "zh": "魣"
+      },
+      "length": 0.35,
+      "swim": {
+        "snout": 0.175,
+        "length": 0.35,
+        "lambda": 1,
+        "freq": 2,
+        "amp": 0.7,
+        "env": [
+          0.015,
+          -0.07,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "kamasu.glb",
+        "bytes": 214384,
+        "sha256": "279cfc23ae1c61c8f555597453608fe07368a5ed0fde1f9a24b92b00aa12cf71",
+        "triangles": 4922,
+        "vertices": 2514
+      },
+      "lo": {
+        "file": "kamasu_lo.glb",
+        "bytes": 165368,
+        "sha256": "9ecb595db7fae9cfbbcf0ae975f547a634c3be494833622be5b027c2c01ff244",
+        "triangles": 688,
+        "vertices": 385
+      }
+    },
+    {
+      "id": "katsuo",
+      "kit": "v2",
+      "names": {
+        "ja": "カツオ",
+        "en": "Skipjack tuna",
+        "zh": "鲣鱼"
+      },
+      "length": 0.5,
+      "swim": {
+        "snout": 0.25,
+        "length": 0.5,
+        "lambda": 1.2,
+        "freq": 1.6,
+        "amp": 0.6,
+        "env": [
+          0.005,
+          -0.04,
+          0.14
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "katsuo.glb",
+        "bytes": 492588,
+        "sha256": "d867ae122958c98109c9908522b2a2953dde88a45fd886de34b9022e7ac64198",
+        "triangles": 4926,
+        "vertices": 2556
+      },
+      "lo": {
+        "file": "katsuo_lo.glb",
+        "bytes": 443752,
+        "sha256": "3f82d567a6fe2ff2d58547a0f23454568119f03e0e0ac8ceb871f0df32ac5225",
+        "triangles": 694,
+        "vertices": 406
+      }
+    },
+    {
+      "id": "sawara",
+      "kit": "v1",
+      "names": {
+        "ja": "サワラ",
+        "en": "Spanish mackerel",
+        "zh": "蓝点马鲛"
+      },
+      "length": 0.8,
+      "swim": {
+        "snout": 0.4,
+        "length": 0.8,
+        "lambda": 1.05,
+        "freq": 1.5,
+        "amp": 0.7,
+        "env": [
+          0.01,
+          -0.06,
+          0.15
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "sawara.glb",
+        "bytes": 213584,
+        "sha256": "18067bb611c34243cdd68c02d5e3819c3f86928568f9a05f4bc6b38f9b2784f1",
+        "triangles": 4932,
+        "vertices": 2522
+      },
+      "lo": {
+        "file": "sawara_lo.glb",
+        "bytes": 164332,
+        "sha256": "3e0046faefdf4dfa44869f2db7797b0185fae5a5ec2ed1cc431e695a12445585",
+        "triangles": 692,
+        "vertices": 388
+      }
+    },
+    {
+      "id": "buri",
+      "kit": "v1",
+      "names": {
+        "ja": "ブリ",
+        "en": "Yellowtail",
+        "zh": "五条鰤"
+      },
+      "length": 0.8,
+      "swim": {
+        "snout": 0.4000000000000001,
+        "length": 0.8,
+        "lambda": 1.1,
+        "freq": 1.4,
+        "amp": 0.7,
+        "env": [
+          0.01,
+          -0.06,
+          0.15
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "buri.glb",
+        "bytes": 220016,
+        "sha256": "3ab94e0a68c2fa8a89aae65afd877ebdf8b5a1afdf0843e76436eb58b9df64cf",
+        "triangles": 4980,
+        "vertices": 2559
+      },
+      "lo": {
+        "file": "buri_lo.glb",
+        "bytes": 170148,
+        "sha256": "dbdd7f927818e9d3fe26c5220aa3494e795f45547ba0271d31619b12aae50def",
+        "triangles": 692,
+        "vertices": 389
+      }
+    },
+    {
+      "id": "hiramasa",
+      "kit": "v1",
+      "names": {
+        "ja": "ヒラマサ",
+        "en": "Yellowtail kingfish",
+        "zh": "黄尾鰤"
+      },
+      "length": 0.9,
+      "swim": {
+        "snout": 0.45,
+        "length": 0.9,
+        "lambda": 1.1,
+        "freq": 1.4,
+        "amp": 0.7,
+        "env": [
+          0.01,
+          -0.06,
+          0.15
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "hiramasa.glb",
+        "bytes": 221008,
+        "sha256": "9999c89f11dd52240576e2f11fa6345d60219c9b52d7ed372f3b17bd114dbfee",
+        "triangles": 4990,
+        "vertices": 2566
+      },
+      "lo": {
+        "file": "hiramasa_lo.glb",
+        "bytes": 170780,
+        "sha256": "cad7b6fcdbaea1f4eb4dd9178bd1f6e67d231ac93049ed3992044d8204d32c30",
+        "triangles": 688,
+        "vertices": 384
+      }
+    },
+    {
+      "id": "kanpachi",
+      "kit": "v2",
+      "names": {
+        "ja": "カンパチ",
+        "en": "Greater amberjack",
+        "zh": "高体鰤"
+      },
+      "length": 0.55,
+      "swim": {
+        "snout": 0.275,
+        "length": 0.55,
+        "lambda": 1,
+        "freq": 2.4,
+        "amp": 0.72,
+        "env": [
+          0.015,
+          -0.07,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "kanpachi.glb",
+        "bytes": 507004,
+        "sha256": "91b1683b03e622dcab5b0931155d391cea1e68b0d211ca7a93ec710c3d0eb222",
+        "triangles": 4958,
+        "vertices": 2571
+      },
+      "lo": {
+        "file": "kanpachi_lo.glb",
+        "bytes": 457604,
+        "sha256": "b5d7e7831bf005f15a9bd49148457f89587541d4268b6e8c7294902cae6c72df",
+        "triangles": 684,
+        "vertices": 393
+      }
+    },
+    {
+      "id": "kihada",
+      "kit": "v1",
+      "names": {
+        "ja": "キハダ",
+        "en": "Yellowfin tuna",
+        "zh": "黄鳍金枪鱼"
+      },
+      "length": 1,
+      "swim": {
+        "snout": 0.5,
+        "length": 1,
+        "lambda": 1.2,
+        "freq": 1.6,
+        "amp": 0.6,
+        "env": [
+          0.005,
+          -0.04,
+          0.14
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "kihada.glb",
+        "bytes": 215448,
+        "sha256": "ce22a270bc3cafe7d7607a250fc90008201971c5a7801f63b4d28e50a246d922",
+        "triangles": 5088,
+        "vertices": 2653
+      },
+      "lo": {
+        "file": "kihada_lo.glb",
+        "bytes": 164568,
+        "sha256": "44fe16d8420eeabae3965c3d7657634859b9eecbab3e1c7d4099306cb82e6b7f",
+        "triangles": 732,
+        "vertices": 428
+      }
+    },
+    {
+      "id": "kuromaguro",
+      "kit": "v2",
+      "names": {
+        "ja": "クロマグロ",
+        "en": "Pacific bluefin tuna",
+        "zh": "太平洋蓝鳍金枪鱼"
+      },
+      "length": 0.9,
+      "swim": {
+        "snout": 0.45,
+        "length": 0.9,
+        "lambda": 1,
+        "freq": 2.4,
+        "amp": 0.72,
+        "env": [
+          0.015,
+          -0.07,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "kuromaguro.glb",
+        "bytes": 503384,
+        "sha256": "7e07adb276b2207e89bc8336360429fc2266b9c19c95ca200448b97bd1894509",
+        "triangles": 4884,
+        "vertices": 2517
+      },
+      "lo": {
+        "file": "kuromaguro_lo.glb",
+        "bytes": 454532,
+        "sha256": "514e43814c811077438a025c99fccd704b5cad8cfcd2231cbc6fbbf894b8e023",
+        "triangles": 678,
+        "vertices": 387
+      }
+    },
+    {
+      "id": "suzuki",
+      "kit": "v1",
+      "names": {
+        "ja": "シーバス",
+        "en": "Japanese seabass",
+        "zh": "日本真鲈"
+      },
+      "length": 0.6,
+      "swim": {
+        "snout": 0.3,
+        "length": 0.6,
+        "lambda": 0.95,
+        "freq": 1.4,
+        "amp": 0.75,
+        "env": [
+          0.02,
+          -0.08,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "suzuki.glb",
+        "bytes": 239356,
+        "sha256": "cb636f6005077570300becfb2a79883d826312894334818a9307e0215e4f7af5",
+        "triangles": 5016,
+        "vertices": 2576
+      },
+      "lo": {
+        "file": "suzuki_lo.glb",
+        "bytes": 189248,
+        "sha256": "83e8a82875b3726478a4fd3e647ae405391b85f9a4444bbb6c896d783d0df401",
+        "triangles": 688,
+        "vertices": 385
+      }
+    },
+    {
+      "id": "madai",
+      "kit": "v1",
+      "names": {
+        "ja": "マダイ",
+        "en": "Red sea bream",
+        "zh": "真鲷"
+      },
+      "length": 0.45,
+      "swim": {
+        "snout": 0.22499999999999998,
+        "length": 0.45,
+        "lambda": 0.95,
+        "freq": 1.6,
+        "amp": 0.7,
+        "env": [
+          0.02,
+          -0.08,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "madai.glb",
+        "bytes": 241084,
+        "sha256": "2810131bffa15d489a5bcff646401f06a6fe0fdf7bcfdd82fcc812e82b4bee02",
+        "triangles": 5160,
+        "vertices": 2673
+      },
+      "lo": {
+        "file": "madai_lo.glb",
+        "bytes": 189600,
+        "sha256": "ab786ee610413331a463060913ab29ab9135e13a83a4f741e98b17169a9a9e53",
+        "triangles": 722,
+        "vertices": 408
+      }
+    },
+    {
+      "id": "kurodai",
+      "kit": "v1",
+      "names": {
+        "ja": "クロダイ",
+        "en": "Black sea bream",
+        "zh": "黑鲷"
+      },
+      "length": 0.4,
+      "swim": {
+        "snout": 0.2,
+        "length": 0.4,
+        "lambda": 0.95,
+        "freq": 1.6,
+        "amp": 0.7,
+        "env": [
+          0.02,
+          -0.08,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "kurodai.glb",
+        "bytes": 241372,
+        "sha256": "6c1d4f7119d32b32acd7dc9370ae7b27335490827c37d8a616a2132b0705b837",
+        "triangles": 5240,
+        "vertices": 2721
+      },
+      "lo": {
+        "file": "kurodai_lo.glb",
+        "bytes": 188656,
+        "sha256": "f0448681f9f163e6b3c02eab61821143b9adeaf44d441bcaef353a1a23194f53",
+        "triangles": 712,
+        "vertices": 402
+      }
+    },
+    {
+      "id": "isaki",
+      "kit": "v1",
+      "names": {
+        "ja": "イサキ",
+        "en": "Chicken grunt",
+        "zh": "三线矶鲈"
+      },
+      "length": 0.35,
+      "swim": {
+        "snout": 0.175,
+        "length": 0.35,
+        "lambda": 0.95,
+        "freq": 1.8,
+        "amp": 0.75,
+        "env": [
+          0.02,
+          -0.08,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "isaki.glb",
+        "bytes": 235036,
+        "sha256": "c7d557b4c30f0b30d1aaa8f9badce36c6b4effe46988fff8370981893ae4b6d1",
+        "triangles": 5144,
+        "vertices": 2658
+      },
+      "lo": {
+        "file": "isaki_lo.glb",
+        "bytes": 183528,
+        "sha256": "23a36707816a6bd266a1b6f5b6df9ab96b0d2bfdc5752a55b2573d98c6e1f5d8",
+        "triangles": 712,
+        "vertices": 401
+      }
+    },
+    {
+      "id": "mebaru",
+      "kit": "v1",
+      "names": {
+        "ja": "メバル",
+        "en": "Rockfish",
+        "zh": "平鲉"
+      },
+      "length": 0.22,
+      "swim": {
+        "snout": 0.11,
+        "length": 0.22,
+        "lambda": 0.95,
+        "freq": 1.8,
+        "amp": 0.7,
+        "env": [
+          0.02,
+          -0.08,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "mebaru.glb",
+        "bytes": 243812,
+        "sha256": "204ecd880c808380551dddf64ee44df35cc13d2eda7179828a6e5ee990449eb3",
+        "triangles": 5228,
+        "vertices": 2706
+      },
+      "lo": {
+        "file": "mebaru_lo.glb",
+        "bytes": 191180,
+        "sha256": "52e19e7812dd3e05448a160859f0f35e49a7509a3db6c0ea0c46fd99653e3c2e",
+        "triangles": 720,
+        "vertices": 405
+      }
+    },
+    {
+      "id": "kasago",
+      "kit": "v1",
+      "names": {
+        "ja": "カサゴ",
+        "en": "Scorpionfish",
+        "zh": "褐菖鲉"
+      },
+      "length": 0.22,
+      "swim": {
+        "snout": 0.10999999999999999,
+        "length": 0.22,
+        "lambda": 0.9,
+        "freq": 1.6,
+        "amp": 0.7,
+        "env": [
+          0.02,
+          -0.08,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "kasago.glb",
+        "bytes": 254336,
+        "sha256": "ebcc96bfbbd8ca4d283a06ec8cae7153fa6d8c33e0f1f910f8015f0c0ca85296",
+        "triangles": 5420,
+        "vertices": 2812
+      },
+      "lo": {
+        "file": "kasago_lo.glb",
+        "bytes": 199772,
+        "sha256": "c33cb5ee9e22896d9ef5ab1e2a0b866fae8692c0dc0bffec1b1292a44f88b735",
+        "triangles": 738,
+        "vertices": 417
+      }
+    },
+    {
+      "id": "kue",
+      "kit": "v2",
+      "names": {
+        "ja": "クエ",
+        "en": "Longtooth grouper",
+        "zh": "褐石斑鱼"
+      },
+      "length": 0.6,
+      "swim": {
+        "snout": 0.3,
+        "length": 0.6,
+        "lambda": 0.95,
+        "freq": 1.8,
+        "amp": 0.7,
+        "env": [
+          0.02,
+          -0.08,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "kue.glb",
+        "bytes": 503028,
+        "sha256": "7e6366048bfcb8e0fd57858c4567966f72296901d37415575c56b334775b847d",
+        "triangles": 5132,
+        "vertices": 2667
+      },
+      "lo": {
+        "file": "kue_lo.glb",
+        "bytes": 451476,
+        "sha256": "e621c8014bcac5d77ec67516fb9f6b44bbe4ea2c8f226ee720ed19a2f7421edb",
+        "triangles": 702,
+        "vertices": 402
+      }
+    },
+    {
+      "id": "magochi",
+      "kit": "v1",
+      "names": {
+        "ja": "マゴチ",
+        "en": "Flathead",
+        "zh": "鲬"
+      },
+      "length": 0.45,
+      "swim": {
+        "snout": 0.225,
+        "length": 0.45,
+        "lambda": 0.85,
+        "freq": 1.3,
+        "amp": 0.65,
+        "env": [
+          0.03,
+          -0.06,
+          0.14
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "magochi.glb",
+        "bytes": 232040,
+        "sha256": "78b94d18ea6fd4f7ec6174bb222e080cab9f60678a752a714adf917a66ff3d21",
+        "triangles": 5164,
+        "vertices": 2666
+      },
+      "lo": {
+        "file": "magochi_lo.glb",
+        "bytes": 179756,
+        "sha256": "1a66a4c0ded196b0d13d7e2b04c44df52e1fc491230152f2f7086f6db260d0cb",
+        "triangles": 712,
+        "vertices": 402
+      }
+    },
+    {
+      "id": "tachiuo",
+      "kit": "v1",
+      "names": {
+        "ja": "タチウオ",
+        "en": "Cutlassfish",
+        "zh": "带鱼"
+      },
+      "length": 1,
+      "swim": {
+        "snout": 0.5,
+        "length": 1,
+        "lambda": 0.55,
+        "freq": 1.1,
+        "amp": 0.5,
+        "env": [
+          0.04,
+          0,
+          0.04
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "tachiuo.glb",
+        "bytes": 203564,
+        "sha256": "7af7405c2436c0bc2ea998041f8305436a6667102bd150969a4be26a4a6999c2",
+        "triangles": 4962,
+        "vertices": 2521
+      },
+      "lo": {
+        "file": "tachiuo_lo.glb",
+        "bytes": 154472,
+        "sha256": "be38f03b143c186325fb77ed6c05bd9ba14571036c820e614c9205f6bd424223",
+        "triangles": 674,
+        "vertices": 363
+      }
+    },
+    {
+      "id": "kibinago",
+      "kit": "aquarium-kit",
+      "names": {
+        "ja": "キビナゴ",
+        "en": "Silver-stripe round herring",
+        "zh": "日本银带鲱"
+      },
+      "length": 0.09,
+      "swim": {
+        "snout": 0.045,
+        "length": 0.09,
+        "lambda": 1,
+        "freq": 3,
+        "amp": 0.72,
+        "env": [
+          0.015,
+          -0.07,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "kibinago.glb",
+        "bytes": 213584,
+        "sha256": "6b088a0b3cb96dbeb82f643a0aa80e036f316a2442bf76f1f98d1b8fb6d54ad3",
+        "triangles": 4850,
+        "vertices": 2486,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/kibinago.glb",
+        "originalSha256": "79c3bdf853005ef5c6e466103a5e3529407aff3153ca81524ef07e6fd0f9a869",
+        "originalBytes": 378136,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      },
+      "lo": {
+        "file": "kibinago_lo.glb",
+        "bytes": 165184,
+        "sha256": "45d18d2ac387763ac5d339fdba3af6355c5212b706962149167f7fb7d9f6cce9",
+        "triangles": 666,
+        "vertices": 375,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/kibinago_lo.glb",
+        "originalSha256": "b541fe3c582571f1f17149848d56e432f532632981fb52a7f5de2b448b927cab",
+        "originalBytes": 234800,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      }
+    },
+    {
+      "id": "urumeiwashi",
+      "kit": "aquarium-kit",
+      "names": {
+        "ja": "ウルメイワシ",
+        "en": "Round herring",
+        "zh": "脂眼鲱"
+      },
+      "length": 0.22,
+      "swim": {
+        "snout": 0.11,
+        "length": 0.22,
+        "lambda": 1,
+        "freq": 3,
+        "amp": 0.72,
+        "env": [
+          0.015,
+          -0.07,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "urumeiwashi.glb",
+        "bytes": 214496,
+        "sha256": "fb0e101da17113be73ed62e8cfb1b083d666cbfe7f73e749dea1f5136878fc99",
+        "triangles": 4882,
+        "vertices": 2509,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/urumeiwashi.glb",
+        "originalSha256": "a2a123726476994cd9712a8f674224e5b72ed800b9bb7f713fb3d41f91321213",
+        "originalBytes": 373056,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      },
+      "lo": {
+        "file": "urumeiwashi_lo.glb",
+        "bytes": 165596,
+        "sha256": "7530cb9af586b84a39ecb4f1f95bc7cd35aa5770520ae441c196faf6027aa95b",
+        "triangles": 666,
+        "vertices": 375,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/urumeiwashi_lo.glb",
+        "originalSha256": "7008943069838e2cd7ea54800c61374933e0fa881073b65815c81f997a5723c4",
+        "originalBytes": 228240,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      }
+    },
+    {
+      "id": "nenbutsu",
+      "kit": "aquarium-kit",
+      "names": {
+        "ja": "ネンブツダイ",
+        "en": "Half-lined cardinalfish",
+        "zh": "半线天竺鲷"
+      },
+      "length": 0.1,
+      "swim": {
+        "snout": 0.049999999999999996,
+        "length": 0.1,
+        "lambda": 0.95,
+        "freq": 1.6,
+        "amp": 0.7,
+        "env": [
+          0.02,
+          -0.08,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "nenbutsu.glb",
+        "bytes": 237400,
+        "sha256": "efd70f2a3fd6121603e01c2f8a61c955461b67054ee148dd0955defcfbd140dc",
+        "triangles": 5126,
+        "vertices": 2672,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/nenbutsu.glb",
+        "originalSha256": "bd9e6e2e928061fdf6b674764067db663b514187c28a2238440b175159be3ff0",
+        "originalBytes": 478628,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      },
+      "lo": {
+        "file": "nenbutsu_lo.glb",
+        "bytes": 186204,
+        "sha256": "b949a62aeb7f2c06c8d65bca2a881a89c8ec71a8eeb1eacca92d1e5fd3e2bb32",
+        "triangles": 692,
+        "vertices": 397,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/nenbutsu_lo.glb",
+        "originalSha256": "5ca1d7ad8dae945830975f163eedc271313774d20b4aa5aa4521ff2cfb5ec79c",
+        "originalBytes": 324604,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      }
+    },
+    {
+      "id": "suzumedai",
+      "kit": "aquarium-kit",
+      "names": {
+        "ja": "スズメダイ",
+        "en": "Pearl-spot chromis",
+        "zh": "斑鳍光鳃鱼"
+      },
+      "length": 0.1,
+      "swim": {
+        "snout": 0.049999999999999996,
+        "length": 0.1,
+        "lambda": 0.95,
+        "freq": 1.6,
+        "amp": 0.7,
+        "env": [
+          0.02,
+          -0.08,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "suzumedai.glb",
+        "bytes": 225148,
+        "sha256": "eae0a7ec2f8ccd5fc6c4813547c564a1b3e1b109d992d15572d28352c3f3c017",
+        "triangles": 5332,
+        "vertices": 2793,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/suzumedai.glb",
+        "originalSha256": "bc2b15fc0a337dcd6ed1716fd31ef22f014b545b0c0e6a82719ae85a0458c75a",
+        "originalBytes": 446620,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      },
+      "lo": {
+        "file": "suzumedai_lo.glb",
+        "bytes": 171652,
+        "sha256": "ee2a7ccef873391d30823509152993151677c0b353784df8711988365eafa3ae",
+        "triangles": 734,
+        "vertices": 424,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/suzumedai_lo.glb",
+        "originalSha256": "b683e5dfa3afebb73a53768726f7e8c8d1511a2a3213a7dfe7613af4a9b4e0e7",
+        "originalBytes": 286352,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      }
+    },
+    {
+      "id": "kagokakidai",
+      "kit": "aquarium-kit",
+      "names": {
+        "ja": "カゴカキダイ",
+        "en": "Stripey",
+        "zh": "细刺鱼（条纹蝴蝶）"
+      },
+      "length": 0.14,
+      "swim": {
+        "snout": 0.07,
+        "length": 0.14,
+        "lambda": 0.95,
+        "freq": 1.6,
+        "amp": 0.7,
+        "env": [
+          0.02,
+          -0.08,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "kagokakidai.glb",
+        "bytes": 237940,
+        "sha256": "5df990dacd40bc9ca224ca1841aea640cf71512b84b4f734f21f5584290341cf",
+        "triangles": 5196,
+        "vertices": 2713,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/kagokakidai.glb",
+        "originalSha256": "4ec77b4d41c415473b233becbaff23f7b09a597c0e3cdd3bb0bd8dec5e0ff94d",
+        "originalBytes": 492780,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      },
+      "lo": {
+        "file": "kagokakidai_lo.glb",
+        "bytes": 186360,
+        "sha256": "78a7ee28823f86452df2fbd14d7b8e5c5ac87cc1bcdf14a6dafc30b3efaf9ea2",
+        "triangles": 716,
+        "vertices": 412,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/kagokakidai_lo.glb",
+        "originalSha256": "31491956bc9fe9f32cf0b7b63f691e64829987a3c8c037b3ffaabd8a55d966ab",
+        "originalBytes": 337028,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      }
+    },
+    {
+      "id": "isaki_young",
+      "kit": "aquarium-kit",
+      "names": {
+        "ja": "イサキ（幼魚）",
+        "en": "Grunt (juvenile)",
+        "zh": "三线矶鲈（幼鱼）"
+      },
+      "length": 0.25,
+      "swim": {
+        "snout": 0.125,
+        "length": 0.25,
+        "lambda": 0.95,
+        "freq": 1.8,
+        "amp": 0.75,
+        "env": [
+          0.02,
+          -0.08,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "isaki_young.glb",
+        "bytes": 232580,
+        "sha256": "cceae040e7c702853cfa450b16f581a1b3fc4e74522846720d4549e5620532eb",
+        "triangles": 5118,
+        "vertices": 2640,
+        "source": "https://cda-social.github.io/aquarium/fish/isaki_young.glb",
+        "originalSha256": "b00904686c325cefde1e916607421cb04f08ecddbde8f0dd915d346463bf084f",
+        "originalBytes": 331924,
+        "texture": "KTX2 ETC1S (re-encoded 2026-12-10, see source.ktx2)"
+      },
+      "lo": {
+        "file": "isaki_young_lo.glb",
+        "bytes": 181316,
+        "sha256": "8ba2b6a1994dd1d508448095c00b447b06af43917ab7581451deccec4414da80",
+        "triangles": 706,
+        "vertices": 397,
+        "source": "https://cda-social.github.io/aquarium/fish/isaki_young_lo.glb",
+        "originalSha256": "63ef772d032ac4bb0996c6b983589de93abfb4941f0a0612d6ee7dab9f84095c",
+        "originalBytes": 179824,
+        "texture": "KTX2 ETC1S (re-encoded 2026-12-10, see source.ktx2)"
+      }
+    },
+    {
+      "id": "ishidai",
+      "kit": "aquarium-kit",
+      "names": {
+        "ja": "イシダイ",
+        "en": "Barred knifejaw",
+        "zh": "条石鲷"
+      },
+      "length": 0.3,
+      "swim": {
+        "snout": 0.15,
+        "length": 0.3,
+        "lambda": 0.95,
+        "freq": 1.6,
+        "amp": 0.7,
+        "env": [
+          0.02,
+          -0.08,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "ishidai.glb",
+        "bytes": 211196,
+        "sha256": "368e5434063eb7d29e1749fd6cf1e9f6e9f3de55b33e0de8c8c87d149a0022d0",
+        "triangles": 5088,
+        "vertices": 2646,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/ishidai.glb",
+        "originalSha256": "9f989b56a9105ff468104ee3f397957b37c8ecd1469adb6a8c190259f98e685c",
+        "originalBytes": 487652,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      },
+      "lo": {
+        "file": "ishidai_lo.glb",
+        "bytes": 160456,
+        "sha256": "fa581438821c84226452232fe40ebab26fd579b46f4bf560360c53260b8da138",
+        "triangles": 684,
+        "vertices": 390,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/ishidai_lo.glb",
+        "originalSha256": "e3748a7b045a67e23d6b94aa164a2f11a1fbd05196bc4f9c95dcc29cec49d167",
+        "originalBytes": 334876,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      }
+    },
+    {
+      "id": "kuchibuto",
+      "kit": "aquarium-kit",
+      "names": {
+        "ja": "口太グレ",
+        "en": "Opaleye",
+        "zh": "黑鱾"
+      },
+      "length": 0.4,
+      "swim": {
+        "snout": 0.2,
+        "length": 0.4,
+        "lambda": 0.95,
+        "freq": 1.6,
+        "amp": 0.7,
+        "env": [
+          0.02,
+          -0.08,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "kuchibuto.glb",
+        "bytes": 232040,
+        "sha256": "15377107c6c72fa091be689927847d8f13472ce87c3de3b496c5cc9ea64fc5a6",
+        "triangles": 5168,
+        "vertices": 2669,
+        "source": "https://cda-social.github.io/aquarium/fish/kuchibuto.glb",
+        "originalSha256": "3a7485c94567340a664b31f90adf631811318ddaee564fffdcf5861ee7862814",
+        "originalBytes": 324916,
+        "texture": "KTX2 ETC1S (re-encoded 2026-12-10, see source.ktx2)"
+      },
+      "lo": {
+        "file": "kuchibuto_lo.glb",
+        "bytes": 180320,
+        "sha256": "a1fbf845d3a3b65fb3ac401232011bfe24e137d1213b1425104529664a10559c",
+        "triangles": 706,
+        "vertices": 397,
+        "source": "https://cda-social.github.io/aquarium/fish/kuchibuto_lo.glb",
+        "originalSha256": "b3d62fb36dbb91d2dd78a27804369c7542fbea013c1ce59350ab0c8c6908ea9c",
+        "originalBytes": 170892,
+        "texture": "KTX2 ETC1S (re-encoded 2026-12-10, see source.ktx2)"
+      }
+    },
+    {
+      "id": "kobudai",
+      "kit": "aquarium-kit",
+      "names": {
+        "ja": "コブダイ",
+        "en": "Asian sheepshead wrasse",
+        "zh": "金黄突额隆头鱼"
+      },
+      "length": 0.7,
+      "swim": {
+        "snout": 0.35,
+        "length": 0.7,
+        "lambda": 0.95,
+        "freq": 1.6,
+        "amp": 0.7,
+        "env": [
+          0.02,
+          -0.08,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "kobudai.glb",
+        "bytes": 244688,
+        "sha256": "6c6704f308545b75b3b96b37434952bfc4585691e9352c4b3f33903e2be8f1e5",
+        "triangles": 5130,
+        "vertices": 2669,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/kobudai.glb",
+        "originalSha256": "ee6f2bac8d99d23de08d68712aff2c864d2d808ae474cf47889240f622df6fb1",
+        "originalBytes": 569952,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      },
+      "lo": {
+        "file": "kobudai_lo.glb",
+        "bytes": 193216,
+        "sha256": "fe4d321af9a2e5c5c0c7c967c6240ba4e36c47fb433692d2044a6a844da5b798",
+        "triangles": 690,
+        "vertices": 394,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/kobudai_lo.glb",
+        "originalSha256": "1300f9890648b75baa5cbe5d32f9fd1f6054255fcf087632b44ed69a8fdaffa4",
+        "originalBytes": 415896,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      }
+    },
+    {
+      "id": "napoleon",
+      "kit": "aquarium-kit",
+      "names": {
+        "ja": "メガネモチノウオ",
+        "en": "Humphead wrasse",
+        "zh": "波纹唇鱼（苏眉）"
+      },
+      "length": 0.75,
+      "swim": {
+        "snout": 0.375,
+        "length": 0.75,
+        "lambda": 0.95,
+        "freq": 1.6,
+        "amp": 0.7,
+        "env": [
+          0.02,
+          -0.08,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "napoleon.glb",
+        "bytes": 236668,
+        "sha256": "82ddef7e125f04b55da38008f73319e2a5f15aa7439460ba734d89f02312a413",
+        "triangles": 5156,
+        "vertices": 2687,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/napoleon.glb",
+        "originalSha256": "6f091f279ecbe853f97d2b644e599cae749a4dd89e7925f7687d5103e3176a80",
+        "originalBytes": 485156,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      },
+      "lo": {
+        "file": "napoleon_lo.glb",
+        "bytes": 184984,
+        "sha256": "9c23b28fa879b326e9552fc7573e21236450f597a7fda082cbbcca1158abb2e4",
+        "triangles": 694,
+        "vertices": 398,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/napoleon_lo.glb",
+        "originalSha256": "b09ac3b7c986ca0463d452fe0b88b3a248bd6c06aee0564bb049c286b986fbdf",
+        "originalBytes": 330184,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      }
+    },
+    {
+      "id": "tsubameuo",
+      "kit": "aquarium-kit",
+      "names": {
+        "ja": "ナンヨウツバメウオ",
+        "en": "Longfin batfish",
+        "zh": "尖翅燕鱼"
+      },
+      "length": 0.4,
+      "swim": {
+        "snout": 0.2,
+        "length": 0.4,
+        "lambda": 0.95,
+        "freq": 1.6,
+        "amp": 0.7,
+        "env": [
+          0.02,
+          -0.08,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "tsubameuo.glb",
+        "bytes": 233508,
+        "sha256": "f40b513d0adba8fe73d9e1a5b18fcdc28c6ba16c5302f3428f2b1366692b0604",
+        "triangles": 6140,
+        "vertices": 3270,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/tsubameuo.glb",
+        "originalSha256": "eb7d0b2baf67a2c38f109f5b69ba84bc4ebeda7b4e4e928ed43ce845ba84fa1b",
+        "originalBytes": 515008,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      },
+      "lo": {
+        "file": "tsubameuo_lo.glb",
+        "bytes": 170144,
+        "sha256": "bceeeb36547e1507c083bb93de4039f3773641dafef121505dd79b1b8063c38c",
+        "triangles": 782,
+        "vertices": 457,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/tsubameuo_lo.glb",
+        "originalSha256": "afb0b0abc663206032d2a0ccc056c08d2e80bce6d897b79df65b3ebf42ba241f",
+        "originalBytes": 325316,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      }
+    },
+    {
+      "id": "minokasago",
+      "kit": "aquarium-kit",
+      "names": {
+        "ja": "ミノカサゴ",
+        "en": "Lionfish",
+        "zh": "蓑鲉（狮子鱼）"
+      },
+      "length": 0.3,
+      "swim": {
+        "snout": 0.15,
+        "length": 0.3,
+        "lambda": 0.95,
+        "freq": 1.8,
+        "amp": 0.7,
+        "env": [
+          0.02,
+          -0.08,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "minokasago.glb",
+        "bytes": 258600,
+        "sha256": "f52d36108657ead445cb472a012ca8c454fffaf2444bb230709931224ced4348",
+        "triangles": 6458,
+        "vertices": 3440,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/minokasago.glb",
+        "originalSha256": "845345768e0a7b1124395983bd1d6849a205b099c4dd0e273dd5acb27e245551",
+        "originalBytes": 587428,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      },
+      "lo": {
+        "file": "minokasago_lo.glb",
+        "bytes": 190876,
+        "sha256": "7113a98db9fb507b433644c2afb4ec28571337d08081d8e3d82177ed755ea30c",
+        "triangles": 822,
+        "vertices": 474,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/minokasago_lo.glb",
+        "originalSha256": "b8bff3a06cfc4caf4cdb1599a80bcf33cb466d8d3f147078a06a51c352ffb628",
+        "originalBytes": 387500,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      }
+    },
+    {
+      "id": "matoudai",
+      "kit": "aquarium-kit",
+      "names": {
+        "ja": "マトウダイ",
+        "en": "John Dory",
+        "zh": "远东海鲂"
+      },
+      "length": 0.35,
+      "swim": {
+        "snout": 0.175,
+        "length": 0.35,
+        "lambda": 0.95,
+        "freq": 1.8,
+        "amp": 0.7,
+        "env": [
+          0.02,
+          -0.08,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "matoudai.glb",
+        "bytes": 230940,
+        "sha256": "89c451af1d17d59de58cfa4e0f12e164bebcc8a83e4a97cf22aa229a0f070ae4",
+        "triangles": 5894,
+        "vertices": 3142,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/matoudai.glb",
+        "originalSha256": "57ad2d2a6889d4702b30efc40853435d345cbff72e04796052feccec3a0ccb53",
+        "originalBytes": 522908,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      },
+      "lo": {
+        "file": "matoudai_lo.glb",
+        "bytes": 169320,
+        "sha256": "bef8b12946102aef08fcc52533375a20691d1bdfbff1abef8c94c1d7f602076a",
+        "triangles": 698,
+        "vertices": 399,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/matoudai_lo.glb",
+        "originalSha256": "9ecf16626a64e6f7da6608aa7ea9a87354bbedb5dc7b94dde7453b0c28aa919e",
+        "originalBytes": 338104,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      }
+    },
+    {
+      "id": "kinmedai",
+      "kit": "aquarium-kit",
+      "names": {
+        "ja": "キンメダイ",
+        "en": "Splendid alfonsino",
+        "zh": "红金眼鲷"
+      },
+      "length": 0.35,
+      "swim": {
+        "snout": 0.175,
+        "length": 0.35,
+        "lambda": 0.95,
+        "freq": 1.8,
+        "amp": 0.7,
+        "env": [
+          0.02,
+          -0.08,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "kinmedai.glb",
+        "bytes": 238404,
+        "sha256": "4f7eee6da96f277a973777bcaa5231e39d35626d5f6cd3aee96030486f2eb617",
+        "triangles": 5112,
+        "vertices": 2665,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/kinmedai.glb",
+        "originalSha256": "b5c710daf625f7ea6abcc91e966b2cb0008134076c556bfa7c3ba803b0a8ed3d",
+        "originalBytes": 526516,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      },
+      "lo": {
+        "file": "kinmedai_lo.glb",
+        "bytes": 187180,
+        "sha256": "2f3dc00bc2969813b74044fb0f04653df94f2f8b437f39190c318fae4b47ffd8",
+        "triangles": 698,
+        "vertices": 399,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/kinmedai_lo.glb",
+        "originalSha256": "9c7aaab26f5ccae3943f4074afa4d0f6c9dd8cceca49baaae812699355666231",
+        "originalBytes": 373120,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      }
+    },
+    {
+      "id": "houbou",
+      "kit": "aquarium-kit",
+      "names": {
+        "ja": "ホウボウ",
+        "en": "Red gurnard",
+        "zh": "绿鳍鱼"
+      },
+      "length": 0.35,
+      "swim": {
+        "snout": 0.175,
+        "length": 0.35,
+        "lambda": 0.9,
+        "freq": 2,
+        "amp": 0.7,
+        "env": [
+          0.02,
+          -0.07,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "houbou.glb",
+        "bytes": 256996,
+        "sha256": "9675fb7fbaaa616f89466719601a9f5e86d929909714be13f9b1d29a4cac9a0c",
+        "triangles": 5370,
+        "vertices": 2809,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/houbou.glb",
+        "originalSha256": "8c2284b8b07e3ddee4628a2cf40d8d6e2e39928e594e6926d859e20fd04d571c",
+        "originalBytes": 539560,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      },
+      "lo": {
+        "file": "houbou_lo.glb",
+        "bytes": 202696,
+        "sha256": "d4f5b966f6ab0589cfe4ed4b287fa7a9a8bda20acb5e0cd936d0d08ea845009d",
+        "triangles": 732,
+        "vertices": 424,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/houbou_lo.glb",
+        "originalSha256": "ee11c5c111d5b2e68b5aadb55d6e0b8224710ea7ba30b9db6cee1949adc7739d",
+        "originalBytes": 378152,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      }
+    },
+    {
+      "id": "hirame",
+      "kit": "aquarium-kit",
+      "names": {
+        "ja": "ヒラメ",
+        "en": "Japanese flounder",
+        "zh": "牙鲆"
+      },
+      "length": 0.55,
+      "swim": {
+        "snout": 0.275,
+        "length": 0.55,
+        "lambda": 0.75,
+        "freq": 1,
+        "amp": 0.55,
+        "env": [
+          0.025,
+          -0.03,
+          0.105
+        ],
+        "flat": true
+      },
+      "hi": {
+        "file": "hirame.glb",
+        "bytes": 215304,
+        "sha256": "15b31e4e92000e4529b6a0b8025387dabf0b69a707625f3549d93efa10fe265f",
+        "triangles": 5698,
+        "vertices": 3012,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/hirame.glb",
+        "originalSha256": "214bddded0fc2fdd4b9f605feb56bf809ae824c1172f35d3d996df37154b4a08",
+        "originalBytes": 538716,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      },
+      "lo": {
+        "file": "hirame_lo.glb",
+        "bytes": 155852,
+        "sha256": "54e717f78212478d3f9d0dc2351ea1be97b243023d51116b63b6caf9bdd7808e",
+        "triangles": 676,
+        "vertices": 379,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/hirame_lo.glb",
+        "originalSha256": "bf5482407539256b8496c5e3cd392c3c23cfda414c15d912f2c4be3695e9ba03",
+        "originalBytes": 361116,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      }
+    },
+    {
+      "id": "chinanago",
+      "kit": "aquarium-kit",
+      "names": {
+        "ja": "チンアナゴ",
+        "en": "Spotted garden eel",
+        "zh": "哈氏异康吉鳗（花园鳗）"
+      },
+      "length": 0.35,
+      "swim": {
+        "snout": 0.175,
+        "length": 0.35,
+        "lambda": 0.62,
+        "freq": 1,
+        "amp": 0.9,
+        "env": [
+          0.05,
+          -0.01,
+          0.075
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "chinanago.glb",
+        "bytes": 270832,
+        "sha256": "fd29507d840cd444f9b34d35f8ec319c61950447a4c75aa4b8f337fbbe88a1c6",
+        "triangles": 11622,
+        "vertices": 5922,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/chinanago.glb",
+        "originalSha256": "746a2d74b26c1491afed6078a8891601438cbcc3678be80aa705c2f4f2d8d8d9",
+        "originalBytes": 545192,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      },
+      "lo": {
+        "file": "chinanago_lo.glb",
+        "bytes": 137256,
+        "sha256": "71d486568d4d07ce518e49051b4413425c680249164db530042f63ba018e0ef5",
+        "triangles": 1426,
+        "vertices": 776,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/chinanago_lo.glb",
+        "originalSha256": "ba4ae4b7d5e5b595227263eef6cd5ec39c731e508a44ee86e1b1dee8b176e17d",
+        "originalBytes": 195824,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      }
+    },
+    {
+      "id": "bora",
+      "kit": "aquarium-kit",
+      "names": {
+        "ja": "ボラ",
+        "en": "Flathead grey mullet",
+        "zh": "鲻鱼"
+      },
+      "length": 0.45,
+      "swim": {
+        "snout": 0.22500000000000003,
+        "length": 0.45,
+        "lambda": 1,
+        "freq": 2.4,
+        "amp": 0.72,
+        "env": [
+          0.015,
+          -0.07,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "bora.glb",
+        "bytes": 208348,
+        "sha256": "07583ef1f7b212d9c27da03f81b7c0b4ba23ccd503ac06aa3e83f0f952020471",
+        "triangles": 4938,
+        "vertices": 2550,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/bora.glb",
+        "originalSha256": "4976991b34885610f4ef1c94e9cdcf410395a43c6b8243eb6af689ead3f81028",
+        "originalBytes": 381240,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      },
+      "lo": {
+        "file": "bora_lo.glb",
+        "bytes": 158820,
+        "sha256": "e683f308abca03c745f5c5bc366c0c3fa871631a29c1ab6cc4a87caed5027d50",
+        "triangles": 678,
+        "vertices": 387,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/bora_lo.glb",
+        "originalSha256": "2a30bcabeb1ac5458c066283814355fab17cea21335c8577a525862c2d3645c6",
+        "originalBytes": 234536,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      }
+    },
+    {
+      "id": "shimaaji",
+      "kit": "aquarium-kit",
+      "names": {
+        "ja": "シマアジ",
+        "en": "White trevally",
+        "zh": "黄带拟鲹"
+      },
+      "length": 0.4,
+      "swim": {
+        "snout": 0.2,
+        "length": 0.4,
+        "lambda": 1,
+        "freq": 2.4,
+        "amp": 0.72,
+        "env": [
+          0.015,
+          -0.07,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "shimaaji.glb",
+        "bytes": 236448,
+        "sha256": "8bbda599fe1f7e8fa980e9e23b27d74dd23be5bc16bfeeb2d73622b6faf554c0",
+        "triangles": 5054,
+        "vertices": 2639,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/shimaaji.glb",
+        "originalSha256": "3af2e266e0588d9268076ab90cc56d99b16fcf4a4848816b998f6101a70f2087",
+        "originalBytes": 497272,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      },
+      "lo": {
+        "file": "shimaaji_lo.glb",
+        "bytes": 185976,
+        "sha256": "32f08810a3c344b8eb6e6b47c5556b9c09f22b4a1908e4e5f8ba4c2ea7db1e01",
+        "triangles": 702,
+        "vertices": 410,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/shimaaji_lo.glb",
+        "originalSha256": "38c168c1343106792e13c09d056bffb534c72643e89e17b548be6199e65a862a",
+        "originalBytes": 346320,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      }
+    },
+    {
+      "id": "harisenbon",
+      "kit": "aquarium-kit",
+      "names": {
+        "ja": "ハリセンボン",
+        "en": "Long-spine porcupinefish",
+        "zh": "六斑二齿鲀"
+      },
+      "length": 0.25,
+      "swim": {
+        "snout": 0.125,
+        "length": 0.25,
+        "lambda": 0.95,
+        "freq": 1.6,
+        "amp": 0.7,
+        "env": [
+          0.02,
+          -0.08,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "harisenbon.glb",
+        "bytes": 231508,
+        "sha256": "974d61980efb753e24f2edeeedcabe40206294b69c8f7ebfac804ca271c47218",
+        "triangles": 5020,
+        "vertices": 2590,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/harisenbon.glb",
+        "originalSha256": "00388fe1268c21b9cc747f26363e063ca9f432bd33844285e9598d50b2049e83",
+        "originalBytes": 463648,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      },
+      "lo": {
+        "file": "harisenbon_lo.glb",
+        "bytes": 180912,
+        "sha256": "6d79461f249683ff2de7f77b86df4588227d6dbd549bc79e91c76a6ba0dd4fc9",
+        "triangles": 666,
+        "vertices": 372,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/harisenbon_lo.glb",
+        "originalSha256": "9285f8ca0e2a76ccf1d327d8ef6c6d837910f428dbe244885f92031396fdd0aa",
+        "originalBytes": 313300,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      }
+    },
+    {
+      "id": "umazurahagi",
+      "kit": "aquarium-kit",
+      "names": {
+        "ja": "ウマヅラハギ",
+        "en": "Black scraper",
+        "zh": "绿鳍马面鲀"
+      },
+      "length": 0.28,
+      "swim": {
+        "snout": 0.14,
+        "length": 0.28,
+        "lambda": 0.95,
+        "freq": 1.6,
+        "amp": 0.7,
+        "env": [
+          0.02,
+          -0.08,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "umazurahagi.glb",
+        "bytes": 205328,
+        "sha256": "db9e4134ec7e2704e1ed59ba00e2135a03fc511e8b31977086e1f9afb3087bc3",
+        "triangles": 5000,
+        "vertices": 2587,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/umazurahagi.glb",
+        "originalSha256": "e82e70354160c93a86076f018e12adb66eb6f88dc9430e4bf09e76671d9d9e4a",
+        "originalBytes": 420200,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      },
+      "lo": {
+        "file": "umazurahagi_lo.glb",
+        "bytes": 155632,
+        "sha256": "0f00c43e92987d92583ee19a6eb2e06bd8944e06a93d86f68dc9b4d2a4bdbcf5",
+        "triangles": 676,
+        "vertices": 383,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/umazurahagi_lo.glb",
+        "originalSha256": "3c961625f4ef3b9f57672dcb68b2d2adf8794621dc8182e00a7988d2ce3c1a90",
+        "originalBytes": 270820,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      }
+    },
+    {
+      "id": "mahata",
+      "kit": "aquarium-kit",
+      "names": {
+        "ja": "マハタ",
+        "en": "Sevenband grouper",
+        "zh": "七带石斑鱼"
+      },
+      "length": 0.5,
+      "swim": {
+        "snout": 0.24999999999999997,
+        "length": 0.5,
+        "lambda": 0.95,
+        "freq": 1.8,
+        "amp": 0.7,
+        "env": [
+          0.02,
+          -0.08,
+          0.16
+        ],
+        "flat": false
+      },
+      "hi": {
+        "file": "mahata.glb",
+        "bytes": 232872,
+        "sha256": "b8c9d91fc8d4885759c5f7a1e4d92fb0e7ef5b6bb9ac0d123ebbe242f19f4e7d",
+        "triangles": 5144,
+        "vertices": 2676,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/mahata.glb",
+        "originalSha256": "df9616fe7adeef0f349c1e1aa25d2a3c113094e41f9bc14314be0f508b3bce9c",
+        "originalBytes": 455012,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      },
+      "lo": {
+        "file": "mahata_lo.glb",
+        "bytes": 181308,
+        "sha256": "fe08be5c71d298d400c455627e54b832962f34505879157cf21296aa2199c491",
+        "triangles": 692,
+        "vertices": 396,
+        "source": "https://cda-social.github.io/aquarium/fish/v2/mahata_lo.glb",
+        "originalSha256": "8098fd33c0875e7dc4567fc20e742a27bca7dd39e51a3998952dc07d63e180bb",
+        "originalBytes": 300604,
+        "texture": "2048x1280 → 1024x640 WebP q88"
+      }
+    }
+  ]
+}

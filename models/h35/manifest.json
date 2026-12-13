@@ -1,0 +1,5875 @@
+{
+  "generator": "Tripo H3.5 (hd v3.5-20261108)",
+  "assets": {
+    "mask-zongmu": {
+      "label": "青铜纵目面具",
+      "tier": "hero",
+      "replaces": "jinsha/mask-b.glb",
+      "lods": [
+        {
+          "file": "mask-zongmu.glb",
+          "triangles": 599998,
+          "bytes": 14514832,
+          "sha256": "f0558e33404545d4ea676147287e0a728c729303f18f6221c5cac17440954d97",
+          "bounds": {
+            "min": [
+              -19210,
+              -16766,
+              -32767
+            ],
+            "max": [
+              19210,
+              16766,
+              32767
+            ],
+            "size": [
+              38420,
+              33532,
+              65534
+            ]
+          },
+          "textureBytes": 22369621,
+          "baseTextureBytes": 22369621,
+          "textureFormat": "ktx2:uastc-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "mask-zongmu-lod1.glb",
+          "triangles": 120000,
+          "bytes": 3359984,
+          "sha256": "9fbec825ccf1d2c8c7eb58b7ad9ce3ab4ee8005b84220bb0d5b55a831a5605c2",
+          "bounds": {
+            "min": [
+              -19206,
+              -16758,
+              -32767
+            ],
+            "max": [
+              19206,
+              16758,
+              32767
+            ],
+            "size": [
+              38412,
+              33516,
+              65534
+            ]
+          },
+          "textureBytes": 12582911,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        },
+        {
+          "file": "mask-zongmu-lod2.glb",
+          "triangles": 19996,
+          "bytes": 920448,
+          "sha256": "e7d605629264b30665afdc559b228286f34536d4ca3b9bf4eb2abe0a4ff2717e",
+          "bounds": {
+            "min": [
+              -19214,
+              -16770,
+              -32767
+            ],
+            "max": [
+              19214,
+              16770,
+              32767
+            ],
+            "size": [
+              38428,
+              33540,
+              65534
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/mask-zongmu.json",
+        "boxes": 1932,
+        "voxel": 0.009624,
+        "source": "mask-zongmu-lod1.glb",
+        "sourceSha256": "9fbec825ccf1d2c8c7eb58b7ad9ce3ab4ee8005b84220bb0d5b55a831a5605c2"
+      }
+    },
+    "bronze-giant": {
+      "label": "青铜大立人",
+      "tier": "hero",
+      "replaces": "jinsha/bronze-giant.glb",
+      "lods": [
+        {
+          "file": "bronze-giant.glb",
+          "triangles": 599998,
+          "bytes": 17580036,
+          "sha256": "176d7bad32b343a2dd21d968c2eda9e7596845ca386b6067163a0517fda5bb38",
+          "bounds": {
+            "min": [
+              -7820,
+              -32767,
+              -8377
+            ],
+            "max": [
+              7820,
+              32767,
+              8377
+            ],
+            "size": [
+              15640,
+              65534,
+              16754
+            ]
+          },
+          "textureBytes": 22369621,
+          "baseTextureBytes": 22369621,
+          "textureFormat": "ktx2:uastc-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "bronze-giant-lod1.glb",
+          "triangles": 119992,
+          "bytes": 4336396,
+          "sha256": "e22a4eba5f77f6046432c399023d1a9f2a741688db8811499c0d6f4f404d17d3",
+          "bounds": {
+            "min": [
+              -7820,
+              -32767,
+              -8373
+            ],
+            "max": [
+              7820,
+              32767,
+              8373
+            ],
+            "size": [
+              15640,
+              65534,
+              16746
+            ]
+          },
+          "textureBytes": 12582911,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        },
+        {
+          "file": "bronze-giant-lod2.glb",
+          "triangles": 20000,
+          "bytes": 1250420,
+          "sha256": "319c40ced392b2d2c2341e112a86be17ffcd4a59aab32e7ffb10e71946062178",
+          "bounds": {
+            "min": [
+              -7820,
+              -32767,
+              -8373
+            ],
+            "max": [
+              7820,
+              32767,
+              8373
+            ],
+            "size": [
+              15640,
+              65534,
+              16746
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/bronze-giant.json",
+        "boxes": 786,
+        "voxel": 0.008958,
+        "source": "bronze-giant-lod1.glb",
+        "sourceSha256": "e22a4eba5f77f6046432c399023d1a9f2a741688db8811499c0d6f4f404d17d3"
+      }
+    },
+    "sacred-tree": {
+      "label": "一号青铜神树",
+      "tier": "hero",
+      "replaces": "jinsha/ruin-gate.glb",
+      "lods": [
+        {
+          "file": "sacred-tree.glb",
+          "triangles": 599982,
+          "bytes": 16864220,
+          "sha256": "a3446d6aee15635b57712a5e47dde0491b4e57cb9042f00d9c0adc45d9708141",
+          "bounds": {
+            "min": [
+              -13301,
+              -32767,
+              -12241
+            ],
+            "max": [
+              13301,
+              32767,
+              12241
+            ],
+            "size": [
+              26602,
+              65534,
+              24482
+            ]
+          },
+          "textureBytes": 22369621,
+          "baseTextureBytes": 22369621,
+          "textureFormat": "ktx2:uastc-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "sacred-tree-lod1.glb",
+          "triangles": 119964,
+          "bytes": 4059144,
+          "sha256": "421f5535c2d6749a4f6e95298afc968e30dd76038553dd6baa9665f83ce74b19",
+          "bounds": {
+            "min": [
+              -13297,
+              -32767,
+              -12237
+            ],
+            "max": [
+              13297,
+              32767,
+              12237
+            ],
+            "size": [
+              26594,
+              65534,
+              24474
+            ]
+          },
+          "textureBytes": 12582911,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        },
+        {
+          "file": "sacred-tree-lod2.glb",
+          "triangles": 19990,
+          "bytes": 1222536,
+          "sha256": "d8e00c2835e6e388837ab929f2118954ad9095ddb1302473cb83dbc4c0e3c58e",
+          "bounds": {
+            "min": [
+              -13289,
+              -32767,
+              -12225
+            ],
+            "max": [
+              13289,
+              32767,
+              12225
+            ],
+            "size": [
+              26578,
+              65534,
+              24450
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/sacred-tree.json",
+        "boxes": 2894,
+        "voxel": 0.006122,
+        "source": "sacred-tree-lod1.glb",
+        "sourceSha256": "421f5535c2d6749a4f6e95298afc968e30dd76038553dd6baa9665f83ce74b19"
+      }
+    },
+    "gold-mask-head": {
+      "label": "戴金面罩青铜人头像",
+      "tier": "hero",
+      "replaces": "jinsha/mask-a.glb",
+      "lods": [
+        {
+          "file": "gold-mask-head.glb",
+          "triangles": 599998,
+          "bytes": 16613236,
+          "sha256": "3dd06a6e96944bcc112a8d68537f5ad41f23fceefa465af5d3b0d06c90a239ad",
+          "bounds": {
+            "min": [
+              -15597,
+              -32767,
+              -17846
+            ],
+            "max": [
+              15597,
+              32767,
+              17846
+            ],
+            "size": [
+              31194,
+              65534,
+              35692
+            ]
+          },
+          "textureBytes": 22369621,
+          "baseTextureBytes": 22369621,
+          "textureFormat": "ktx2:uastc-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "gold-mask-head-lod1.glb",
+          "triangles": 119990,
+          "bytes": 4449968,
+          "sha256": "54dad867c74531c0985ff8381c44605d2584e05e0cc5a256e821984f8e2ad89c",
+          "bounds": {
+            "min": [
+              -15597,
+              -32767,
+              -17846
+            ],
+            "max": [
+              15597,
+              32767,
+              17846
+            ],
+            "size": [
+              31194,
+              65534,
+              35692
+            ]
+          },
+          "textureBytes": 12582911,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        },
+        {
+          "file": "gold-mask-head-lod2.glb",
+          "triangles": 19998,
+          "bytes": 1215112,
+          "sha256": "1d88d1098fc1c0b8676df20f05163026889d85f1d0b580da5873974284ee82f3",
+          "bounds": {
+            "min": [
+              -15601,
+              -32767,
+              -17814
+            ],
+            "max": [
+              15601,
+              32767,
+              17814
+            ],
+            "size": [
+              31202,
+              65534,
+              35628
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        },
+        {
+          "file": "gold-mask-head-lod3.glb",
+          "triangles": 5000,
+          "bytes": 378256,
+          "sha256": "5c8a7b26b7d259af767bc63ff1bbb4781559865936418296c8c1da3e917d0653",
+          "sourceTriangles": 1919116,
+          "bounds": {
+            "min": [
+              -0.233429,
+              -0.490082,
+              -0.267151
+            ],
+            "max": [
+              0.233368,
+              0.490143,
+              0.266083
+            ]
+          },
+          "extra": "tools/build-h35-lod-extra.mjs",
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        }
+      ],
+      "fitBounds": {
+        "min": [
+          -0.233426,
+          -0.490082,
+          -0.265999
+        ],
+        "max": [
+          0.233365,
+          0.490326,
+          0.267006
+        ],
+        "from": "gold-mask-head-lod2.glb"
+      },
+      "collider": {
+        "file": "colliders/gold-mask-head.json",
+        "boxes": 730,
+        "voxel": 0.013487,
+        "source": "gold-mask-head-lod1.glb",
+        "sourceSha256": "54dad867c74531c0985ff8381c44605d2584e05e0cc5a256e821984f8e2ad89c"
+      }
+    },
+    "golden-wand": {
+      "label": "金杖",
+      "tier": "mid",
+      "replaces": "jinsha/golden-wand.glb",
+      "lods": [
+        {
+          "file": "golden-wand.glb",
+          "triangles": 299996,
+          "bytes": 11617064,
+          "sha256": "bfaf11a3ff7ccb8185fd4cfca3ee374879a95b0dd986f727774df982a9da87fd",
+          "bounds": {
+            "min": [
+              -7292,
+              -1860,
+              -32767
+            ],
+            "max": [
+              7292,
+              1860,
+              32767
+            ],
+            "size": [
+              14584,
+              3720,
+              65534
+            ]
+          },
+          "textureBytes": 22369621,
+          "baseTextureBytes": 22369621,
+          "textureFormat": "ktx2:uastc-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "golden-wand-lod1.glb",
+          "triangles": 59996,
+          "bytes": 2501380,
+          "sha256": "3419ebda5a91f0f1eebbd567e24ffa2ab0e651b9518fa946a45ec5fd5c17a23e",
+          "bounds": {
+            "min": [
+              -7288,
+              -1852,
+              -32767
+            ],
+            "max": [
+              7288,
+              1852,
+              32767
+            ],
+            "size": [
+              14576,
+              3704,
+              65534
+            ]
+          },
+          "textureBytes": 8388607,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        },
+        {
+          "file": "golden-wand-lod2.glb",
+          "triangles": 10000,
+          "bytes": 969480,
+          "sha256": "8826740a5263943463cc10f2cc96f9c06089c13681b9c9b760ecb94ab187f162",
+          "bounds": {
+            "min": [
+              -7288,
+              -1844,
+              -32767
+            ],
+            "max": [
+              7288,
+              1844,
+              32767
+            ],
+            "size": [
+              14576,
+              3688,
+              65534
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/golden-wand.json",
+        "boxes": 801,
+        "voxel": 0.006128,
+        "source": "golden-wand-lod1.glb",
+        "sourceSha256": "3419ebda5a91f0f1eebbd567e24ffa2ab0e651b9518fa946a45ec5fd5c17a23e"
+      }
+    },
+    "sun-wheel": {
+      "label": "青铜太阳轮",
+      "tier": "mid",
+      "replaces": "jinsha/sun-wheel.glb",
+      "lods": [
+        {
+          "file": "sun-wheel.glb",
+          "triangles": 299996,
+          "bytes": 13615568,
+          "sha256": "373f238dc47f4c02f220697fec5de90d4de23514e90fa9c2efd1c9e74c52b4c5",
+          "bounds": {
+            "min": [
+              -5216,
+              -32767,
+              -32523
+            ],
+            "max": [
+              5216,
+              32767,
+              32523
+            ],
+            "size": [
+              10432,
+              65534,
+              65046
+            ]
+          },
+          "textureBytes": 22369621,
+          "baseTextureBytes": 22369621,
+          "textureFormat": "ktx2:uastc-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "sun-wheel-lod1.glb",
+          "triangles": 59998,
+          "bytes": 2542544,
+          "sha256": "b24247e4ca950bd42e84758b3ad69b3de5ce620e758de8ee11c9c8d928ba6193",
+          "bounds": {
+            "min": [
+              -5216,
+              -32767,
+              -32527
+            ],
+            "max": [
+              5216,
+              32767,
+              32527
+            ],
+            "size": [
+              10432,
+              65534,
+              65054
+            ]
+          },
+          "textureBytes": 8388607,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        },
+        {
+          "file": "sun-wheel-lod2.glb",
+          "triangles": 10000,
+          "bytes": 1093872,
+          "sha256": "fbb5ab8706cbffa4d6e74870fa3b335ffa58752b9f11d68df77143d664fe00de",
+          "bounds": {
+            "min": [
+              -5208,
+              -32767,
+              -32543
+            ],
+            "max": [
+              5208,
+              32767,
+              32543
+            ],
+            "size": [
+              10416,
+              65534,
+              65086
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/sun-wheel.json",
+        "boxes": 1557,
+        "voxel": 0.009757,
+        "source": "sun-wheel-lod1.glb",
+        "sourceSha256": "b24247e4ca950bd42e84758b3ad69b3de5ce620e758de8ee11c9c8d928ba6193"
+      }
+    },
+    "bronze-bird": {
+      "label": "青铜鸟",
+      "tier": "mid",
+      "replaces": "jinsha/ancient-bird.glb",
+      "lods": [
+        {
+          "file": "bronze-bird.glb",
+          "triangles": 300000,
+          "bytes": 11985672,
+          "sha256": "f2d40c772e02c89cd7715a3c2c3ba929f3a110a1704e4865748c84a58de2824c",
+          "bounds": {
+            "min": [
+              -8433,
+              -32767,
+              -18486
+            ],
+            "max": [
+              8433,
+              32767,
+              18486
+            ],
+            "size": [
+              16866,
+              65534,
+              36972
+            ]
+          },
+          "textureBytes": 22369621,
+          "baseTextureBytes": 22369621,
+          "textureFormat": "ktx2:uastc-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "bronze-bird-lod1.glb",
+          "triangles": 60000,
+          "bytes": 3087032,
+          "sha256": "3fd16e4c13ad406d0b2c1e109a1a1281751e6f9494682e2b51a61b6e29217d7d",
+          "bounds": {
+            "min": [
+              -8429,
+              -32767,
+              -18490
+            ],
+            "max": [
+              8429,
+              32767,
+              18490
+            ],
+            "size": [
+              16858,
+              65534,
+              36980
+            ]
+          },
+          "textureBytes": 12582911,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        },
+        {
+          "file": "bronze-bird-lod2.glb",
+          "triangles": 10000,
+          "bytes": 912884,
+          "sha256": "3c39aa294162ce2c8192154dc9865641b644974cdbf0b6a2c897f4b22390e16f",
+          "bounds": {
+            "min": [
+              -8425,
+              -32767,
+              -18494
+            ],
+            "max": [
+              8425,
+              32767,
+              18494
+            ],
+            "size": [
+              16850,
+              65534,
+              36988
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/bronze-bird.json",
+        "boxes": 684,
+        "voxel": 0.012258,
+        "source": "bronze-bird-lod1.glb",
+        "sourceSha256": "3fd16e4c13ad406d0b2c1e109a1a1281751e6f9494682e2b51a61b6e29217d7d"
+      }
+    },
+    "reef-boulder-a": {
+      "label": "礁岩 A（圆丘）",
+      "tier": "prop",
+      "replaces": null,
+      "lods": [
+        {
+          "file": "reef-boulder-a.glb",
+          "triangles": 59998,
+          "bytes": 1488288,
+          "sha256": "17e09514a0abc5a23610703029403eb03059a7e8aa1c2eabb0f5ddd5107ba3af",
+          "bounds": {
+            "min": [
+              -32767,
+              -28811,
+              -32395
+            ],
+            "max": [
+              32767,
+              28811,
+              32395
+            ],
+            "size": [
+              65534,
+              57622,
+              64790
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "reef-boulder-a-lod1.glb",
+          "triangles": 19986,
+          "bytes": 956476,
+          "sha256": "563cf91a9b2cdd19aa9286ffc579062e00f3180cd4babe3288355feb7c17ff78",
+          "bounds": {
+            "min": [
+              -32767,
+              -28887,
+              -32479
+            ],
+            "max": [
+              32767,
+              28887,
+              32479
+            ],
+            "size": [
+              65534,
+              57774,
+              64958
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "reef-boulder-a-lod2.glb",
+          "triangles": 5000,
+          "bytes": 319212,
+          "sha256": "f43d263ce1010f0c08cd58999e784dcee873d879384c6054d0a4ebdd03ddadc2",
+          "bounds": {
+            "min": [
+              -32767,
+              -28987,
+              -32507
+            ],
+            "max": [
+              32767,
+              28987,
+              32507
+            ],
+            "size": [
+              65534,
+              57974,
+              65014
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ]
+    },
+    "crowned-bird": {
+      "label": "戴冠青铜鸟",
+      "tier": "mid",
+      "replaces": null,
+      "lods": [
+        {
+          "file": "crowned-bird.glb",
+          "triangles": 299996,
+          "bytes": 14833544,
+          "sha256": "51648e9aecb653dee8c6054e08da5f48c4a8d573a6599dd4d41061403444dbe4",
+          "bounds": {
+            "min": [
+              -8921,
+              -32767,
+              -20338
+            ],
+            "max": [
+              8921,
+              32767,
+              20338
+            ],
+            "size": [
+              17842,
+              65534,
+              40676
+            ]
+          },
+          "textureBytes": 22369621,
+          "baseTextureBytes": 22369621,
+          "textureFormat": "ktx2:uastc-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "crowned-bird-lod1.glb",
+          "triangles": 59996,
+          "bytes": 4190024,
+          "sha256": "92012e00c410034c520924c32dfc4b49e017267316036bf55569c97d160a52a9",
+          "bounds": {
+            "min": [
+              -8913,
+              -32767,
+              -20338
+            ],
+            "max": [
+              8913,
+              32767,
+              20338
+            ],
+            "size": [
+              17826,
+              65534,
+              40676
+            ]
+          },
+          "textureBytes": 12582911,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        },
+        {
+          "file": "crowned-bird-lod2.glb",
+          "triangles": 10000,
+          "bytes": 1241828,
+          "sha256": "62fa0a7cb1774229e5b6b1ea9164d01032d45a177c9d6ed8155a8da800f21e39",
+          "bounds": {
+            "min": [
+              -8877,
+              -32767,
+              -20334
+            ],
+            "max": [
+              8877,
+              32767,
+              20334
+            ],
+            "size": [
+              17754,
+              65534,
+              40668
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/crowned-bird.json",
+        "boxes": 453,
+        "voxel": 0.014008,
+        "source": "crowned-bird-lod1.glb",
+        "sourceSha256": "92012e00c410034c520924c32dfc4b49e017267316036bf55569c97d160a52a9"
+      }
+    },
+    "bird-man": {
+      "label": "人头鸟身像",
+      "tier": "mid",
+      "replaces": null,
+      "lods": [
+        {
+          "file": "bird-man.glb",
+          "triangles": 299998,
+          "bytes": 12855624,
+          "sha256": "3455017e81013dc3781f751b62b8ff7362adc9b77224df5e2b6d07b72febac93",
+          "bounds": {
+            "min": [
+              -11601,
+              -32767,
+              -12097
+            ],
+            "max": [
+              11601,
+              32767,
+              12097
+            ],
+            "size": [
+              23202,
+              65534,
+              24194
+            ]
+          },
+          "textureBytes": 22369621,
+          "baseTextureBytes": 22369621,
+          "textureFormat": "ktx2:uastc-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "bird-man-lod1.glb",
+          "triangles": 59996,
+          "bytes": 3999728,
+          "sha256": "1e566f684ceed0f9e2e5d0dff50d3e54cdb926c4b639fa942da6a81ca3edb50d",
+          "bounds": {
+            "min": [
+              -11605,
+              -32767,
+              -12093
+            ],
+            "max": [
+              11605,
+              32767,
+              12093
+            ],
+            "size": [
+              23210,
+              65534,
+              24186
+            ]
+          },
+          "textureBytes": 12582911,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        },
+        {
+          "file": "bird-man-lod2.glb",
+          "triangles": 10000,
+          "bytes": 1198032,
+          "sha256": "8b0e0a7699aa56e90db3332209c73c53ee6f7d1a41f9259f5bff8caf41b2a825",
+          "bounds": {
+            "min": [
+              -11549,
+              -32767,
+              -12089
+            ],
+            "max": [
+              11549,
+              32767,
+              12089
+            ],
+            "size": [
+              23098,
+              65534,
+              24178
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/bird-man.json",
+        "boxes": 281,
+        "voxel": 0.019204,
+        "source": "bird-man-lod1.glb",
+        "sourceSha256": "1e566f684ceed0f9e2e5d0dff50d3e54cdb926c4b639fa942da6a81ca3edb50d"
+      }
+    },
+    "crowned-zongmu-mask": {
+      "label": "戴冠纵目面具",
+      "tier": "hero",
+      "replaces": null,
+      "lods": [
+        {
+          "file": "crowned-zongmu-mask.glb",
+          "triangles": 599998,
+          "bytes": 14128808,
+          "sha256": "d478e71efdd63559dcf882254131834f3cb86898cd69c76b4762ffc31c1c28ba",
+          "bounds": {
+            "min": [
+              -17830,
+              -32767,
+              -31335
+            ],
+            "max": [
+              17830,
+              32767,
+              31335
+            ],
+            "size": [
+              35660,
+              65534,
+              62670
+            ]
+          },
+          "textureBytes": 22369621,
+          "baseTextureBytes": 22369621,
+          "textureFormat": "ktx2:uastc-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "crowned-zongmu-mask-lod1.glb",
+          "triangles": 119998,
+          "bytes": 3607876,
+          "sha256": "1ab89d6f1f3b2aa5c3b3af3ffe2eb0fbd618e11c8ef4edc4575f1d92713a4fa3",
+          "bounds": {
+            "min": [
+              -17830,
+              -32767,
+              -31331
+            ],
+            "max": [
+              17830,
+              32767,
+              31331
+            ],
+            "size": [
+              35660,
+              65534,
+              62662
+            ]
+          },
+          "textureBytes": 12582911,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        },
+        {
+          "file": "crowned-zongmu-mask-lod2.glb",
+          "triangles": 20000,
+          "bytes": 1017460,
+          "sha256": "8311e3a380c3bde1191076f1db944294d9759be0917dc97d0fbe584faf9963da",
+          "bounds": {
+            "min": [
+              -17806,
+              -32767,
+              -31315
+            ],
+            "max": [
+              17806,
+              32767,
+              31315
+            ],
+            "size": [
+              35612,
+              65534,
+              62630
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/crowned-zongmu-mask.json",
+        "boxes": 1322,
+        "voxel": 0.011726,
+        "source": "crowned-zongmu-mask-lod1.glb",
+        "sourceSha256": "1ab89d6f1f3b2aa5c3b3af3ffe2eb0fbd618e11c8ef4edc4575f1d92713a4fa3"
+      }
+    },
+    "bronze-mask": {
+      "label": "青铜面具",
+      "tier": "mid",
+      "replaces": null,
+      "lods": [
+        {
+          "file": "bronze-mask.glb",
+          "triangles": 300000,
+          "bytes": 15194560,
+          "sha256": "2c5dd05637c0f02e05ffcf2e3428bc6aeaf294f3826a912c4b776b081c7cd4ab",
+          "bounds": {
+            "min": [
+              -18590,
+              -23798,
+              -32767
+            ],
+            "max": [
+              18590,
+              23798,
+              32767
+            ],
+            "size": [
+              37180,
+              47596,
+              65534
+            ]
+          },
+          "textureBytes": 22369621,
+          "baseTextureBytes": 22369621,
+          "textureFormat": "ktx2:uastc-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "bronze-mask-lod1.glb",
+          "triangles": 60000,
+          "bytes": 2893412,
+          "sha256": "8858ed6c262e574c203bd34c2fdaaac06974be0b0168b2f62c8a6b45f62696b6",
+          "bounds": {
+            "min": [
+              -18590,
+              -23794,
+              -32767
+            ],
+            "max": [
+              18590,
+              23794,
+              32767
+            ],
+            "size": [
+              37180,
+              47588,
+              65534
+            ]
+          },
+          "textureBytes": 8388607,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        },
+        {
+          "file": "bronze-mask-lod2.glb",
+          "triangles": 9998,
+          "bytes": 1209776,
+          "sha256": "b2978e04fb117896649a7f0de0f6d2e99728d0ac111f90aec80f46531b90a896",
+          "bounds": {
+            "min": [
+              -18590,
+              -23782,
+              -32767
+            ],
+            "max": [
+              18590,
+              23782,
+              32767
+            ],
+            "size": [
+              37180,
+              47564,
+              65534
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/bronze-mask.json",
+        "boxes": 761,
+        "voxel": 0.017981,
+        "source": "bronze-mask-lod1.glb",
+        "sourceSha256": "8858ed6c262e574c203bd34c2fdaaac06974be0b0168b2f62c8a6b45f62696b6"
+      }
+    },
+    "altar": {
+      "label": "青铜神坛",
+      "tier": "hero",
+      "replaces": "second/second-ornate-candlestick.glb",
+      "lods": [
+        {
+          "file": "altar.glb",
+          "triangles": 600000,
+          "bytes": 15773196,
+          "sha256": "ec469d04f16a3456ecd24f12465e73e6772ed0ab2017f5f2a60006144fa3b925",
+          "bounds": {
+            "min": [
+              -13769,
+              -32767,
+              -16610
+            ],
+            "max": [
+              13769,
+              32767,
+              16610
+            ],
+            "size": [
+              27538,
+              65534,
+              33220
+            ]
+          },
+          "textureBytes": 22369621,
+          "baseTextureBytes": 22369621,
+          "textureFormat": "ktx2:uastc-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "altar-lod1.glb",
+          "triangles": 120000,
+          "bytes": 3946240,
+          "sha256": "cd15ed3af409a5edbd3cdb38484c4093ca90cc5cb369bed24b1fd67b46fca879",
+          "bounds": {
+            "min": [
+              -13757,
+              -32767,
+              -16610
+            ],
+            "max": [
+              13757,
+              32767,
+              16610
+            ],
+            "size": [
+              27514,
+              65534,
+              33220
+            ]
+          },
+          "textureBytes": 12582911,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        },
+        {
+          "file": "altar-lod2.glb",
+          "triangles": 19998,
+          "bytes": 1132032,
+          "sha256": "18e79b4c3f8fed1937821d45dd7bd72c71027feaae2671770c571940bc5c380a",
+          "bounds": {
+            "min": [
+              -13753,
+              -32767,
+              -16554
+            ],
+            "max": [
+              13753,
+              32767,
+              16554
+            ],
+            "size": [
+              27506,
+              65534,
+              33108
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        },
+        {
+          "file": "altar-lod3.glb",
+          "triangles": 5104,
+          "bytes": 380052,
+          "sha256": "9dc9919ac89fcc2269368356d31c811bd8fb47bc4dc80f0d2349dffe90733a3a",
+          "sourceTriangles": 1999142,
+          "bounds": {
+            "min": [
+              -0.197693,
+              -0.488342,
+              -0.246567
+            ],
+            "max": [
+              0.201248,
+              0.483704,
+              0.245575
+            ]
+          },
+          "extra": "tools/build-h35-lod-extra.mjs",
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        }
+      ],
+      "fitBounds": {
+        "min": [
+          -0.205068,
+          -0.489746,
+          -0.247093
+        ],
+        "max": [
+          0.206045,
+          0.489746,
+          0.247749
+        ],
+        "from": "altar-lod2.glb"
+      },
+      "collider": {
+        "file": "colliders/altar.json",
+        "boxes": 499,
+        "voxel": 0.017982,
+        "source": "altar-lod1.glb",
+        "sourceSha256": "cd15ed3af409a5edbd3cdb38484c4093ca90cc5cb369bed24b1fd67b46fca879"
+      }
+    },
+    "beast": {
+      "label": "青铜神兽",
+      "tier": "mid",
+      "replaces": "second/second-jade-dragon.glb",
+      "lods": [
+        {
+          "file": "beast.glb",
+          "triangles": 300000,
+          "bytes": 11635804,
+          "sha256": "014581bd73396012a3af15e40b3ddb191e034427e075efda2883afd641b78d4c",
+          "bounds": {
+            "min": [
+              -9797,
+              -30271,
+              -32767
+            ],
+            "max": [
+              9797,
+              30271,
+              32767
+            ],
+            "size": [
+              19594,
+              60542,
+              65534
+            ]
+          },
+          "textureBytes": 22369621,
+          "baseTextureBytes": 22369621,
+          "textureFormat": "ktx2:uastc-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "beast-lod1.glb",
+          "triangles": 59990,
+          "bytes": 2500696,
+          "sha256": "814919c06a934194c3901b844c8c06ec5ccce615327e3e93849d9ea02fa7793c",
+          "bounds": {
+            "min": [
+              -9793,
+              -30271,
+              -32767
+            ],
+            "max": [
+              9793,
+              30271,
+              32767
+            ],
+            "size": [
+              19586,
+              60542,
+              65534
+            ]
+          },
+          "textureBytes": 8388607,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        },
+        {
+          "file": "beast-lod2.glb",
+          "triangles": 10000,
+          "bytes": 987316,
+          "sha256": "12dea8031464b24510dafd3c7c4d280146c47dfee4e43e36394d1844ecfd76af",
+          "bounds": {
+            "min": [
+              -9777,
+              -30239,
+              -32767
+            ],
+            "max": [
+              9777,
+              30239,
+              32767
+            ],
+            "size": [
+              19554,
+              60478,
+              65534
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/beast.json",
+        "boxes": 1019,
+        "voxel": 0.012258,
+        "source": "beast-lod1.glb",
+        "sourceSha256": "814919c06a934194c3901b844c8c06ec5ccce615327e3e93849d9ea02fa7793c"
+      }
+    },
+    "beast-rider": {
+      "label": "铜兽驮跪坐人顶尊铜像",
+      "tier": "hero",
+      "replaces": "second/second-ancient-statue.glb",
+      "lods": [
+        {
+          "file": "beast-rider.glb",
+          "triangles": 599996,
+          "bytes": 14119932,
+          "sha256": "6ba737d5e2955235fc33db8be1bcd51461923d315991acec5422d6ae74122c94",
+          "bounds": {
+            "min": [
+              -10025,
+              -32767,
+              -21586
+            ],
+            "max": [
+              10025,
+              32767,
+              21586
+            ],
+            "size": [
+              20050,
+              65534,
+              43172
+            ]
+          },
+          "textureBytes": 22369621,
+          "baseTextureBytes": 22369621,
+          "textureFormat": "ktx2:uastc-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "beast-rider-lod1.glb",
+          "triangles": 119996,
+          "bytes": 3816032,
+          "sha256": "6c2754a8a64561f4f739a92fa7e0d401dd47dc527bf9a45e85089d2922feaf98",
+          "bounds": {
+            "min": [
+              -10025,
+              -32767,
+              -21586
+            ],
+            "max": [
+              10025,
+              32767,
+              21586
+            ],
+            "size": [
+              20050,
+              65534,
+              43172
+            ]
+          },
+          "textureBytes": 12582911,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        },
+        {
+          "file": "beast-rider-lod2.glb",
+          "triangles": 19998,
+          "bytes": 1091168,
+          "sha256": "f972ef7758aee0624934ad8ead1e6fb9651248cb3ac1ac4305a859ba98b26a8b",
+          "bounds": {
+            "min": [
+              -9957,
+              -32767,
+              -21542
+            ],
+            "max": [
+              9957,
+              32767,
+              21542
+            ],
+            "size": [
+              19914,
+              65534,
+              43084
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/beast-rider.json",
+        "boxes": 494,
+        "voxel": 0.019264,
+        "source": "beast-rider-lod1.glb",
+        "sourceSha256": "6c2754a8a64561f4f739a92fa7e0d401dd47dc527bf9a45e85089d2922feaf98"
+      }
+    },
+    "zun-kneeler": {
+      "label": "铜顶尊跪坐人像",
+      "tier": "mid",
+      "replaces": "second/second-ceremonial-staff.glb",
+      "lods": [
+        {
+          "file": "zun-kneeler.glb",
+          "triangles": 300000,
+          "bytes": 13550216,
+          "sha256": "2c6c99e150a0d229b5772fa6d207710f01bba632fc7559b9f94ffcfa27135c84",
+          "bounds": {
+            "min": [
+              -20462,
+              -32767,
+              -20670
+            ],
+            "max": [
+              20462,
+              32767,
+              20670
+            ],
+            "size": [
+              40924,
+              65534,
+              41340
+            ]
+          },
+          "textureBytes": 22369621,
+          "baseTextureBytes": 22369621,
+          "textureFormat": "ktx2:uastc-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "zun-kneeler-lod1.glb",
+          "triangles": 60000,
+          "bytes": 2477408,
+          "sha256": "b3196a3e7d3c842bc4f8c1ad2c6219ec613cba8bd8333572f3338e09ce1d09db",
+          "bounds": {
+            "min": [
+              -20458,
+              -32767,
+              -20666
+            ],
+            "max": [
+              20458,
+              32767,
+              20666
+            ],
+            "size": [
+              40916,
+              65534,
+              41332
+            ]
+          },
+          "textureBytes": 8388607,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        },
+        {
+          "file": "zun-kneeler-lod2.glb",
+          "triangles": 10000,
+          "bytes": 1030500,
+          "sha256": "adfe527f7437030ef37d1677ac1bdf7dde48d69d4eea6d52df72a3c58811edbf",
+          "bounds": {
+            "min": [
+              -20430,
+              -32767,
+              -20662
+            ],
+            "max": [
+              20430,
+              32767,
+              20662
+            ],
+            "size": [
+              40860,
+              65534,
+              41324
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/zun-kneeler.json",
+        "boxes": 547,
+        "voxel": 0.020431,
+        "source": "zun-kneeler-lod1.glb",
+        "sourceSha256": "b3196a3e7d3c842bc4f8c1ad2c6219ec613cba8bd8333572f3338e09ce1d09db"
+      }
+    },
+    "bronze-lei": {
+      "label": "铜罍",
+      "tier": "mid",
+      "replaces": "second/second-bronze-ding.glb",
+      "lods": [
+        {
+          "file": "bronze-lei.glb",
+          "triangles": 299998,
+          "bytes": 14970780,
+          "sha256": "3693247e6006b1e44c1ae6d10414c66ecd0b99c2b16242f71aeb97bde7656a57",
+          "bounds": {
+            "min": [
+              -28795,
+              -32767,
+              -28299
+            ],
+            "max": [
+              28795,
+              32767,
+              28299
+            ],
+            "size": [
+              57590,
+              65534,
+              56598
+            ]
+          },
+          "textureBytes": 22369621,
+          "baseTextureBytes": 22369621,
+          "textureFormat": "ktx2:uastc-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "bronze-lei-lod1.glb",
+          "triangles": 59980,
+          "bytes": 2373132,
+          "sha256": "ea2e21354dcf1ce910b3310654dac89a15191906b03a2dd83b3a8689582a22ba",
+          "bounds": {
+            "min": [
+              -28791,
+              -32767,
+              -28307
+            ],
+            "max": [
+              28791,
+              32767,
+              28307
+            ],
+            "size": [
+              57582,
+              65534,
+              56614
+            ]
+          },
+          "textureBytes": 8388607,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        },
+        {
+          "file": "bronze-lei-lod2.glb",
+          "triangles": 10000,
+          "bytes": 899464,
+          "sha256": "f405cbc3870777ec1400f0b4c624c8c3d2ee40cc7cdecaee3816def1a5422af8",
+          "bounds": {
+            "min": [
+              -28739,
+              -32767,
+              -28259
+            ],
+            "max": [
+              28739,
+              32767,
+              28259
+            ],
+            "size": [
+              57478,
+              65534,
+              56518
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/bronze-lei.json",
+        "boxes": 1238,
+        "voxel": 0.020426,
+        "source": "bronze-lei-lod1.glb",
+        "sourceSha256": "ea2e21354dcf1ce910b3310654dac89a15191906b03a2dd83b3a8689582a22ba"
+      }
+    },
+    "jade-zhang": {
+      "label": "玉牙璋",
+      "tier": "mid",
+      "replaces": null,
+      "lods": [
+        {
+          "file": "jade-zhang.glb",
+          "triangles": 300000,
+          "bytes": 10634864,
+          "sha256": "5950cfc162e495ad779e64d069538caa7e18d9fae285fa8df0817fe5b6cb442b",
+          "bounds": {
+            "min": [
+              -5836,
+              -32767,
+              -8481
+            ],
+            "max": [
+              5836,
+              32767,
+              8481
+            ],
+            "size": [
+              11672,
+              65534,
+              16962
+            ]
+          },
+          "textureBytes": 22369621,
+          "baseTextureBytes": 22369621,
+          "textureFormat": "ktx2:uastc-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "jade-zhang-lod1.glb",
+          "triangles": 60000,
+          "bytes": 2150232,
+          "sha256": "db082c66a80091c800b916345ee1671fe16cda3fe83a9b96ec91efd1c9840a4e",
+          "bounds": {
+            "min": [
+              -5832,
+              -32767,
+              -8477
+            ],
+            "max": [
+              5832,
+              32767,
+              8477
+            ],
+            "size": [
+              11664,
+              65534,
+              16954
+            ]
+          },
+          "textureBytes": 8388607,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        },
+        {
+          "file": "jade-zhang-lod2.glb",
+          "triangles": 10000,
+          "bytes": 839404,
+          "sha256": "f5f911b079d8bec426239edb838ad53c90603e9f92fe379b30d735d97e2c657b",
+          "bounds": {
+            "min": [
+              -5832,
+              -32767,
+              -8457
+            ],
+            "max": [
+              5832,
+              32767,
+              8457
+            ],
+            "size": [
+              11664,
+              65534,
+              16914
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/jade-zhang.json",
+        "boxes": 281,
+        "voxel": 0.01079,
+        "source": "jade-zhang-lod1.glb",
+        "sourceSha256": "db082c66a80091c800b916345ee1671fe16cda3fe83a9b96ec91efd1c9840a4e"
+      }
+    },
+    "carved-ruin": {
+      "label": "蜀地刻纹残墙",
+      "tier": "landmark",
+      "replaces": "jinsha/carved-ruin.glb",
+      "lods": [
+        {
+          "file": "carved-ruin.glb",
+          "triangles": 119992,
+          "bytes": 1996476,
+          "sha256": "19b536322dce7cb7c08ba9ac82cdceb6cffb68bf8f2062feded9da9c255db090",
+          "bounds": {
+            "min": [
+              -8209,
+              -29879,
+              -32767
+            ],
+            "max": [
+              8209,
+              29879,
+              32767
+            ],
+            "size": [
+              16418,
+              59758,
+              65534
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "carved-ruin-lod1.glb",
+          "triangles": 39998,
+          "bytes": 1261596,
+          "sha256": "b8ecd0a9b00fa773bf3572c8fd03fc615d1af5343eab032a885adafac4e977f1",
+          "bounds": {
+            "min": [
+              -8193,
+              -29879,
+              -32767
+            ],
+            "max": [
+              8193,
+              29879,
+              32767
+            ],
+            "size": [
+              16386,
+              59758,
+              65534
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "carved-ruin-lod2.glb",
+          "triangles": 8000,
+          "bytes": 372112,
+          "sha256": "181b97b489507695457b7e0e483f20f18e4c816428ec8fa0d340d02299e29efb",
+          "bounds": {
+            "min": [
+              -8205,
+              -29859,
+              -32767
+            ],
+            "max": [
+              8205,
+              29859,
+              32767
+            ],
+            "size": [
+              16410,
+              59718,
+              65534
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "carved-ruin-lod3.glb",
+          "triangles": 2044,
+          "bytes": 116736,
+          "sha256": "3d93e1e5fd89d1d18f1726304210fa2c6c5e433d39829de107449ab35884dcc9",
+          "sourceTriangles": 1448558,
+          "bounds": {
+            "min": [
+              -0.117607,
+              -0.442352,
+              -0.484344
+            ],
+            "max": [
+              0.115761,
+              0.437408,
+              0.488159
+            ]
+          },
+          "extra": "tools/build-h35-lod-extra.mjs",
+          "textureBytes": 196607,
+          "baseTextureBytes": 87381,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ],
+      "fitBounds": {
+        "min": [
+          -0.124446,
+          -0.443735,
+          -0.489258
+        ],
+        "max": [
+          0.120303,
+          0.446939,
+          0.488159
+        ],
+        "from": "carved-ruin-lod2.glb"
+      },
+      "collider": {
+        "file": "colliders/carved-ruin.json",
+        "boxes": 403,
+        "voxel": 0.020427,
+        "source": "carved-ruin.glb",
+        "sourceSha256": "19b536322dce7cb7c08ba9ac82cdceb6cffb68bf8f2062feded9da9c255db090"
+      }
+    },
+    "stone-block": {
+      "label": "云雷纹条石",
+      "tier": "prop",
+      "replaces": "jinsha/stone-block.glb",
+      "lods": [
+        {
+          "file": "stone-block.glb",
+          "triangles": 59980,
+          "bytes": 1487288,
+          "sha256": "8bb1fb8e6f7e8d540bc396b9b19c88931dfba2bf8b73b07037e0880ca027ce36",
+          "bounds": {
+            "min": [
+              -16934,
+              -17122,
+              -32767
+            ],
+            "max": [
+              16934,
+              17122,
+              32767
+            ],
+            "size": [
+              33868,
+              34244,
+              65534
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "stone-block-lod1.glb",
+          "triangles": 19974,
+          "bytes": 1038152,
+          "sha256": "8400a47490ffbeed95d918a8ee4cec0a7e2be190c05ceb5655d57ef8abde245d",
+          "bounds": {
+            "min": [
+              -16922,
+              -17082,
+              -32767
+            ],
+            "max": [
+              16922,
+              17082,
+              32767
+            ],
+            "size": [
+              33844,
+              34164,
+              65534
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "stone-block-lod2.glb",
+          "triangles": 4996,
+          "bytes": 331496,
+          "sha256": "ca10d73e42a543587441dd7c751710e36fbf7fa4b43162d81eea9c3dadbfbcd0",
+          "bounds": {
+            "min": [
+              -16822,
+              -17090,
+              -32767
+            ],
+            "max": [
+              16822,
+              17090,
+              32767
+            ],
+            "size": [
+              33644,
+              34180,
+              65534
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/stone-block.json",
+        "boxes": 303,
+        "voxel": 0.020449,
+        "source": "stone-block.glb",
+        "sourceSha256": "8bb1fb8e6f7e8d540bc396b9b19c88931dfba2bf8b73b07037e0880ca027ce36"
+      }
+    },
+    "stone-box": {
+      "label": "石祭匣",
+      "tier": "prop",
+      "replaces": "jinsha/stone-box.glb",
+      "lods": [
+        {
+          "file": "stone-box.glb",
+          "triangles": 59986,
+          "bytes": 1439360,
+          "sha256": "22fe80f20c89611e3b22e9fc4933769f82ab13c6beea5b4f85227f2e513214d4",
+          "bounds": {
+            "min": [
+              -32767,
+              -32059,
+              -24619
+            ],
+            "max": [
+              32767,
+              32059,
+              24619
+            ],
+            "size": [
+              65534,
+              64118,
+              49238
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "stone-box-lod1.glb",
+          "triangles": 19986,
+          "bytes": 827296,
+          "sha256": "41188a77cfd96b52c95a0ad399fb9f9281c8557c90e5816d209273b80e1cc251",
+          "bounds": {
+            "min": [
+              -32767,
+              -32087,
+              -24627
+            ],
+            "max": [
+              32767,
+              32087,
+              24627
+            ],
+            "size": [
+              65534,
+              64174,
+              49254
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "stone-box-lod2.glb",
+          "triangles": 5000,
+          "bytes": 272220,
+          "sha256": "318902fd51d12fe031191e3863a6aaa5ca75524bfa053ec6c80a2067874528eb",
+          "bounds": {
+            "min": [
+              -32767,
+              -32063,
+              -24687
+            ],
+            "max": [
+              32767,
+              32063,
+              24687
+            ],
+            "size": [
+              65534,
+              64126,
+              49374
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/stone-box.json",
+        "boxes": 479,
+        "voxel": 0.020384,
+        "source": "stone-box.glb",
+        "sourceSha256": "22fe80f20c89611e3b22e9fc4933769f82ab13c6beea5b4f85227f2e513214d4"
+      }
+    },
+    "stone-cube": {
+      "label": "眼形纹方石",
+      "tier": "prop",
+      "replaces": "jinsha/stone-cube.glb",
+      "lods": [
+        {
+          "file": "stone-cube.glb",
+          "triangles": 59980,
+          "bytes": 1403332,
+          "sha256": "b00558c87feb821d4600a59056ed0964c8db0d6d7f4778dd142113831b5d4891",
+          "bounds": {
+            "min": [
+              -32767,
+              -31831,
+              -32723
+            ],
+            "max": [
+              32767,
+              31831,
+              32723
+            ],
+            "size": [
+              65534,
+              63662,
+              65446
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "stone-cube-lod1.glb",
+          "triangles": 19985,
+          "bytes": 762016,
+          "sha256": "1f284e971398ec082a203aa7d6f3e1c41286da10e76edd5218142599ad3eb9a2",
+          "bounds": {
+            "min": [
+              -32767,
+              -31851,
+              -32735
+            ],
+            "max": [
+              32767,
+              31851,
+              32735
+            ],
+            "size": [
+              65534,
+              63702,
+              65470
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "stone-cube-lod2.glb",
+          "triangles": 4998,
+          "bytes": 255904,
+          "sha256": "6e24e54a1b98e0f9f90d15bc4a3baac5bcd5302974a36dbc3f046531bceddc90",
+          "bounds": {
+            "min": [
+              -32767,
+              -31851,
+              -32635
+            ],
+            "max": [
+              32767,
+              31851,
+              32635
+            ],
+            "size": [
+              65534,
+              63702,
+              65270
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/stone-cube.json",
+        "boxes": 1122,
+        "voxel": 0.020449,
+        "source": "stone-cube.glb",
+        "sourceSha256": "b00558c87feb821d4600a59056ed0964c8db0d6d7f4778dd142113831b5d4891"
+      }
+    },
+    "stone-monolith": {
+      "label": "纵目纹立石",
+      "tier": "landmark",
+      "replaces": "jinsha/stone-monolith.glb",
+      "lods": [
+        {
+          "file": "stone-monolith.glb",
+          "triangles": 120000,
+          "bytes": 1934760,
+          "sha256": "c27dddfda41638cb7b352a3611b0ac847b80000b276750a1d6758fe9a6d182dd",
+          "bounds": {
+            "min": [
+              -20022,
+              -32767,
+              -28963
+            ],
+            "max": [
+              20022,
+              32767,
+              28963
+            ],
+            "size": [
+              40044,
+              65534,
+              57926
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "stone-monolith-lod1.glb",
+          "triangles": 39994,
+          "bytes": 1168140,
+          "sha256": "c41c5d1f8ad0d2a5c26904db6cc2f668b0d3c46654626a96027bcdac46ab2879",
+          "bounds": {
+            "min": [
+              -20022,
+              -32767,
+              -28967
+            ],
+            "max": [
+              20022,
+              32767,
+              28967
+            ],
+            "size": [
+              40044,
+              65534,
+              57934
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "stone-monolith-lod2.glb",
+          "triangles": 7996,
+          "bytes": 335752,
+          "sha256": "3aa07231b316f13835794114d45b7e4ec2446980c8e714a12bea2ea304efa65a",
+          "bounds": {
+            "min": [
+              -19974,
+              -32767,
+              -28955
+            ],
+            "max": [
+              19974,
+              32767,
+              28955
+            ],
+            "size": [
+              39948,
+              65534,
+              57910
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "stone-monolith-lod3.glb",
+          "triangles": 1998,
+          "bytes": 102888,
+          "sha256": "59089abd177e930a1e0c2d0a866e712f1b2e32a11b9e3567a86f2090d9268b4a",
+          "sourceTriangles": 1498916,
+          "bounds": {
+            "min": [
+              -0.297546,
+              -0.489532,
+              -0.432312
+            ],
+            "max": [
+              0.294891,
+              0.487396,
+              0.42749
+            ]
+          },
+          "extra": "tools/build-h35-lod-extra.mjs",
+          "textureBytes": 196607,
+          "baseTextureBytes": 87381,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ],
+      "fitBounds": {
+        "min": [
+          -0.297569,
+          -0.489899,
+          -0.433183
+        ],
+        "max": [
+          0.299339,
+          0.489319,
+          0.432115
+        ],
+        "from": "stone-monolith-lod2.glb"
+      },
+      "collider": {
+        "file": "colliders/stone-monolith.json",
+        "boxes": 528,
+        "voxel": 0.020414,
+        "source": "stone-monolith.glb",
+        "sourceSha256": "c27dddfda41638cb7b352a3611b0ac847b80000b276750a1d6758fe9a6d182dd"
+      }
+    },
+    "stone-pillar": {
+      "label": "方形祭柱",
+      "tier": "landmark",
+      "replaces": "jinsha/stone-pillar.glb",
+      "lods": [
+        {
+          "file": "stone-pillar.glb",
+          "triangles": 119998,
+          "bytes": 1988700,
+          "sha256": "713813985845e7ade134d4eb902086a79809c8369e8151d33ab546bdb0468b1c",
+          "bounds": {
+            "min": [
+              -12581,
+              -32767,
+              -12305
+            ],
+            "max": [
+              12581,
+              32767,
+              12305
+            ],
+            "size": [
+              25162,
+              65534,
+              24610
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "stone-pillar-lod1.glb",
+          "triangles": 39992,
+          "bytes": 1295292,
+          "sha256": "111bddf666d4932f48daea980a7cccba0a5c53b70ee9171d267ef706fab3ec0a",
+          "bounds": {
+            "min": [
+              -12533,
+              -32767,
+              -12301
+            ],
+            "max": [
+              12533,
+              32767,
+              12301
+            ],
+            "size": [
+              25066,
+              65534,
+              24602
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "stone-pillar-lod2.glb",
+          "triangles": 8000,
+          "bytes": 385140,
+          "sha256": "6ace9346734738b1232659386edb7a341f28b91b05c0c57fc8edf5295559d4fb",
+          "bounds": {
+            "min": [
+              -12573,
+              -32767,
+              -12341
+            ],
+            "max": [
+              12573,
+              32767,
+              12341
+            ],
+            "size": [
+              25146,
+              65534,
+              24682
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "stone-pillar-lod3.glb",
+          "triangles": 2000,
+          "bytes": 118784,
+          "sha256": "0266c8a5c603ec8a475f042643dc685a9c3eaa992bfec3a6bf576cde5423de79",
+          "sourceTriangles": 1454654,
+          "bounds": {
+            "min": [
+              -0.188568,
+              -0.489685,
+              -0.183609
+            ],
+            "max": [
+              0.186569,
+              0.487915,
+              0.181976
+            ]
+          },
+          "extra": "tools/build-h35-lod-extra.mjs",
+          "textureBytes": 196607,
+          "baseTextureBytes": 87381,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ],
+      "fitBounds": {
+        "min": [
+          -0.188557,
+          -0.489685,
+          -0.183593
+        ],
+        "max": [
+          0.186558,
+          0.487915,
+          0.1846
+        ],
+        "from": "stone-pillar-lod2.glb"
+      },
+      "collider": {
+        "file": "colliders/stone-pillar.json",
+        "boxes": 273,
+        "voxel": 0.020432,
+        "source": "stone-pillar.glb",
+        "sourceSha256": "713813985845e7ade134d4eb902086a79809c8369e8151d33ab546bdb0468b1c"
+      }
+    },
+    "stone-sculpture": {
+      "label": "石跪坐人像",
+      "tier": "landmark",
+      "replaces": "jinsha/stone-sculpture.glb",
+      "lods": [
+        {
+          "file": "stone-sculpture.glb",
+          "triangles": 119992,
+          "bytes": 1980944,
+          "sha256": "be4cfb4df5e44b37fd3d7303587cd81b1818c105f579acdb66da464e2c44073b",
+          "bounds": {
+            "min": [
+              -21794,
+              -32767,
+              -19886
+            ],
+            "max": [
+              21794,
+              32767,
+              19886
+            ],
+            "size": [
+              43588,
+              65534,
+              39772
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "stone-sculpture-lod1.glb",
+          "triangles": 39998,
+          "bytes": 1143876,
+          "sha256": "f4f35a55a9f25d194aa15d20d80d123b0e1a06f3a9b418e381db0c145d9de9c1",
+          "bounds": {
+            "min": [
+              -21810,
+              -32767,
+              -19890
+            ],
+            "max": [
+              21810,
+              32767,
+              19890
+            ],
+            "size": [
+              43620,
+              65534,
+              39780
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "stone-sculpture-lod2.glb",
+          "triangles": 7994,
+          "bytes": 355772,
+          "sha256": "09a6c22060d98e818ad0545daec28c28768e6e5a8666f02564bd8767ff9b652a",
+          "bounds": {
+            "min": [
+              -21818,
+              -32767,
+              -19826
+            ],
+            "max": [
+              21818,
+              32767,
+              19826
+            ],
+            "size": [
+              43636,
+              65534,
+              39652
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "stone-sculpture-lod3.glb",
+          "triangles": 3688,
+          "bytes": 142620,
+          "sha256": "c5418ad5571e51d6145569f381e567e668be649f9bab553c6457fd4840f1de5b",
+          "sourceTriangles": 1498534,
+          "bounds": {
+            "min": [
+              -0.318054,
+              -0.487823,
+              -0.293335
+            ],
+            "max": [
+              0.320923,
+              0.481354,
+              0.289459
+            ]
+          },
+          "extra": "tools/build-h35-lod-extra.mjs",
+          "textureBytes": 196607,
+          "baseTextureBytes": 87381,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ],
+      "fitBounds": {
+        "min": [
+          -0.325651,
+          -0.490234,
+          -0.294857
+        ],
+        "max": [
+          0.326201,
+          0.488739,
+          0.297481
+        ],
+        "from": "stone-sculpture-lod2.glb"
+      },
+      "collider": {
+        "file": "colliders/stone-sculpture.json",
+        "boxes": 699,
+        "voxel": 0.020437,
+        "source": "stone-sculpture.glb",
+        "sourceSha256": "be4cfb4df5e44b37fd3d7303587cd81b1818c105f579acdb66da464e2c44073b"
+      }
+    },
+    "stone-stair-a": {
+      "label": "夯土台阶 A",
+      "tier": "prop",
+      "replaces": "jinsha/stone-stair-a.glb",
+      "lods": [
+        {
+          "file": "stone-stair-a.glb",
+          "triangles": 59990,
+          "bytes": 1387884,
+          "sha256": "794ec94fe64344159477854da38cef06eaaa05aa5069879b133be8ecf12da67e",
+          "bounds": {
+            "min": [
+              -32767,
+              -23046,
+              -28131
+            ],
+            "max": [
+              32767,
+              23046,
+              28131
+            ],
+            "size": [
+              65534,
+              46092,
+              56262
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "stone-stair-a-lod1.glb",
+          "triangles": 19980,
+          "bytes": 823260,
+          "sha256": "60369591eb40096655a5220a22004e2d63bcdb4c3dcbd7d27b2fec40eb332aff",
+          "bounds": {
+            "min": [
+              -32767,
+              -23046,
+              -28075
+            ],
+            "max": [
+              32767,
+              23046,
+              28075
+            ],
+            "size": [
+              65534,
+              46092,
+              56150
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "stone-stair-a-lod2.glb",
+          "triangles": 4990,
+          "bytes": 258596,
+          "sha256": "7dc2845ca7eb725abaecd3327c6c001302784568718a955a98492e680298c8a7",
+          "bounds": {
+            "min": [
+              -32767,
+              -23162,
+              -28103
+            ],
+            "max": [
+              32767,
+              23162,
+              28103
+            ],
+            "size": [
+              65534,
+              46324,
+              56206
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "stone-stair-a-lod3.glb",
+          "triangles": 1452,
+          "bytes": 86660,
+          "sha256": "b4a64ad59a3c9a87e53a3bb11d7c5dfa30b346867c072e97e4d326dcbdfd4f51",
+          "sourceTriangles": 994886,
+          "bounds": {
+            "min": [
+              -0.481354,
+              -0.344849,
+              -0.410645
+            ],
+            "max": [
+              0.48288,
+              0.3349,
+              0.403625
+            ]
+          },
+          "extra": "tools/build-h35-lod-extra.mjs",
+          "textureBytes": 196607,
+          "baseTextureBytes": 87381,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ],
+      "fitBounds": {
+        "min": [
+          -0.487,
+          -0.344832,
+          -0.418012
+        ],
+        "max": [
+          0.486847,
+          0.34355,
+          0.417219
+        ],
+        "from": "stone-stair-a-lod2.glb"
+      },
+      "collider": {
+        "file": "colliders/stone-stair-a.json",
+        "boxes": 296,
+        "voxel": 0.020419,
+        "source": "stone-stair-a.glb",
+        "sourceSha256": "794ec94fe64344159477854da38cef06eaaa05aa5069879b133be8ecf12da67e"
+      }
+    },
+    "stone-stair-b": {
+      "label": "夯土台阶 B（转角）",
+      "tier": "prop",
+      "replaces": "jinsha/stone-stair-b.glb",
+      "lods": [
+        {
+          "file": "stone-stair-b.glb",
+          "triangles": 59986,
+          "bytes": 1466208,
+          "sha256": "b3e8ac203bca165b563ca96e2ec96dcf584f9db28d267e0b172f31e7561ccd14",
+          "bounds": {
+            "min": [
+              -32767,
+              -22834,
+              -29767
+            ],
+            "max": [
+              32767,
+              22834,
+              29767
+            ],
+            "size": [
+              65534,
+              45668,
+              59534
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "stone-stair-b-lod1.glb",
+          "triangles": 19982,
+          "bytes": 885392,
+          "sha256": "dfdff132e42c418b50ac544eca494ffb8a86af52dba3566a531dc269c228c666",
+          "bounds": {
+            "min": [
+              -32767,
+              -22774,
+              -29763
+            ],
+            "max": [
+              32767,
+              22774,
+              29763
+            ],
+            "size": [
+              65534,
+              45548,
+              59526
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "stone-stair-b-lod2.glb",
+          "triangles": 5000,
+          "bytes": 289872,
+          "sha256": "635dc2a9ae42a5652c7d4819e019cd285427963872311fef865bf737ff6f4c07",
+          "bounds": {
+            "min": [
+              -32767,
+              -22690,
+              -29655
+            ],
+            "max": [
+              32767,
+              22690,
+              29655
+            ],
+            "size": [
+              65534,
+              45380,
+              59310
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/stone-stair-b.json",
+        "boxes": 290,
+        "voxel": 0.020429,
+        "source": "stone-stair-b.glb",
+        "sourceSha256": "b3e8ac203bca165b563ca96e2ec96dcf584f9db28d267e0b172f31e7561ccd14"
+      }
+    },
+    "tang-stone-lantern": {
+      "label": "立鸟祭柱",
+      "tier": "landmark",
+      "replaces": "funes/tang-stone-lantern.glb",
+      "lods": [
+        {
+          "file": "tang-stone-lantern.glb",
+          "triangles": 119996,
+          "bytes": 1940960,
+          "sha256": "889c8726cbb54fd406458a585c42a8b1298a5dbeced4d435d518f755d9dfc787",
+          "bounds": {
+            "min": [
+              -10745,
+              -32767,
+              -10365
+            ],
+            "max": [
+              10745,
+              32767,
+              10365
+            ],
+            "size": [
+              21490,
+              65534,
+              20730
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "tang-stone-lantern-lod1.glb",
+          "triangles": 40000,
+          "bytes": 1320928,
+          "sha256": "d53ce79232fb3ac329955debe2a3b1894c45407a9ab1303fc6498478e6ef076c",
+          "bounds": {
+            "min": [
+              -10737,
+              -32767,
+              -10365
+            ],
+            "max": [
+              10737,
+              32767,
+              10365
+            ],
+            "size": [
+              21474,
+              65534,
+              20730
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "tang-stone-lantern-lod2.glb",
+          "triangles": 7998,
+          "bytes": 397968,
+          "sha256": "4c06e8c782c3deb4958f9b44e0e9eae9469b1f5f3a729920066215238d1bef25",
+          "bounds": {
+            "min": [
+              -10745,
+              -32767,
+              -10357
+            ],
+            "max": [
+              10745,
+              32767,
+              10357
+            ],
+            "size": [
+              21490,
+              65534,
+              20714
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/tang-stone-lantern.json",
+        "boxes": 155,
+        "voxel": 0.020435,
+        "source": "tang-stone-lantern.glb",
+        "sourceSha256": "889c8726cbb54fd406458a585c42a8b1298a5dbeced4d435d518f755d9dfc787"
+      }
+    },
+    "xizi-pagoda": {
+      "label": "三层收分祭台",
+      "tier": "landmark",
+      "replaces": "funes/xizi-pagoda.glb",
+      "lods": [
+        {
+          "file": "xizi-pagoda.glb",
+          "triangles": 119976,
+          "bytes": 1969052,
+          "sha256": "4abb8733e05ffb6e632a44013c83a8942c326dc94d0df77cc619fd373d258d88",
+          "bounds": {
+            "min": [
+              -24911,
+              -32767,
+              -23822
+            ],
+            "max": [
+              24911,
+              32767,
+              23822
+            ],
+            "size": [
+              49822,
+              65534,
+              47644
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "xizi-pagoda-lod1.glb",
+          "triangles": 39984,
+          "bytes": 1148864,
+          "sha256": "7563b20f3bb59c8218ff8079c700d511a4e38cea613103117c46f0d757d05925",
+          "bounds": {
+            "min": [
+              -24947,
+              -32767,
+              -23850
+            ],
+            "max": [
+              24947,
+              32767,
+              23850
+            ],
+            "size": [
+              49894,
+              65534,
+              47700
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "xizi-pagoda-lod2.glb",
+          "triangles": 7998,
+          "bytes": 346276,
+          "sha256": "2b28cebf48580b3b96644e5fc065dd1f0e765e74ffd3f619ee99bff1cc62411c",
+          "bounds": {
+            "min": [
+              -24951,
+              -32767,
+              -23846
+            ],
+            "max": [
+              24951,
+              32767,
+              23846
+            ],
+            "size": [
+              49902,
+              65534,
+              47692
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "xizi-pagoda-lod3.glb",
+          "triangles": 2566,
+          "bytes": 119868,
+          "sha256": "ac8b55797c3a5e95d780157fdd8b335121d64cd72d399a01a1ae658f9b15509a",
+          "sourceTriangles": 1498728,
+          "bounds": {
+            "min": [
+              -0.368347,
+              -0.490356,
+              -0.350067
+            ],
+            "max": [
+              0.36554,
+              0.489258,
+              0.351563
+            ]
+          },
+          "extra": "tools/build-h35-lod-extra.mjs",
+          "textureBytes": 196607,
+          "baseTextureBytes": 87381,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ],
+      "fitBounds": {
+        "min": [
+          -0.373737,
+          -0.490356,
+          -0.356546
+        ],
+        "max": [
+          0.372974,
+          0.490265,
+          0.357095
+        ],
+        "from": "xizi-pagoda-lod2.glb"
+      },
+      "collider": {
+        "file": "colliders/xizi-pagoda.json",
+        "boxes": 472,
+        "voxel": 0.020473,
+        "source": "xizi-pagoda.glb",
+        "sourceSha256": "4abb8733e05ffb6e632a44013c83a8942c326dc94d0df77cc619fd373d258d88"
+      }
+    },
+    "miaozhan-vajra-pagoda": {
+      "label": "覆斗形大祭坛",
+      "tier": "landmark",
+      "replaces": "funes/miaozhan-vajra-pagoda.glb",
+      "lods": [
+        {
+          "file": "miaozhan-vajra-pagoda.glb",
+          "triangles": 119992,
+          "bytes": 1979656,
+          "sha256": "3c1a42915fa8581c62be2501166ed71c0344b989d824c58b3172513b8a1865a1",
+          "bounds": {
+            "min": [
+              -32319,
+              -15753,
+              -32767
+            ],
+            "max": [
+              32319,
+              15753,
+              32767
+            ],
+            "size": [
+              64638,
+              31506,
+              65534
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "miaozhan-vajra-pagoda-lod1.glb",
+          "triangles": 39994,
+          "bytes": 1152612,
+          "sha256": "30147350a57801c6be8ec9c3b91c2395546e53584b5fd0ef352c18a4d31aa42f",
+          "bounds": {
+            "min": [
+              -32331,
+              -15773,
+              -32767
+            ],
+            "max": [
+              32331,
+              15773,
+              32767
+            ],
+            "size": [
+              64662,
+              31546,
+              65534
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "miaozhan-vajra-pagoda-lod2.glb",
+          "triangles": 8000,
+          "bytes": 344204,
+          "sha256": "3cd19c572fa8df3f080b9ada69c85afb41e5bd9b9f344f589e29d61c4c7d8ebd",
+          "bounds": {
+            "min": [
+              -32251,
+              -15665,
+              -32767
+            ],
+            "max": [
+              32251,
+              15665,
+              32767
+            ],
+            "size": [
+              64502,
+              31330,
+              65534
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/miaozhan-vajra-pagoda.json",
+        "boxes": 415,
+        "voxel": 0.017988,
+        "source": "miaozhan-vajra-pagoda.glb",
+        "sourceSha256": "3c1a42915fa8581c62be2501166ed71c0344b989d824c58b3172513b8a1865a1"
+      }
+    },
+    "taixu-relic-stupa": {
+      "label": "山形神树基座",
+      "tier": "landmark",
+      "replaces": "funes/taixu-relic-stupa.glb",
+      "lods": [
+        {
+          "file": "taixu-relic-stupa.glb",
+          "triangles": 119994,
+          "bytes": 1864192,
+          "sha256": "750f31b662505c45dd4dfdb56b8385ee45bf2fe4d36ea934378449fdf6e2a0a9",
+          "bounds": {
+            "min": [
+              -32767,
+              -24318,
+              -32535
+            ],
+            "max": [
+              32767,
+              24318,
+              32535
+            ],
+            "size": [
+              65534,
+              48636,
+              65070
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "taixu-relic-stupa-lod1.glb",
+          "triangles": 39998,
+          "bytes": 1102208,
+          "sha256": "d322b65285e76b499ddee7daa6a87d5372fc9be041e1f8647009a88653610efe",
+          "bounds": {
+            "min": [
+              -32767,
+              -24314,
+              -32495
+            ],
+            "max": [
+              32767,
+              24314,
+              32495
+            ],
+            "size": [
+              65534,
+              48628,
+              64990
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "taixu-relic-stupa-lod2.glb",
+          "triangles": 8000,
+          "bytes": 326760,
+          "sha256": "930f815037e50cc61e1c0899ca6a23b74a15129ead019cdbb08bc4fb3dc2b53d",
+          "bounds": {
+            "min": [
+              -32767,
+              -24278,
+              -32471
+            ],
+            "max": [
+              32767,
+              24278,
+              32471
+            ],
+            "size": [
+              65534,
+              48556,
+              64942
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/taixu-relic-stupa.json",
+        "boxes": 594,
+        "voxel": 0.020451,
+        "source": "taixu-relic-stupa.glb",
+        "sourceSha256": "750f31b662505c45dd4dfdb56b8385ee45bf2fe4d36ea934378449fdf6e2a0a9"
+      }
+    },
+    "hakka-migration-stele": {
+      "label": "石璧立石",
+      "tier": "landmark",
+      "replaces": "funes/hakka-migration-stele.glb",
+      "lods": [
+        {
+          "file": "hakka-migration-stele.glb",
+          "triangles": 119992,
+          "bytes": 1916640,
+          "sha256": "92e0460930ca51ec7680a3f7d1a89e869eeb15ea2076846a3edfa3dbc7cf8fa9",
+          "bounds": {
+            "min": [
+              -16758,
+              -32767,
+              -28403
+            ],
+            "max": [
+              16758,
+              32767,
+              28403
+            ],
+            "size": [
+              33516,
+              65534,
+              56806
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "hakka-migration-stele-lod1.glb",
+          "triangles": 40000,
+          "bytes": 1131252,
+          "sha256": "1306d49c85065b0920b1884c732ccfb8cbf12fb69cf24b1a76c183c7ce4c90ab",
+          "bounds": {
+            "min": [
+              -16754,
+              -32767,
+              -28395
+            ],
+            "max": [
+              16754,
+              32767,
+              28395
+            ],
+            "size": [
+              33508,
+              65534,
+              56790
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "hakka-migration-stele-lod2.glb",
+          "triangles": 7998,
+          "bytes": 333820,
+          "sha256": "0a356eccfa73164f1f3eda67e847c6be85175476de09b08da6587a6e8bdc234a",
+          "bounds": {
+            "min": [
+              -16746,
+              -32767,
+              -28383
+            ],
+            "max": [
+              16746,
+              32767,
+              28383
+            ],
+            "size": [
+              33492,
+              65534,
+              56766
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/hakka-migration-stele.json",
+        "boxes": 295,
+        "voxel": 0.020437,
+        "source": "hakka-migration-stele.glb",
+        "sourceSha256": "92e0460930ca51ec7680a3f7d1a89e869eeb15ea2076846a3edfa3dbc7cf8fa9"
+      }
+    },
+    "duan-alliance-stele": {
+      "label": "石璋形立石",
+      "tier": "landmark",
+      "replaces": "funes/duan-alliance-stele.glb",
+      "lods": [
+        {
+          "file": "duan-alliance-stele.glb",
+          "triangles": 119998,
+          "bytes": 1914124,
+          "sha256": "5c4fe533e398fd58c071b1bf3fb485e89004c8c4a7f1f736ae9da19347f2ec44",
+          "bounds": {
+            "min": [
+              -3804,
+              -32767,
+              -16313
+            ],
+            "max": [
+              3804,
+              32767,
+              16313
+            ],
+            "size": [
+              7608,
+              65534,
+              32626
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "duan-alliance-stele-lod1.glb",
+          "triangles": 40000,
+          "bytes": 1311576,
+          "sha256": "c5f09d30e03a64511f276af634ac0c08ebf0ca44f0fdb2a41feb6aed8cdbc775",
+          "bounds": {
+            "min": [
+              -3808,
+              -32767,
+              -16305
+            ],
+            "max": [
+              3808,
+              32767,
+              16305
+            ],
+            "size": [
+              7616,
+              65534,
+              32610
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "duan-alliance-stele-lod2.glb",
+          "triangles": 7996,
+          "bytes": 393924,
+          "sha256": "1611a16604681df7bbe937c49ecd38faa7b951c2247bb0179bfe4df0402e3d20",
+          "bounds": {
+            "min": [
+              -3796,
+              -32767,
+              -16289
+            ],
+            "max": [
+              3796,
+              32767,
+              16289
+            ],
+            "size": [
+              7592,
+              65534,
+              32578
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/duan-alliance-stele.json",
+        "boxes": 143,
+        "voxel": 0.020435,
+        "source": "duan-alliance-stele.glb",
+        "sourceSha256": "5c4fe533e398fd58c071b1bf3fb485e89004c8c4a7f1f736ae9da19347f2ec44"
+      }
+    },
+    "confucius-east-luduan": {
+      "label": "古蜀石虎",
+      "tier": "landmark",
+      "replaces": "funes/confucius-east-luduan.glb",
+      "lods": [
+        {
+          "file": "confucius-east-luduan.glb",
+          "triangles": 119994,
+          "bytes": 1923944,
+          "sha256": "e92a8c01732f065dc703e3c4a2cc5325dd5e62e9b50e1f5fa964cfb01ee5ed04",
+          "bounds": {
+            "min": [
+              -24987,
+              -32767,
+              -16494
+            ],
+            "max": [
+              24987,
+              32767,
+              16494
+            ],
+            "size": [
+              49974,
+              65534,
+              32988
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "confucius-east-luduan-lod1.glb",
+          "triangles": 39998,
+          "bytes": 1122004,
+          "sha256": "c8579761c5563e956f8d9e146fea69c92b1c3d215ea11c978181074928bbbb9e",
+          "bounds": {
+            "min": [
+              -24987,
+              -32767,
+              -16478
+            ],
+            "max": [
+              24987,
+              32767,
+              16478
+            ],
+            "size": [
+              49974,
+              65534,
+              32956
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "confucius-east-luduan-lod2.glb",
+          "triangles": 7994,
+          "bytes": 331572,
+          "sha256": "33eb8cb196845ac92bd23586961e10a14b33d1c7d0fd6a830d93fc93965fc4fc",
+          "bounds": {
+            "min": [
+              -24923,
+              -32767,
+              -16462
+            ],
+            "max": [
+              24923,
+              32767,
+              16462
+            ],
+            "size": [
+              49846,
+              65534,
+              32924
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/confucius-east-luduan.json",
+        "boxes": 628,
+        "voxel": 0.020438,
+        "source": "confucius-east-luduan.glb",
+        "sourceSha256": "e92a8c01732f065dc703e3c4a2cc5325dd5e62e9b50e1f5fa964cfb01ee5ed04"
+      }
+    },
+    "reef-outcrop-b": {
+      "label": "礁岩 B（层状露头）",
+      "tier": "prop",
+      "replaces": "open/pbr-rock-07.glb",
+      "lods": [
+        {
+          "file": "reef-outcrop-b.glb",
+          "triangles": 59978,
+          "bytes": 1507580,
+          "sha256": "bb7d2d62753c2a642c7b774240ecdee0f11cea9d9453a99c6e43bbfb486a904f",
+          "bounds": {
+            "min": [
+              -23410,
+              -28891,
+              -32767
+            ],
+            "max": [
+              23410,
+              28891,
+              32767
+            ],
+            "size": [
+              46820,
+              57782,
+              65534
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "reef-outcrop-b-lod1.glb",
+          "triangles": 19988,
+          "bytes": 969256,
+          "sha256": "8dc851724be30f536ff66a33f56d10221cd23d26499b04b4c8240cd5d8ac26f0",
+          "bounds": {
+            "min": [
+              -23414,
+              -28891,
+              -32767
+            ],
+            "max": [
+              23414,
+              28891,
+              32767
+            ],
+            "size": [
+              46828,
+              57782,
+              65534
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "reef-outcrop-b-lod2.glb",
+          "triangles": 5308,
+          "bytes": 331328,
+          "sha256": "42b4bf8fd2ec76552451cc209822937fcc7bd1f24c73c20433aec5355c92f015",
+          "bounds": {
+            "min": [
+              -23114,
+              -28823,
+              -32767
+            ],
+            "max": [
+              23114,
+              28823,
+              32767
+            ],
+            "size": [
+              46228,
+              57646,
+              65534
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ]
+    },
+    "reef-boulder-c": {
+      "label": "礁岩 C（裂隙巨石）",
+      "tier": "prop",
+      "replaces": "open/pbr-boulder-01.glb",
+      "lods": [
+        {
+          "file": "reef-boulder-c.glb",
+          "triangles": 59998,
+          "bytes": 1508984,
+          "sha256": "183f2db21547a5dd75cbb8b2881d63ff05007c1446bd08200046c767568b7651",
+          "bounds": {
+            "min": [
+              -25359,
+              -30307,
+              -32767
+            ],
+            "max": [
+              25359,
+              30307,
+              32767
+            ],
+            "size": [
+              50718,
+              60614,
+              65534
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "reef-boulder-c-lod1.glb",
+          "triangles": 19992,
+          "bytes": 893480,
+          "sha256": "ff66e34ca11d83e7ed6bc5fa40ba5c71a105a8a72b65ee621156de9be8e19b5e",
+          "bounds": {
+            "min": [
+              -25319,
+              -30303,
+              -32767
+            ],
+            "max": [
+              25319,
+              30303,
+              32767
+            ],
+            "size": [
+              50638,
+              60606,
+              65534
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "reef-boulder-c-lod2.glb",
+          "triangles": 5000,
+          "bytes": 301464,
+          "sha256": "c7682ea841391482b858f8f429010336e2f8666b382b8fe6c4c01b28f529f8cd",
+          "bounds": {
+            "min": [
+              -25391,
+              -30543,
+              -32767
+            ],
+            "max": [
+              25391,
+              30543,
+              32767
+            ],
+            "size": [
+              50782,
+              61086,
+              65534
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ]
+    },
+    "reef-arch": {
+      "label": "礁岩拱门",
+      "tier": "landmark",
+      "replaces": null,
+      "lods": [
+        {
+          "file": "reef-arch.glb",
+          "triangles": 119956,
+          "bytes": 2105404,
+          "sha256": "5079878f8ebf4e165dbd321516beaec3dab587341cc51dfddebfdd83e1d80441",
+          "bounds": {
+            "min": [
+              -21214,
+              -26547,
+              -32767
+            ],
+            "max": [
+              21214,
+              26547,
+              32767
+            ],
+            "size": [
+              42428,
+              53094,
+              65534
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "reef-arch-lod1.glb",
+          "triangles": 39998,
+          "bytes": 1298620,
+          "sha256": "5c1bf58583264ff4421e21a35ed4160d055f70ee4ea76846bd259491a86bd102",
+          "bounds": {
+            "min": [
+              -21218,
+              -26551,
+              -32767
+            ],
+            "max": [
+              21218,
+              26551,
+              32767
+            ],
+            "size": [
+              42436,
+              53102,
+              65534
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "reef-arch-lod2.glb",
+          "triangles": 8000,
+          "bytes": 415232,
+          "sha256": "402c3495bb4c96f256f7863350051cd7e85c440bde36b51c7580fb9351db19ad",
+          "bounds": {
+            "min": [
+              -20958,
+              -26523,
+              -32767
+            ],
+            "max": [
+              20958,
+              26523,
+              32767
+            ],
+            "size": [
+              41916,
+              53046,
+              65534
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/reef-arch.json",
+        "boxes": 1128,
+        "voxel": 0.01798,
+        "source": "reef-arch.glb",
+        "sourceSha256": "5079878f8ebf4e165dbd321516beaec3dab587341cc51dfddebfdd83e1d80441"
+      }
+    },
+    "reef-pinnacle": {
+      "label": "礁岩尖峰",
+      "tier": "landmark",
+      "replaces": null,
+      "lods": [
+        {
+          "file": "reef-pinnacle.glb",
+          "triangles": 119998,
+          "bytes": 1982048,
+          "sha256": "9d478da077927e94223201546dd86bff664d520888fe7a6fe4d4045d88b3f7ed",
+          "bounds": {
+            "min": [
+              -18430,
+              -32767,
+              -21606
+            ],
+            "max": [
+              18430,
+              32767,
+              21606
+            ],
+            "size": [
+              36860,
+              65534,
+              43212
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "reef-pinnacle-lod1.glb",
+          "triangles": 40000,
+          "bytes": 1256764,
+          "sha256": "9b72415457ffb8688f73821c6074eb90433fff6fea3edab4a06e7f02efa73231",
+          "bounds": {
+            "min": [
+              -18418,
+              -32767,
+              -21606
+            ],
+            "max": [
+              18418,
+              32767,
+              21606
+            ],
+            "size": [
+              36836,
+              65534,
+              43212
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "reef-pinnacle-lod2.glb",
+          "triangles": 7996,
+          "bytes": 387800,
+          "sha256": "e4c794d3eed3aaaf15da2ec574657fc7bf486017b8ee9d7ccf1682f677e48707",
+          "bounds": {
+            "min": [
+              -18082,
+              -32767,
+              -21606
+            ],
+            "max": [
+              18082,
+              32767,
+              21606
+            ],
+            "size": [
+              36164,
+              65534,
+              43212
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/reef-pinnacle.json",
+        "boxes": 588,
+        "voxel": 0.017981,
+        "source": "reef-pinnacle.glb",
+        "sourceSha256": "9d478da077927e94223201546dd86bff664d520888fe7a6fe4d4045d88b3f7ed"
+      }
+    },
+    "sediment-shelf-slab": {
+      "label": "层状沉积岩板",
+      "tier": "prop",
+      "replaces": null,
+      "lods": [
+        {
+          "file": "sediment-shelf-slab.glb",
+          "triangles": 59994,
+          "bytes": 1488948,
+          "sha256": "1331920e637acdcd4ada71e43cc7370d55c80524b3ff85dfc1ed5d3ed7d06269",
+          "bounds": {
+            "min": [
+              -32767,
+              -17002,
+              -19338
+            ],
+            "max": [
+              32767,
+              17002,
+              19338
+            ],
+            "size": [
+              65534,
+              34004,
+              38676
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "sediment-shelf-slab-lod1.glb",
+          "triangles": 19986,
+          "bytes": 1118044,
+          "sha256": "1c4efc3b47c0ff4224f7393cc3085ad652f4992b6c68d30e7fa9a77cbf65efab",
+          "bounds": {
+            "min": [
+              -32767,
+              -17006,
+              -19346
+            ],
+            "max": [
+              32767,
+              17006,
+              19346
+            ],
+            "size": [
+              65534,
+              34012,
+              38692
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "sediment-shelf-slab-lod2.glb",
+          "triangles": 4998,
+          "bytes": 365640,
+          "sha256": "f1cbca1fe625557f8f38359e6f04630c9c7f5ab382f6f9b8280554210d4d9552",
+          "bounds": {
+            "min": [
+              -32767,
+              -17058,
+              -19238
+            ],
+            "max": [
+              32767,
+              17058,
+              19238
+            ],
+            "size": [
+              65534,
+              34116,
+              38476
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ]
+    },
+    "rubble-pile": {
+      "label": "碎石堆",
+      "tier": "prop",
+      "replaces": null,
+      "lods": [
+        {
+          "file": "rubble-pile.glb",
+          "triangles": 59970,
+          "bytes": 1636728,
+          "sha256": "9f75a8e10de75db3b50aad5cbfe319e03e71dd7229712f93d0e2681ef83a2fd4",
+          "bounds": {
+            "min": [
+              -29551,
+              -22322,
+              -32767
+            ],
+            "max": [
+              29551,
+              22322,
+              32767
+            ],
+            "size": [
+              59102,
+              44644,
+              65534
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "rubble-pile-lod1.glb",
+          "triangles": 19978,
+          "bytes": 1275780,
+          "sha256": "dacabb97b94701700cff01e472a160c537db463fec57cb2e9d2c47d5ea531a7c",
+          "bounds": {
+            "min": [
+              -29631,
+              -22286,
+              -32767
+            ],
+            "max": [
+              29631,
+              22286,
+              32767
+            ],
+            "size": [
+              59262,
+              44572,
+              65534
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "rubble-pile-lod2.glb",
+          "triangles": 9054,
+          "bytes": 485576,
+          "sha256": "6ec5a3a49971fdb5837895a52c0c2bb5a727cd8a8942cca900cfad00ade34fd7",
+          "bounds": {
+            "min": [
+              -29643,
+              -21942,
+              -32767
+            ],
+            "max": [
+              29643,
+              21942,
+              32767
+            ],
+            "size": [
+              59286,
+              43884,
+              65534
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ]
+    },
+    "giant-clam": {
+      "label": "砗磲",
+      "tier": "prop",
+      "replaces": null,
+      "lods": [
+        {
+          "file": "giant-clam.glb",
+          "triangles": 60000,
+          "bytes": 1610960,
+          "sha256": "9d852542f9606643ec6d33028d79cc04009bba80b871c2fa5f02660dfd75eb5c",
+          "bounds": {
+            "min": [
+              -22262,
+              -32767,
+              -32279
+            ],
+            "max": [
+              22262,
+              32767,
+              32279
+            ],
+            "size": [
+              44524,
+              65534,
+              64558
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "giant-clam-lod1.glb",
+          "triangles": 19988,
+          "bytes": 1155748,
+          "sha256": "a2ce46171d158e3bf9d0b1922896809477c6ff963fb9695d5a601d2f3c257d38",
+          "bounds": {
+            "min": [
+              -22298,
+              -32767,
+              -32331
+            ],
+            "max": [
+              22298,
+              32767,
+              32331
+            ],
+            "size": [
+              44596,
+              65534,
+              64662
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "giant-clam-lod2.glb",
+          "triangles": 6122,
+          "bytes": 400004,
+          "sha256": "ec0826dcd4626380236c1a9ef27a087841747071dee2ecedb521ad4c85e18d6c",
+          "bounds": {
+            "min": [
+              -22338,
+              -32767,
+              -32303
+            ],
+            "max": [
+              22338,
+              32767,
+              32303
+            ],
+            "size": [
+              44676,
+              65534,
+              64606
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ]
+    },
+    "whale-bones": {
+      "label": "鲸骨（椎骨与肋骨）",
+      "tier": "prop",
+      "replaces": null,
+      "lods": [
+        {
+          "file": "whale-bones.glb",
+          "triangles": 59990,
+          "bytes": 1576424,
+          "sha256": "a0c2a657aac1293415a9c614633fcf4a1e34fecd313080d56d7e0fb3ae6041f5",
+          "bounds": {
+            "min": [
+              -15213,
+              -32767,
+              -32499
+            ],
+            "max": [
+              15213,
+              32767,
+              32499
+            ],
+            "size": [
+              30426,
+              65534,
+              64998
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "whale-bones-lod1.glb",
+          "triangles": 19984,
+          "bytes": 1038448,
+          "sha256": "6a2db9271c011c1f3361fbfa3431bb2b1b81d48bdf0b9f1e52528599692cf353",
+          "bounds": {
+            "min": [
+              -15157,
+              -32767,
+              -32467
+            ],
+            "max": [
+              15157,
+              32767,
+              32467
+            ],
+            "size": [
+              30314,
+              65534,
+              64934
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "whale-bones-lod2.glb",
+          "triangles": 5740,
+          "bytes": 367820,
+          "sha256": "f8fb9041a3cf268b226b448f0f5cd0bbd0b5133d3b95a5237512c290a5435cf3",
+          "bounds": {
+            "min": [
+              -14917,
+              -32767,
+              -32455
+            ],
+            "max": [
+              14917,
+              32767,
+              32455
+            ],
+            "size": [
+              29834,
+              65534,
+              64910
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ]
+    },
+    "giant-shell": {
+      "label": "大海螺壳",
+      "tier": "prop",
+      "replaces": null,
+      "lods": [
+        {
+          "file": "giant-shell.glb",
+          "triangles": 59994,
+          "bytes": 1517876,
+          "sha256": "ccff8e3cb659172e0e2f32637d331995eb6d72bcf9425cae49c224b7cf21574f",
+          "bounds": {
+            "min": [
+              -19390,
+              -32767,
+              -21638
+            ],
+            "max": [
+              19390,
+              32767,
+              21638
+            ],
+            "size": [
+              38780,
+              65534,
+              43276
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "giant-shell-lod1.glb",
+          "triangles": 19994,
+          "bytes": 1105168,
+          "sha256": "c560c262487eb2e57f1559e44629a6f85e3721f1cfd946ba2ae4d0fdf9d0d3c3",
+          "bounds": {
+            "min": [
+              -19390,
+              -32767,
+              -21618
+            ],
+            "max": [
+              19390,
+              32767,
+              21618
+            ],
+            "size": [
+              38780,
+              65534,
+              43236
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "giant-shell-lod2.glb",
+          "triangles": 4996,
+          "bytes": 367044,
+          "sha256": "e3de9c8298dd456282754d832a1fa910f5f6eb2c4d01b16056b89272f269362f",
+          "bounds": {
+            "min": [
+              -19378,
+              -32767,
+              -21650
+            ],
+            "max": [
+              19378,
+              32767,
+              21650
+            ],
+            "size": [
+              38756,
+              65534,
+              43300
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ]
+    },
+    "sunbird": {
+      "label": "太阳神鸟金饰",
+      "tier": "mid",
+      "replaces": "jinsha/sunbird-emblem.glb",
+      "lods": [
+        {
+          "file": "sunbird.glb",
+          "triangles": 299994,
+          "bytes": 16365620,
+          "sha256": "9d7deee92e68ac95faced88ee40d6ab15f741a409dfaf02689c591477c02da88",
+          "bounds": {
+            "min": [
+              -1952,
+              -32767,
+              -32627
+            ],
+            "max": [
+              1952,
+              32767,
+              32627
+            ],
+            "size": [
+              3904,
+              65534,
+              65254
+            ]
+          },
+          "textureBytes": 22369621,
+          "baseTextureBytes": 22369621,
+          "textureFormat": "ktx2:uastc-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "sunbird-lod1.glb",
+          "triangles": 59986,
+          "bytes": 2772024,
+          "sha256": "aaaa5a74926f958fb1f83a6220957d7df77a0454c0b521d5a25c324eb2813985",
+          "bounds": {
+            "min": [
+              -1944,
+              -32767,
+              -32631
+            ],
+            "max": [
+              1944,
+              32767,
+              32631
+            ],
+            "size": [
+              3888,
+              65534,
+              65262
+            ]
+          },
+          "textureBytes": 8388607,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        },
+        {
+          "file": "sunbird-lod2.glb",
+          "triangles": 10000,
+          "bytes": 1243528,
+          "sha256": "a68760b2d822fce7cbada076b2a9e0b5742c605f98846d9563e0732388925cc5",
+          "bounds": {
+            "min": [
+              -1940,
+              -32767,
+              -32663
+            ],
+            "max": [
+              1940,
+              32767,
+              32663
+            ],
+            "size": [
+              3880,
+              65534,
+              65326
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/sunbird.json",
+        "boxes": 157,
+        "voxel": 0.026154,
+        "source": "sunbird-lod1.glb",
+        "sourceSha256": "aaaa5a74926f958fb1f83a6220957d7df77a0454c0b521d5a25c324eb2813985"
+      }
+    },
+    "bronze-zun": {
+      "label": "青铜大口尊",
+      "tier": "mid",
+      "replaces": "second/second-bronze-ritual-vessel.glb",
+      "lods": [
+        {
+          "file": "bronze-zun.glb",
+          "triangles": 299998,
+          "bytes": 14699004,
+          "sha256": "8adfe4f8786f68f60ea391eb28d6093ae49f9dc771ec17f623701e8545d6e00d",
+          "bounds": {
+            "min": [
+              -25399,
+              -32767,
+              -24074
+            ],
+            "max": [
+              25399,
+              32767,
+              24074
+            ],
+            "size": [
+              50798,
+              65534,
+              48148
+            ]
+          },
+          "textureBytes": 22369621,
+          "baseTextureBytes": 22369621,
+          "textureFormat": "ktx2:uastc-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "bronze-zun-lod1.glb",
+          "triangles": 59994,
+          "bytes": 3363416,
+          "sha256": "69ae68ee56ecba59360059dc4118045e90378e994f5d2e48897045fffb789bb5",
+          "bounds": {
+            "min": [
+              -25375,
+              -32767,
+              -24070
+            ],
+            "max": [
+              25375,
+              32767,
+              24070
+            ],
+            "size": [
+              50750,
+              65534,
+              48140
+            ]
+          },
+          "textureBytes": 12582911,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        },
+        {
+          "file": "bronze-zun-lod2.glb",
+          "triangles": 9998,
+          "bytes": 968428,
+          "sha256": "a5664487885f12ef1d10f92a49702d49cd1f5b2f50009d563ff8c5e90d056954",
+          "bounds": {
+            "min": [
+              -25275,
+              -32767,
+              -24074
+            ],
+            "max": [
+              25275,
+              32767,
+              24074
+            ],
+            "size": [
+              50550,
+              65534,
+              48148
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/bronze-zun.json",
+        "boxes": 1163,
+        "voxel": 0.020417,
+        "source": "bronze-zun-lod1.glb",
+        "sourceSha256": "69ae68ee56ecba59360059dc4118045e90378e994f5d2e48897045fffb789bb5"
+      }
+    },
+    "turtle-grid": {
+      "label": "龟背形网格状器",
+      "tier": "mid",
+      "replaces": "second/second-rusty-metal-grate.glb",
+      "lods": [
+        {
+          "file": "turtle-grid.glb",
+          "triangles": 299988,
+          "bytes": 14010284,
+          "sha256": "e99fd46e96bec89302e8ddc203d46f2637dcc926cce0f864443bc8c16e02c8c6",
+          "bounds": {
+            "min": [
+              -32767,
+              -13361,
+              -22018
+            ],
+            "max": [
+              32767,
+              13361,
+              22018
+            ],
+            "size": [
+              65534,
+              26722,
+              44036
+            ]
+          },
+          "textureBytes": 22369621,
+          "baseTextureBytes": 22369621,
+          "textureFormat": "ktx2:uastc-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "turtle-grid-lod1.glb",
+          "triangles": 59988,
+          "bytes": 2761868,
+          "sha256": "da5125cadb3160da5cfff817fad6337898a3e8be754b182b47cd7fdb89327b83",
+          "bounds": {
+            "min": [
+              -32767,
+              -13361,
+              -22010
+            ],
+            "max": [
+              32767,
+              13361,
+              22010
+            ],
+            "size": [
+              65534,
+              26722,
+              44020
+            ]
+          },
+          "textureBytes": 8388607,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        },
+        {
+          "file": "turtle-grid-lod2.glb",
+          "triangles": 10000,
+          "bytes": 1088656,
+          "sha256": "36540c4dd97917dae72af7aed865191b19480ea9a2d935889b8544955a4137d3",
+          "bounds": {
+            "min": [
+              -32767,
+              -13345,
+              -22102
+            ],
+            "max": [
+              32767,
+              13345,
+              22102
+            ],
+            "size": [
+              65534,
+              26690,
+              44204
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/turtle-grid.json",
+        "boxes": 1581,
+        "voxel": 0.01337,
+        "source": "turtle-grid-lod1.glb",
+        "sourceSha256": "da5125cadb3160da5cfff817fad6337898a3e8be754b182b47cd7fdb89327b83"
+      }
+    },
+    "mirror-kuihua": {
+      "label": "唐 · 八瓣葵花鸾鸟铜镜",
+      "tier": "landmark",
+      "replaces": null,
+      "lods": [
+        {
+          "file": "mirror-kuihua.glb",
+          "triangles": 120000,
+          "bytes": 1959144,
+          "sha256": "ef9fdd8023afa3ef30438d995e0cd3fc01c64735bac4096df07bb8330bd10c20",
+          "bounds": {
+            "min": [
+              -32751,
+              -32767,
+              -4244
+            ],
+            "max": [
+              32751,
+              32767,
+              4244
+            ],
+            "size": [
+              65502,
+              65534,
+              8488
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "mirror-kuihua-lod1.glb",
+          "triangles": 39994,
+          "bytes": 1231856,
+          "sha256": "6ff4b029d551bae5ec23455f7f37a9b520e4cf05d76a900a1a8870034cfd15c8",
+          "bounds": {
+            "min": [
+              -32755,
+              -32767,
+              -4240
+            ],
+            "max": [
+              32755,
+              32767,
+              4240
+            ],
+            "size": [
+              65510,
+              65534,
+              8480
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "mirror-kuihua-lod2.glb",
+          "triangles": 7992,
+          "bytes": 355484,
+          "sha256": "8ddbdf7c45a9fe520235635ca6668082722b4add54e668866b1412348db7f042",
+          "bounds": {
+            "min": [
+              -32767,
+              -32755,
+              -4228
+            ],
+            "max": [
+              32767,
+              32755,
+              4228
+            ],
+            "size": [
+              65534,
+              65510,
+              8456
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/mirror-kuihua.json",
+        "boxes": 414,
+        "voxel": 0.020432,
+        "source": "mirror-kuihua.glb",
+        "sourceSha256": "ef9fdd8023afa3ef30438d995e0cd3fc01c64735bac4096df07bb8330bd10c20"
+      }
+    },
+    "mirror-guiju": {
+      "label": "汉 · 四神规矩铜镜",
+      "tier": "landmark",
+      "replaces": null,
+      "lods": [
+        {
+          "file": "mirror-guiju.glb",
+          "triangles": 120000,
+          "bytes": 1874776,
+          "sha256": "31bf8d779b794270f991e768e87c7bb3cb0e7737ba003a54e2e48318433a3594",
+          "bounds": {
+            "min": [
+              -32767,
+              -32571,
+              -4992
+            ],
+            "max": [
+              32767,
+              32571,
+              4992
+            ],
+            "size": [
+              65534,
+              65142,
+              9984
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "mirror-guiju-lod1.glb",
+          "triangles": 40000,
+          "bytes": 1164860,
+          "sha256": "235f5b8cf10ac70e67d2caf60011fa3b0f8b4c311d4ec02af43c5b28eb498879",
+          "bounds": {
+            "min": [
+              -32767,
+              -32575,
+              -4992
+            ],
+            "max": [
+              32767,
+              32575,
+              4992
+            ],
+            "size": [
+              65534,
+              65150,
+              9984
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "mirror-guiju-lod2.glb",
+          "triangles": 7998,
+          "bytes": 340780,
+          "sha256": "c576fe6eebe4cb5c554b7e54403aa434b24b249df503bd2b6b189a89229793bb",
+          "bounds": {
+            "min": [
+              -32767,
+              -32535,
+              -4984
+            ],
+            "max": [
+              32767,
+              32535,
+              4984
+            ],
+            "size": [
+              65534,
+              65070,
+              9968
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/mirror-guiju.json",
+        "boxes": 298,
+        "voxel": 0.020437,
+        "source": "mirror-guiju.glb",
+        "sourceSha256": "31bf8d779b794270f991e768e87c7bb3cb0e7737ba003a54e2e48318433a3594"
+      }
+    },
+    "mirror-haishou": {
+      "label": "唐 · 海兽葡萄铜镜",
+      "tier": "landmark",
+      "replaces": null,
+      "lods": [
+        {
+          "file": "mirror-haishou.glb",
+          "triangles": 120000,
+          "bytes": 1919216,
+          "sha256": "ff3b645f21c62c2217382f9c04c5e6fef232bf106226d4984ced1feeeac1a05f",
+          "bounds": {
+            "min": [
+              -32503,
+              -32767,
+              -5616
+            ],
+            "max": [
+              32503,
+              32767,
+              5616
+            ],
+            "size": [
+              65006,
+              65534,
+              11232
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "mirror-haishou-lod1.glb",
+          "triangles": 40000,
+          "bytes": 1218904,
+          "sha256": "27dc3668213457a7aabcf576c1006a5774207cd6fe02a2da12fc11cdfc95a240",
+          "bounds": {
+            "min": [
+              -32495,
+              -32767,
+              -5612
+            ],
+            "max": [
+              32495,
+              32767,
+              5612
+            ],
+            "size": [
+              64990,
+              65534,
+              11224
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "mirror-haishou-lod2.glb",
+          "triangles": 7996,
+          "bytes": 352304,
+          "sha256": "1b9ab5557cb88c1670f37871f33b549eb889d4b5ffdfe559870292d53d35e286",
+          "bounds": {
+            "min": [
+              -32439,
+              -32767,
+              -5568
+            ],
+            "max": [
+              32439,
+              32767,
+              5568
+            ],
+            "size": [
+              64878,
+              65534,
+              11136
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/mirror-haishou.json",
+        "boxes": 479,
+        "voxel": 0.020436,
+        "source": "mirror-haishou.glb",
+        "sourceSha256": "ff3b645f21c62c2217382f9c04c5e6fef232bf106226d4984ced1feeeac1a05f"
+      }
+    },
+    "mirror-xingyun": {
+      "label": "西汉 · 连弧星云铜镜",
+      "tier": "landmark",
+      "replaces": null,
+      "lods": [
+        {
+          "file": "mirror-xingyun.glb",
+          "triangles": 120000,
+          "bytes": 1951528,
+          "sha256": "76984506983d1ab0a8ef67c4c9baa977866633144e97e5f4807ab47856a30c8a",
+          "bounds": {
+            "min": [
+              -31783,
+              -32767,
+              -4420
+            ],
+            "max": [
+              31783,
+              32767,
+              4420
+            ],
+            "size": [
+              63566,
+              65534,
+              8840
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "mirror-xingyun-lod1.glb",
+          "triangles": 39998,
+          "bytes": 1252404,
+          "sha256": "e22890eb02d534f0f9ca5dd290156dcd93845d23a7c87fa74a3d56eacf5cc6f5",
+          "bounds": {
+            "min": [
+              -31783,
+              -32767,
+              -4420
+            ],
+            "max": [
+              31783,
+              32767,
+              4420
+            ],
+            "size": [
+              63566,
+              65534,
+              8840
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "mirror-xingyun-lod2.glb",
+          "triangles": 7996,
+          "bytes": 360996,
+          "sha256": "d0f36715d6ac0e4eb681a99d43fbad42428f0d6116f77d4e22d191600f0231fc",
+          "bounds": {
+            "min": [
+              -31807,
+              -32767,
+              -4404
+            ],
+            "max": [
+              31807,
+              32767,
+              4404
+            ],
+            "size": [
+              63614,
+              65534,
+              8808
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/mirror-xingyun.json",
+        "boxes": 342,
+        "voxel": 0.020436,
+        "source": "mirror-xingyun.glb",
+        "sourceSha256": "76984506983d1ab0a8ef67c4c9baa977866633144e97e5f4807ab47856a30c8a"
+      }
+    },
+    "wreck-stern": {
+      "label": "沉船·船艉半截（尾楼）",
+      "tier": "landmark",
+      "replaces": null,
+      "fitBounds": {
+        "min": [
+          -0.491180419921875,
+          -0.2249755859375,
+          -0.1652069091796875
+        ],
+        "max": [
+          0.490936279296875,
+          0.2249298095703125,
+          0.1651611328125
+        ]
+      },
+      "lods": [
+        {
+          "file": "wreck-stern.glb",
+          "triangles": 199992,
+          "bytes": 3025492,
+          "sha256": "1fd64fad2e42afde095c8dd15f1e26d983cd1081fae90b9c44f7437a3f228250",
+          "bounds": {
+            "min": [
+              -32767,
+              -16810,
+              -12333
+            ],
+            "max": [
+              32767,
+              16810,
+              12333
+            ],
+            "size": [
+              65534,
+              33620,
+              24666
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "wreck-stern-lod1.glb",
+          "triangles": 59972,
+          "bytes": 1375448,
+          "sha256": "c1159a000b6b4b52c6f92e935ee7347ccb03aa97352edd04129d73f14c301e64",
+          "bounds": {
+            "min": [
+              -32767,
+              -16802,
+              -12333
+            ],
+            "max": [
+              32767,
+              16802,
+              12333
+            ],
+            "size": [
+              65534,
+              33604,
+              24666
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "wreck-stern-lod2.glb",
+          "triangles": 11999,
+          "bytes": 446416,
+          "sha256": "782543a1edf8cd05fce24bdce3a42f8ab031637e44796c32df70bbbd4be58f39",
+          "bounds": {
+            "min": [
+              -32767,
+              -16842,
+              -12341
+            ],
+            "max": [
+              32767,
+              16842,
+              12341
+            ],
+            "size": [
+              65534,
+              33684,
+              24682
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ]
+    },
+    "wreck-bow": {
+      "label": "沉船·船艏半截",
+      "tier": "landmark",
+      "replaces": null,
+      "fitBounds": {
+        "min": [
+          -0.4908447265625,
+          -0.1393585205078125,
+          -0.1560821533203125
+        ],
+        "max": [
+          0.490386962890625,
+          0.1394500732421875,
+          0.156005859375
+        ]
+      },
+      "lods": [
+        {
+          "file": "wreck-bow.glb",
+          "triangles": 199997,
+          "bytes": 2893372,
+          "sha256": "90ce6a33bae0fcf224f8b9ac0cc091e90ddc926c5b4be58db8899ffcf9f40a2f",
+          "bounds": {
+            "min": [
+              -32767,
+              -9209,
+              -10753
+            ],
+            "max": [
+              32767,
+              9209,
+              10753
+            ],
+            "size": [
+              65534,
+              18418,
+              21506
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "wreck-bow-lod1.glb",
+          "triangles": 59977,
+          "bytes": 1314748,
+          "sha256": "874eba4f72066ed1b2b5761f46daf19159ab2f1cd06334096b8b377514d70376",
+          "bounds": {
+            "min": [
+              -32767,
+              -9209,
+              -10757
+            ],
+            "max": [
+              32767,
+              9209,
+              10757
+            ],
+            "size": [
+              65534,
+              18418,
+              21514
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "wreck-bow-lod2.glb",
+          "triangles": 11994,
+          "bytes": 404032,
+          "sha256": "a5d8e4ae515de1d854d37c15aaa304e2ff5b903e58eaed2070727c2376a1e0d0",
+          "bounds": {
+            "min": [
+              -32767,
+              -9189,
+              -10729
+            ],
+            "max": [
+              32767,
+              9189,
+              10729
+            ],
+            "size": [
+              65534,
+              18378,
+              21458
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ]
+    },
+    "wreck-cargo": {
+      "label": "沉船·散落货物堆",
+      "tier": "prop",
+      "replaces": null,
+      "lods": [
+        {
+          "file": "wreck-cargo.glb",
+          "triangles": 60000,
+          "bytes": 1418368,
+          "sha256": "b7f8b805384d1cbf514987439abbbdcefcdeafceaa7b0bbb2ccf562d315d73af",
+          "bounds": {
+            "min": [
+              -26959,
+              -14881,
+              -32767
+            ],
+            "max": [
+              26959,
+              14881,
+              32767
+            ],
+            "size": [
+              53918,
+              29762,
+              65534
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "wreck-cargo-lod1.glb",
+          "triangles": 19986,
+          "bytes": 758652,
+          "sha256": "153a93fbd386f946fdcfa2ef5d2e36b0cfac0e7b30145c4088dfb2f314bb0870",
+          "bounds": {
+            "min": [
+              -26939,
+              -14897,
+              -32767
+            ],
+            "max": [
+              26939,
+              14897,
+              32767
+            ],
+            "size": [
+              53878,
+              29794,
+              65534
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "wreck-cargo-lod2.glb",
+          "triangles": 4998,
+          "bytes": 267844,
+          "sha256": "6beaa1559d1d501b92809c1d587ec24b75442d2a268054f7444f8c28a58b9ca1",
+          "bounds": {
+            "min": [
+              -26851,
+              -14733,
+              -32767
+            ],
+            "max": [
+              26851,
+              14733,
+              32767
+            ],
+            "size": [
+              53702,
+              29466,
+              65534
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ],
+      "fitBounds": {
+        "min": [
+          -0.402496337890625,
+          -0.2227630615234375,
+          -0.4903564453125
+        ],
+        "max": [
+          0.40386962890625,
+          0.22271728515625,
+          0.490386962890625
+        ]
+      }
+    },
+    "wreck-mast": {
+      "label": "沉船·断桅",
+      "tier": "prop",
+      "replaces": null,
+      "lods": [
+        {
+          "file": "wreck-mast.glb",
+          "triangles": 59968,
+          "bytes": 1536516,
+          "sha256": "493c64659463aa6679b03626b0df910a847fb3f9f1c7bd62b286504757e54e9b",
+          "bounds": {
+            "min": [
+              -14633,
+              -8205,
+              -32767
+            ],
+            "max": [
+              14633,
+              8205,
+              32767
+            ],
+            "size": [
+              29266,
+              16410,
+              65534
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "wreck-mast-lod1.glb",
+          "triangles": 19988,
+          "bytes": 1034460,
+          "sha256": "fda2fbd3907573e511559cd8413de8512a82ab885da9a4731d1398372495524f",
+          "bounds": {
+            "min": [
+              -14677,
+              -8160,
+              -32767
+            ],
+            "max": [
+              14677,
+              8160,
+              32767
+            ],
+            "size": [
+              29354,
+              16320,
+              65534
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "wreck-mast-lod2.glb",
+          "triangles": 13932,
+          "bytes": 501460,
+          "sha256": "8a5baf0fee301028bfb8c465fecccfc05e6881870f285c26c040edc1acb42c6b",
+          "bounds": {
+            "min": [
+              -14321,
+              -8008,
+              -32767
+            ],
+            "max": [
+              14321,
+              8008,
+              32767
+            ],
+            "size": [
+              28642,
+              16016,
+              65534
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ],
+      "fitBounds": {
+        "min": [
+          -0.2192840576171875,
+          -0.12274169921875,
+          -0.49078369140625
+        ],
+        "max": [
+          0.2191009521484375,
+          0.123199462890625,
+          0.49090576171875
+        ]
+      }
+    },
+    "wreck-rudder": {
+      "label": "沉船·开孔舵",
+      "tier": "prop",
+      "replaces": null,
+      "lods": [
+        {
+          "file": "wreck-rudder.glb",
+          "triangles": 59976,
+          "bytes": 1466792,
+          "sha256": "9e95033da6fdd720c7f973fc303ebcc7ba0dec64b1f1ab470f810f3f106b93a2",
+          "bounds": {
+            "min": [
+              -13893,
+              -16077,
+              -32767
+            ],
+            "max": [
+              13893,
+              16077,
+              32767
+            ],
+            "size": [
+              27786,
+              32154,
+              65534
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "wreck-rudder-lod1.glb",
+          "triangles": 19994,
+          "bytes": 1152604,
+          "sha256": "016992c3a2c1922a236017bcb89fc946d1a48d919e3d1939d2dbca1834e79404",
+          "bounds": {
+            "min": [
+              -13885,
+              -16045,
+              -32767
+            ],
+            "max": [
+              13885,
+              16045,
+              32767
+            ],
+            "size": [
+              27770,
+              32090,
+              65534
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "wreck-rudder-lod2.glb",
+          "triangles": 5010,
+          "bytes": 394032,
+          "sha256": "94c1ff62d812a3b0c88c66309df4c4ae01e6cb24b1c5c2c1ef2cf74450d2f54c",
+          "bounds": {
+            "min": [
+              -13489,
+              -15961,
+              -32767
+            ],
+            "max": [
+              13489,
+              15961,
+              32767
+            ],
+            "size": [
+              26978,
+              31922,
+              65534
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ],
+      "fitBounds": {
+        "min": [
+          -0.20794677734375,
+          -0.2405242919921875,
+          -0.490203857421875
+        ],
+        "max": [
+          0.207855224609375,
+          0.2405853271484375,
+          0.489776611328125
+        ]
+      }
+    },
+    "basin-pedestal": {
+      "label": "方形台基（巨像台基）",
+      "tier": "mid",
+      "replaces": null,
+      "lods": [
+        {
+          "file": "basin-pedestal.glb",
+          "triangles": 149996,
+          "bytes": 11747168,
+          "sha256": "994a4412f8cf3c390ed37c9d5b9c657cac9d82aec02b6c3a408538a4a96dd341",
+          "bounds": {
+            "min": [
+              -32767,
+              -13181,
+              -23530
+            ],
+            "max": [
+              32767,
+              13181,
+              23530
+            ],
+            "size": [
+              65534,
+              26362,
+              47060
+            ]
+          },
+          "textureBytes": 22369621,
+          "baseTextureBytes": 22369621,
+          "textureFormat": "ktx2:uastc-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "basin-pedestal-lod1.glb",
+          "triangles": 59968,
+          "bytes": 2508840,
+          "sha256": "a4e387e16eaf26961ca50ad6cd49c12d2ecfd32aa549486c4715f5a83e1793f8",
+          "bounds": {
+            "min": [
+              -32767,
+              -13173,
+              -23526
+            ],
+            "max": [
+              32767,
+              13173,
+              23526
+            ],
+            "size": [
+              65534,
+              26346,
+              47052
+            ]
+          },
+          "textureBytes": 8388607,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        },
+        {
+          "file": "basin-pedestal-lod2.glb",
+          "triangles": 13270,
+          "bytes": 1099208,
+          "sha256": "197bb95268657dff91c6ddf54fc06d493dee2cac928233331f3168030eed294c",
+          "bounds": {
+            "min": [
+              -32767,
+              -13189,
+              -23386
+            ],
+            "max": [
+              32767,
+              13189,
+              23386
+            ],
+            "size": [
+              65534,
+              26378,
+              46772
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,uastc-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/basin-pedestal.json",
+        "boxes": 571,
+        "voxel": 0.009984,
+        "source": "basin-pedestal-lod1.glb",
+        "sourceSha256": "a4e387e16eaf26961ca50ad6cd49c12d2ecfd32aa549486c4715f5a83e1793f8"
+      }
+    },
+    "basin-rock-pillar": {
+      "label": "高岩柱（南门双柱）",
+      "tier": "landmark",
+      "replaces": null,
+      "lods": [
+        {
+          "file": "basin-rock-pillar.glb",
+          "triangles": 119968,
+          "bytes": 2015436,
+          "sha256": "5dd09851b8f946f5d46d9cf01c9a6ef3456485e061a848dfc6bc26a870a924bd",
+          "bounds": {
+            "min": [
+              -12757,
+              -32767,
+              -16301
+            ],
+            "max": [
+              12757,
+              32767,
+              16301
+            ],
+            "size": [
+              25514,
+              65534,
+              32602
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "basin-rock-pillar-lod1.glb",
+          "triangles": 40000,
+          "bytes": 1374172,
+          "sha256": "c042734b6466e4964718f018e94cf5c997e53fdb5efa7bf55a35381599f9c969",
+          "bounds": {
+            "min": [
+              -12749,
+              -32767,
+              -16269
+            ],
+            "max": [
+              12749,
+              32767,
+              16269
+            ],
+            "size": [
+              25498,
+              65534,
+              32538
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "basin-rock-pillar-lod2.glb",
+          "triangles": 9684,
+          "bytes": 468564,
+          "sha256": "bc5d89dac3a2da76c404b534b5f002e307073194897f6d9680b75558cc1f8519",
+          "bounds": {
+            "min": [
+              -12789,
+              -32767,
+              -15773
+            ],
+            "max": [
+              12789,
+              32767,
+              15773
+            ],
+            "size": [
+              25578,
+              65534,
+              31546
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/basin-rock-pillar.json",
+        "boxes": 421,
+        "voxel": 0.017979,
+        "source": "basin-rock-pillar.glb",
+        "sourceSha256": "5dd09851b8f946f5d46d9cf01c9a6ef3456485e061a848dfc6bc26a870a924bd"
+      }
+    },
+    "basin-square-ding": {
+      "label": "青铜方鼎",
+      "tier": "prop",
+      "replaces": null,
+      "lods": [
+        {
+          "file": "basin-square-ding.glb",
+          "triangles": 60000,
+          "bytes": 1324068,
+          "sha256": "74a4d440560c13c947527a6bcfa64bc045687ce793f2d86f34603a871718b572",
+          "bounds": {
+            "min": [
+              -21822,
+              -32767,
+              -29255
+            ],
+            "max": [
+              21822,
+              32767,
+              29255
+            ],
+            "size": [
+              43644,
+              65534,
+              58510
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "basin-square-ding-lod1.glb",
+          "triangles": 20000,
+          "bytes": 892956,
+          "sha256": "76faed6f63fd37f26c0813195b128949a433ce1719e108bc4b9c4250e8275573",
+          "bounds": {
+            "min": [
+              -21826,
+              -32767,
+              -29271
+            ],
+            "max": [
+              21826,
+              32767,
+              29271
+            ],
+            "size": [
+              43652,
+              65534,
+              58542
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "basin-square-ding-lod2.glb",
+          "triangles": 5000,
+          "bytes": 284928,
+          "sha256": "2315dd355c0b2b18c18730e6bdc5d0aaebb1b64ace76fa9d78a4b55f5e08ef9f",
+          "bounds": {
+            "min": [
+              -21814,
+              -32767,
+              -29319
+            ],
+            "max": [
+              21814,
+              32767,
+              29319
+            ],
+            "size": [
+              43628,
+              65534,
+              58638
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/basin-square-ding.json",
+        "boxes": 549,
+        "voxel": 0.020432,
+        "source": "basin-square-ding.glb",
+        "sourceSha256": "74a4d440560c13c947527a6bcfa64bc045687ce793f2d86f34603a871718b572"
+      }
+    },
+    "basin-pit-frame": {
+      "label": "石砌祭祀坑",
+      "tier": "landmark",
+      "replaces": null,
+      "lods": [
+        {
+          "file": "basin-pit-frame.glb",
+          "triangles": 119994,
+          "bytes": 1834448,
+          "sha256": "f9db688cdbd2c2c1a0ef73e114e725d1b5c83467551d05943aa5b871ea9a4626",
+          "bounds": {
+            "min": [
+              -32767,
+              -5636,
+              -22686
+            ],
+            "max": [
+              32767,
+              5636,
+              22686
+            ],
+            "size": [
+              65534,
+              11272,
+              45372
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "basin-pit-frame-lod1.glb",
+          "triangles": 40000,
+          "bytes": 1178064,
+          "sha256": "0afee6dac1cf7ac5b935399c5a0553475a41b3011279295511ea8244f83198cd",
+          "bounds": {
+            "min": [
+              -32767,
+              -5632,
+              -22678
+            ],
+            "max": [
+              32767,
+              5632,
+              22678
+            ],
+            "size": [
+              65534,
+              11264,
+              45356
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "basin-pit-frame-lod2.glb",
+          "triangles": 7992,
+          "bytes": 356628,
+          "sha256": "dccae52272f87a82b31229a2b4e0d98bba2e3034a88b98b618a91d8e9be53704",
+          "bounds": {
+            "min": [
+              -32767,
+              -5616,
+              -22674
+            ],
+            "max": [
+              32767,
+              5616,
+              22674
+            ],
+            "size": [
+              65534,
+              11232,
+              45348
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/basin-pit-frame.json",
+        "boxes": 204,
+        "voxel": 0.020411,
+        "source": "basin-pit-frame.glb",
+        "sourceSha256": "f9db688cdbd2c2c1a0ef73e114e725d1b5c83467551d05943aa5b871ea9a4626"
+      }
+    },
+    "basin-grand-stair": {
+      "label": "斜向大台阶",
+      "tier": "landmark",
+      "replaces": null,
+      "lods": [
+        {
+          "file": "basin-grand-stair.glb",
+          "triangles": 119996,
+          "bytes": 1876692,
+          "sha256": "888357eed7433d27ff720eb56d8f08d437c90a8a81dc1d9f4ee889458bb034e4",
+          "bounds": {
+            "min": [
+              -32767,
+              -19194,
+              -21194
+            ],
+            "max": [
+              32767,
+              19194,
+              21194
+            ],
+            "size": [
+              65534,
+              38388,
+              42388
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "basin-grand-stair-lod1.glb",
+          "triangles": 39988,
+          "bytes": 1086020,
+          "sha256": "37e19dc1a8ea2f015df16b0ca2ec81acd5569314afe05ab5970c8d7925def6d3",
+          "bounds": {
+            "min": [
+              -32767,
+              -19202,
+              -21202
+            ],
+            "max": [
+              32767,
+              19202,
+              21202
+            ],
+            "size": [
+              65534,
+              38404,
+              42404
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "basin-grand-stair-lod2.glb",
+          "triangles": 7998,
+          "bytes": 342916,
+          "sha256": "c8a16078ecedb23dc76a6d47680b8eab976e0b7a721d02c2a831e4e9f3c89453",
+          "bounds": {
+            "min": [
+              -32767,
+              -19202,
+              -21194
+            ],
+            "max": [
+              32767,
+              19202,
+              21194
+            ],
+            "size": [
+              65534,
+              38404,
+              42388
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/basin-grand-stair.json",
+        "boxes": 257,
+        "voxel": 0.020435,
+        "source": "basin-grand-stair.glb",
+        "sourceSha256": "888357eed7433d27ff720eb56d8f08d437c90a8a81dc1d9f4ee889458bb034e4"
+      }
+    },
+    "basin-cliff-module": {
+      "label": "崖壁模块",
+      "tier": "landmark",
+      "replaces": null,
+      "lods": [
+        {
+          "file": "basin-cliff-module.glb",
+          "triangles": 119996,
+          "bytes": 1823824,
+          "sha256": "b32a172ae1d7a45cdf6c6bc4d209bc4349c3c8000be51aeb8a8bfa9425101051",
+          "bounds": {
+            "min": [
+              -27943,
+              -24438,
+              -32767
+            ],
+            "max": [
+              27943,
+              24438,
+              32767
+            ],
+            "size": [
+              55886,
+              48876,
+              65534
+            ]
+          },
+          "textureBytes": 5592405,
+          "baseTextureBytes": 5592405,
+          "textureFormat": "ktx2:etc1s-base-only(normal/orm from lod1)"
+        },
+        {
+          "file": "basin-cliff-module-lod1.glb",
+          "triangles": 39968,
+          "bytes": 967744,
+          "sha256": "ede04cee55e9797e978dad7d80a8d32194b28756ae756b30812511f4581fad0f",
+          "bounds": {
+            "min": [
+              -27943,
+              -24414,
+              -32767
+            ],
+            "max": [
+              27943,
+              24414,
+              32767
+            ],
+            "size": [
+              55886,
+              48828,
+              65534
+            ]
+          },
+          "textureBytes": 3145727,
+          "baseTextureBytes": 1398101,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        },
+        {
+          "file": "basin-cliff-module-lod2.glb",
+          "triangles": 12136,
+          "bytes": 382604,
+          "sha256": "048c076845167e63abb2fc2410a03a1041ae576d6fb730cdc658de4e8eaf8778",
+          "bounds": {
+            "min": [
+              -27555,
+              -24414,
+              -32767
+            ],
+            "max": [
+              27555,
+              24414,
+              32767
+            ],
+            "size": [
+              55110,
+              48828,
+              65534
+            ]
+          },
+          "textureBytes": 786431,
+          "baseTextureBytes": 349525,
+          "textureFormat": "ktx2:etc1s-base,uastc-normal,etc1s-orm"
+        }
+      ],
+      "collider": {
+        "file": "colliders/basin-cliff-module.json",
+        "boxes": 345,
+        "voxel": 0.020446,
+        "source": "basin-cliff-module.glb",
+        "sourceSha256": "b32a172ae1d7a45cdf6c6bc4d209bc4349c3c8000be51aeb8a8bfa9425101051"
+      }
+    }
+  },
+  "generatedAt": "2026-12-11T19:19:08.120Z"
+}

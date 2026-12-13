@@ -1,0 +1,3922 @@
+[
+  {
+    "id": "basin-gate-lintel",
+    "group": 1,
+    "position": [
+      0,
+      -54,
+      -74.26
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "hide": [
+      "basin-kit-gate-beam"
+    ]
+  },
+  {
+    "id": "basin-gate-shoulder",
+    "group": 1,
+    "position": [
+      -15.799999999999999,
+      -93.6,
+      -74.26
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-curb-broken",
+    "group": 2,
+    "position": [
+      -8.35,
+      -32.105,
+      14.487999895587565
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.9450000652577717
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      -8.35,
+      -33.705,
+      3.1407861089582054
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1.2294017102771155
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      -8.35,
+      -33.705,
+      7.074871581844976
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1.2294017102771155
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      -8.35,
+      -33.705,
+      11.008957054731745
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1.2294017102771155
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      -8.35,
+      -35.305,
+      -0.38523089444542635
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.9743589168501544
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      -8.35,
+      -36.905,
+      -3.5031795127678453
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.9743589696013573
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      -8.35,
+      -38.505,
+      -6.621128233866472
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.9743589810852845
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      -8.35,
+      -40.105,
+      -9.739077000468225
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.9743589980408113
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      -8.35,
+      -41.705,
+      -12.857025705231251
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.9743589424360805
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      -8.35,
+      -43.305,
+      -15.974974413452376
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.9743590002021213
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      -8.35,
+      -44.905,
+      -19.092923145090644
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.974358957071797
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      -8.35,
+      -46.505,
+      -22.210871860865666
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.9743589902875904
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      -8.35,
+      -48.105,
+      -25.328820585874745
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.974358962843086
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      -8.35,
+      -49.705,
+      -28.446769286287605
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.9743589749149517
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      -8.35,
+      -51.305,
+      -31.564717990165796
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.9743589650089168
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      -8.35,
+      -52.905,
+      -34.9433846324941
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1.137307686446274
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      -8.35,
+      -54.505,
+      -44.62717948846802
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.9830128197074857
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      -8.35,
+      -54.505,
+      -41.48153846540407
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.9830128197074857
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      -8.35,
+      -54.505,
+      -38.33589744234012
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.9830128197074857
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      -8.35,
+      -55.745000000000005,
+      -46.92
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.4499999999999993
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      -8.35,
+      -56.685,
+      -48.86666666666667
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.7666666666666666
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-descent",
+    "group": 2,
+    "position": [
+      -8.35,
+      -94.39166999999999,
+      -58.093333333333334
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      -8.35,
+      -94.505,
+      -83.35510757670413
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1.1987343224563052
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      -8.35,
+      -94.505,
+      -79.51915774484395
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1.1987343224563052
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      -8.35,
+      -94.505,
+      -75.68320791298378
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1.1987343224563052
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      -8.35,
+      -94.505,
+      -71.8472580811236
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1.1987343224563052
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      -8.35,
+      -94.505,
+      -68.01130824926342
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1.1987343224563052
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-curb-corner",
+    "group": 2,
+    "position": [
+      -8.626,
+      -93.55499999999999,
+      -86.47308249263422
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      -8.35,
+      -94.505,
+      -101.78413531157928
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1.2599154302629512
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      -8.35,
+      -94.505,
+      -97.75240593473784
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1.2599154302629512
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      -8.35,
+      -94.505,
+      -93.72067655789638
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1.2599154302629512
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      -8.35,
+      -94.505,
+      -89.68894718105494
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1.2599154302629512
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-curb-broken",
+    "group": 2,
+    "position": [
+      -8.35,
+      -94.505,
+      -105.4
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1.0000000000000009
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-gate-shoulder",
+    "group": 1,
+    "position": [
+      15.799999999999999,
+      -93.6,
+      -74.26
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-curb-broken",
+    "group": 2,
+    "position": [
+      8.35,
+      -32.105,
+      14.487999895587565
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.9450000652577717
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      8.35,
+      -33.705,
+      3.1407861089582054
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1.2294017102771155
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      8.35,
+      -33.705,
+      7.074871581844976
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1.2294017102771155
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      8.35,
+      -33.705,
+      11.008957054731745
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1.2294017102771155
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      8.35,
+      -35.305,
+      -0.38523089444542635
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.9743589168501544
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      8.35,
+      -36.905,
+      -3.5031795127678453
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.9743589696013573
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      8.35,
+      -38.505,
+      -6.621128233866472
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.9743589810852845
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      8.35,
+      -40.105,
+      -9.739077000468225
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.9743589980408113
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      8.35,
+      -41.705,
+      -12.857025705231251
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.9743589424360805
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      8.35,
+      -43.305,
+      -15.974974413452376
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.9743590002021213
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      8.35,
+      -44.905,
+      -19.092923145090644
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.974358957071797
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      8.35,
+      -46.505,
+      -22.210871860865666
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.9743589902875904
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      8.35,
+      -48.105,
+      -25.328820585874745
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.974358962843086
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      8.35,
+      -49.705,
+      -28.446769286287605
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.9743589749149517
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      8.35,
+      -51.305,
+      -31.564717990165796
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.9743589650089168
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      8.35,
+      -52.905,
+      -34.9433846324941
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1.137307686446274
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      8.35,
+      -54.505,
+      -44.62717948846802
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.9830128197074857
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      8.35,
+      -54.505,
+      -41.48153846540407
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.9830128197074857
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      8.35,
+      -54.505,
+      -38.33589744234012
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.9830128197074857
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      8.35,
+      -55.745000000000005,
+      -46.92
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.4499999999999993
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      8.35,
+      -56.685,
+      -48.86666666666667
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      0.7666666666666666
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-descent",
+    "group": 2,
+    "position": [
+      8.35,
+      -94.39166999999999,
+      -58.093333333333334
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      8.35,
+      -94.505,
+      -83.35510757670413
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1.1987343224563052
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      8.35,
+      -94.505,
+      -79.51915774484395
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1.1987343224563052
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      8.35,
+      -94.505,
+      -75.68320791298378
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1.1987343224563052
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      8.35,
+      -94.505,
+      -71.8472580811236
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1.1987343224563052
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      8.35,
+      -94.505,
+      -68.01130824926342
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1.1987343224563052
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-curb-corner",
+    "group": 2,
+    "position": [
+      8.626,
+      -93.55499999999999,
+      -86.47308249263422
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      8.35,
+      -94.505,
+      -101.78413531157928
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1.2599154302629512
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      8.35,
+      -94.505,
+      -97.75240593473784
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1.2599154302629512
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      8.35,
+      -94.505,
+      -93.72067655789638
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1.2599154302629512
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-way-curb",
+    "group": 2,
+    "position": [
+      8.35,
+      -94.505,
+      -89.68894718105494
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1.2599154302629512
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-curb-broken",
+    "group": 2,
+    "position": [
+      8.35,
+      -94.505,
+      -105.4
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1.0000000000000009
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-ditch-arc",
+    "group": 2,
+    "position": [
+      -18.322875328006127,
+      -95.515,
+      -91.04315250975448
+    ],
+    "rotation": [
+      0,
+      2.5871842208417286,
+      0
+    ],
+    "scale": [
+      0.9829839870033852,
+      1,
+      1.016066853107806
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-ditch-arc",
+    "group": 2,
+    "position": [
+      -31.697916425883957,
+      -95.515,
+      -105.41523161770203
+    ],
+    "rotation": [
+      0,
+      2.0646435605827023,
+      0
+    ],
+    "scale": [
+      1.0179329981070175,
+      1,
+      0.9811819129424573
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-ditch-arc",
+    "group": 2,
+    "position": [
+      -36.58193748251748,
+      -95.515,
+      -124.9952702097902
+    ],
+    "rotation": [
+      0,
+      1.5707963267948966,
+      0
+    ],
+    "scale": [
+      1.034965034965035,
+      1,
+      0.9650349650349651
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-ditch-arc",
+    "group": 2,
+    "position": [
+      -31.702326635674158,
+      -95.515,
+      -144.57657614534548
+    ],
+    "rotation": [
+      0,
+      1.0769490930070904,
+      0
+    ],
+    "scale": [
+      1.0179329981070175,
+      1,
+      0.9811819129424573
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-ditch-arc",
+    "group": 2,
+    "position": [
+      -18.33051403543481,
+      -95.515,
+      -158.95211770003573
+    ],
+    "rotation": [
+      0,
+      0.5544084327480647,
+      0
+    ],
+    "scale": [
+      0.9829839870033852,
+      1,
+      1.016066853107806
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-ditch-arc",
+    "group": 2,
+    "position": [
+      -0.004410209790209791,
+      -95.515,
+      -164.23280251748253
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      0.9650349650349651,
+      1,
+      1.034965034965035
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-ditch-arc",
+    "group": 2,
+    "position": [
+      18.322875328006127,
+      -95.515,
+      -158.95684749024554
+    ],
+    "rotation": [
+      0,
+      -0.5544084327480647,
+      0
+    ],
+    "scale": [
+      0.9829839870033852,
+      1,
+      1.016066853107806
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-ditch-arc",
+    "group": 2,
+    "position": [
+      31.69791642588395,
+      -95.515,
+      -144.58476838229797
+    ],
+    "rotation": [
+      0,
+      -1.0769490930070904,
+      0
+    ],
+    "scale": [
+      1.0179329981070175,
+      1,
+      0.9811819129424573
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-ditch-arc",
+    "group": 2,
+    "position": [
+      36.58193748251748,
+      -95.515,
+      -125.0047297902098
+    ],
+    "rotation": [
+      0,
+      -1.5707963267948966,
+      0
+    ],
+    "scale": [
+      1.034965034965035,
+      1,
+      0.9650349650349651
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-ditch-arc",
+    "group": 2,
+    "position": [
+      31.702326635674165,
+      -95.515,
+      -105.42342385465454
+    ],
+    "rotation": [
+      0,
+      -2.0646435605827023,
+      0
+    ],
+    "scale": [
+      1.0179329981070175,
+      1,
+      0.9811819129424573
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-ditch-arc",
+    "group": 2,
+    "position": [
+      18.33051403543481,
+      -95.515,
+      -91.04788229996426
+    ],
+    "rotation": [
+      0,
+      -2.5871842208417286,
+      0
+    ],
+    "scale": [
+      0.9829839870033852,
+      1,
+      1.016066853107806
+    ],
+    "hide": []
+  },
+  {
+    "id": "mirror-easel-bronze",
+    "group": 3,
+    "mirrorId": "mirror-kuihua",
+    "holder": "mirror-fusang",
+    "replaceStand": "mirror-stand-easel",
+    "localPosition": [
+      0,
+      0.04,
+      -3.2025
+    ],
+    "position": [
+      -3.921931374269399e-16,
+      -93.28181734495008,
+      -97.7975
+    ],
+    "rotation": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "hide": []
+  },
+  {
+    "id": "mirror-easel-bronze",
+    "group": 3,
+    "mirrorId": "mirror-guiju",
+    "holder": "mirror-rite",
+    "replaceStand": "mirror-stand-easel",
+    "localPosition": [
+      0,
+      0.04,
+      -3.2025
+    ],
+    "position": [
+      27.2025,
+      -93.395713201755,
+      -125
+    ],
+    "rotation": [
+      0,
+      -1.5707963267948966,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "hide": []
+  },
+  {
+    "id": "mirror-plinth-stone",
+    "group": 3,
+    "mirrorId": "mirror-haishou",
+    "holder": "mirror-invert",
+    "replaceStand": "mirror-stand-plinth",
+    "localPosition": [
+      0,
+      0.025,
+      0
+    ],
+    "position": [
+      0,
+      -93.76863769968315,
+      -149
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "hide": []
+  },
+  {
+    "id": "mirror-rim-clamps",
+    "group": 3,
+    "mirrorId": "mirror-haishou",
+    "holder": "mirror-invert",
+    "replaceStand": "mirror-stand-plinth",
+    "localPosition": [
+      -0.00014,
+      1.45,
+      -0.17961
+    ],
+    "position": [
+      -0.00014,
+      -92.34363769968316,
+      -149.17961
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "hide": []
+  },
+  {
+    "id": "mirror-plinth-stone",
+    "group": 3,
+    "mirrorId": "mirror-xingyun",
+    "holder": "mirror-dawn",
+    "replaceStand": "mirror-stand-plinth",
+    "localPosition": [
+      0,
+      0.025,
+      0
+    ],
+    "position": [
+      -24,
+      -93.35120014187049,
+      -125
+    ],
+    "rotation": [
+      0,
+      1.5707963267948966,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "hide": []
+  },
+  {
+    "id": "mirror-rim-clamps",
+    "group": 3,
+    "mirrorId": "mirror-xingyun",
+    "holder": "mirror-dawn",
+    "replaceStand": "mirror-stand-plinth",
+    "localPosition": [
+      -0.00014,
+      1.45,
+      -0.17961
+    ],
+    "position": [
+      -24.17961,
+      -91.9262001418705,
+      -124.99986
+    ],
+    "rotation": [
+      0,
+      1.5707963267948966,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "hide": []
+  },
+  {
+    "id": "ritual-mask-seat",
+    "group": 4,
+    "position": [
+      -0.002,
+      -96.723,
+      -166.15822
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1.00021,
+      1,
+      1.00021
+    ],
+    "hide": [],
+    "target": "basin-ring-01",
+    "fit": {
+      "az": 0,
+      "oldRadius": 45.14,
+      "radius": 40.46105,
+      "earEmbed": [
+        0.10097,
+        0.10246
+      ],
+      "buried": 0.53847,
+      "clearanceBehindEars": 0.05333
+    },
+    "moveTarget": {
+      "id": "basin-ring-01",
+      "position": [
+        0,
+        -83.603,
+        -165.46105
+      ]
+    }
+  },
+  {
+    "id": "ritual-mask-seat-right",
+    "group": 4,
+    "position": [
+      20.54833,
+      -96.723,
+      -160.66187
+    ],
+    "rotation": [
+      0,
+      -0.5235988,
+      0
+    ],
+    "scale": [
+      1.00021,
+      1,
+      1.00021
+    ],
+    "hide": [],
+    "target": "basin-ring-02",
+    "fit": {
+      "az": 30,
+      "oldRadius": 44.31619,
+      "radius": 40.46105,
+      "earEmbed": [
+        0.09986,
+        0.104
+      ],
+      "buried": 0.51193,
+      "clearanceBehindEars": 0.05285
+    },
+    "moveTarget": {
+      "id": "basin-ring-02",
+      "position": [
+        20.23053,
+        -83.603,
+        -160.0403
+      ]
+    }
+  },
+  {
+    "id": "ritual-mask-seat",
+    "group": 4,
+    "position": [
+      35.64307,
+      -96.726,
+      -145.58084
+    ],
+    "rotation": [
+      0,
+      -1.0471976,
+      0
+    ],
+    "scale": [
+      1.00021,
+      1,
+      1.00021
+    ],
+    "hide": [],
+    "target": "buried-mask-6",
+    "fit": {
+      "az": 60,
+      "oldRadius": 42.79427,
+      "radius": 40.46105,
+      "earEmbed": [
+        0.09477,
+        0.09928
+      ],
+      "buried": 0.88373,
+      "clearanceBehindEars": 0.04104
+    },
+    "moveTarget": {
+      "id": "buried-mask-6",
+      "position": [
+        35.0403,
+        -83.606,
+        -145.23053
+      ]
+    }
+  },
+  {
+    "id": "ritual-mask-seat-left",
+    "group": 4,
+    "position": [
+      41.15825,
+      -96.726,
+      -124.96439
+    ],
+    "rotation": [
+      0,
+      -1.5707963,
+      0
+    ],
+    "scale": [
+      1.00021,
+      1,
+      1.00021
+    ],
+    "hide": [],
+    "target": "mask-left",
+    "fit": {
+      "az": 90,
+      "oldRadius": 42.09,
+      "radius": 40.46105,
+      "earEmbed": [
+        0.09656,
+        0.0913
+      ],
+      "buried": 2.57617,
+      "clearanceBehindEars": 0.04828
+    },
+    "moveTarget": {
+      "id": "mask-left",
+      "position": [
+        40.46105,
+        -83.606,
+        -125
+      ]
+    }
+  },
+  {
+    "id": "ritual-mask-seat",
+    "group": 4,
+    "position": [
+      35.64507,
+      -96.723,
+      -104.42262
+    ],
+    "rotation": [
+      0,
+      -2.0943951,
+      0
+    ],
+    "scale": [
+      1.00021,
+      1,
+      1.00021
+    ],
+    "hide": [],
+    "target": "basin-ring-05",
+    "fit": {
+      "az": 120,
+      "oldRadius": 42.79427,
+      "radius": 40.46105,
+      "earEmbed": [
+        0.10299,
+        0.09773
+      ],
+      "buried": 0.95029,
+      "clearanceBehindEars": 0.05962
+    },
+    "moveTarget": {
+      "id": "basin-ring-05",
+      "position": [
+        35.0403,
+        -83.603,
+        -104.76947
+      ]
+    }
+  },
+  {
+    "id": "ritual-mask-seat-right",
+    "group": 4,
+    "position": [
+      20.60992,
+      -96.723,
+      -89.37369
+    ],
+    "rotation": [
+      0,
+      -2.6179939,
+      0
+    ],
+    "scale": [
+      1.00021,
+      1,
+      1.00021
+    ],
+    "hide": [],
+    "target": "basin-ring-06",
+    "fit": {
+      "az": 150,
+      "oldRadius": 44.31619,
+      "radius": 40.46105,
+      "earEmbed": [
+        0.10144,
+        0.0981
+      ],
+      "buried": 2.63502,
+      "clearanceBehindEars": 0.05633
+    },
+    "moveTarget": {
+      "id": "basin-ring-06",
+      "position": [
+        20.23053,
+        -83.603,
+        -89.9597
+      ]
+    }
+  },
+  {
+    "id": "ritual-mask-seat",
+    "group": 4,
+    "position": [
+      -20.57738,
+      -96.726,
+      -89.35493
+    ],
+    "rotation": [
+      0,
+      -3.6651914,
+      0
+    ],
+    "scale": [
+      1.00021,
+      1,
+      1.00021
+    ],
+    "hide": [],
+    "target": "buried-mask-3",
+    "fit": {
+      "az": 210,
+      "oldRadius": 44.31619,
+      "radius": 40.46105,
+      "earEmbed": [
+        0.09557,
+        0.09558
+      ],
+      "buried": 2.37952,
+      "clearanceBehindEars": 0.04654
+    },
+    "moveTarget": {
+      "id": "buried-mask-3",
+      "position": [
+        -20.23053,
+        -83.606,
+        -89.9597
+      ]
+    }
+  },
+  {
+    "id": "ritual-mask-seat-left",
+    "group": 4,
+    "position": [
+      -35.6619,
+      -96.723,
+      -104.45171
+    ],
+    "rotation": [
+      0,
+      -4.1887902,
+      0
+    ],
+    "scale": [
+      1.00021,
+      1,
+      1.00021
+    ],
+    "hide": [],
+    "target": "basin-ring-09",
+    "fit": {
+      "az": 240,
+      "oldRadius": 42.79427,
+      "radius": 40.46105,
+      "earEmbed": [
+        0.10317,
+        0.10246
+      ],
+      "buried": 0.60545,
+      "clearanceBehindEars": 0.04881
+    },
+    "moveTarget": {
+      "id": "basin-ring-09",
+      "position": [
+        -35.0403,
+        -83.603,
+        -104.76947
+      ]
+    }
+  },
+  {
+    "id": "ritual-mask-seat",
+    "group": 4,
+    "position": [
+      -41.15822,
+      -96.726,
+      -124.998
+    ],
+    "rotation": [
+      0,
+      -4.712389,
+      0
+    ],
+    "scale": [
+      1.00021,
+      1,
+      1.00021
+    ],
+    "hide": [],
+    "target": "duplicate-msq0v9pb-1",
+    "fit": {
+      "az": 270,
+      "oldRadius": 42.09,
+      "radius": 40.46105,
+      "earEmbed": [
+        0.09557,
+        0.09558
+      ],
+      "buried": 2.19607,
+      "clearanceBehindEars": 0.04506
+    },
+    "moveTarget": {
+      "id": "duplicate-msq0v9pb-1",
+      "position": [
+        -40.46105,
+        -83.606,
+        -125
+      ]
+    }
+  },
+  {
+    "id": "ritual-mask-seat-right",
+    "group": 4,
+    "position": [
+      -35.66187,
+      -96.726,
+      -145.54833
+    ],
+    "rotation": [
+      0,
+      -5.2359878,
+      0
+    ],
+    "scale": [
+      1.00021,
+      1,
+      1.00021
+    ],
+    "hide": [],
+    "target": "buried-mask-1",
+    "fit": {
+      "az": 300,
+      "oldRadius": 42.79427,
+      "radius": 40.46105,
+      "earEmbed": [
+        0.09854,
+        0.09827
+      ],
+      "buried": 0.86044,
+      "clearanceBehindEars": 0.0507
+    },
+    "moveTarget": {
+      "id": "buried-mask-1",
+      "position": [
+        -35.0403,
+        -83.606,
+        -145.23053
+      ]
+    }
+  },
+  {
+    "id": "ritual-mask-seat",
+    "group": 4,
+    "position": [
+      -20.58084,
+      -96.723,
+      -160.64307
+    ],
+    "rotation": [
+      0,
+      -5.7595865,
+      0
+    ],
+    "scale": [
+      1.00021,
+      1,
+      1.00021
+    ],
+    "hide": [],
+    "target": "basin-ring-12",
+    "fit": {
+      "az": 330,
+      "oldRadius": 44.31619,
+      "radius": 40.46105,
+      "earEmbed": [
+        0.10317,
+        0.10246
+      ],
+      "buried": 0.61597,
+      "clearanceBehindEars": 0.05033
+    },
+    "moveTarget": {
+      "id": "basin-ring-12",
+      "position": [
+        -20.23053,
+        -83.603,
+        -160.0403
+      ]
+    }
+  },
+  {
+    "id": "ritual-plinth-chip",
+    "group": 5,
+    "position": [
+      -19.98948,
+      -54.74016,
+      -46.00575
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      0.85693,
+      1.09052,
+      0.86727
+    ],
+    "hide": [],
+    "target": "basin-kit-ding-w-1",
+    "fit": {
+      "part": "主支点",
+      "ground": [
+        -54.62016,
+        -53.84086,
+        -53.13194
+      ],
+      "relief": 1.39265,
+      "oldFoot": -54.67811,
+      "lift": 1.39968,
+      "top": -53.21343,
+      "supportDepth": 0.12,
+      "footprint": [
+        4.55886,
+        6.34839
+      ]
+    },
+    "moveTarget": {
+      "id": "basin-kit-ding-w-1",
+      "position": [
+        -20,
+        -53.26532,
+        -46
+      ]
+    }
+  },
+  {
+    "id": "ritual-plinth-low",
+    "group": 5,
+    "position": [
+      -18.18948,
+      -56.35895,
+      -60.00575
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      0.85693,
+      0.54714,
+      0.86727
+    ],
+    "hide": [],
+    "target": "basin-kit-ding-w-2",
+    "fit": {
+      "part": "主支点",
+      "ground": [
+        -56.23895,
+        -56.05864,
+        -55.36425
+      ],
+      "relief": 0.57329,
+      "oldFoot": -56.48711,
+      "lift": 0.82916,
+      "top": -55.59295,
+      "supportDepth": 0.12,
+      "footprint": [
+        4.55886,
+        6.34839
+      ]
+    },
+    "moveTarget": {
+      "id": "basin-kit-ding-w-2",
+      "position": [
+        -18.2,
+        -55.64484,
+        -60
+      ]
+    }
+  },
+  {
+    "id": "ritual-plinth-chip",
+    "group": 5,
+    "position": [
+      20.01052,
+      -54.68049,
+      -46.00575
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      0.85693,
+      1.13445,
+      0.86727
+    ],
+    "hide": [],
+    "target": "basin-kit-ding-e-1",
+    "fit": {
+      "part": "主支点",
+      "ground": [
+        -54.56049,
+        -53.5256,
+        -53.0553
+      ],
+      "relief": 1.3599,
+      "oldFoot": -54.56311,
+      "lift": 1.40585,
+      "top": -53.09226,
+      "supportDepth": 0.12,
+      "footprint": [
+        4.55886,
+        6.34839
+      ]
+    },
+    "moveTarget": {
+      "id": "basin-kit-ding-e-1",
+      "position": [
+        20,
+        -53.14415,
+        -46
+      ]
+    }
+  },
+  {
+    "id": "ritual-plinth-low",
+    "group": 5,
+    "position": [
+      18.21052,
+      -56.23343,
+      -60.00575
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      0.85693,
+      0.72363,
+      0.86727
+    ],
+    "hide": [],
+    "target": "basin-kit-ding-e-2",
+    "fit": {
+      "part": "主支点",
+      "ground": [
+        -56.11343,
+        -55.74799,
+        -54.92496
+      ],
+      "relief": 0.84101,
+      "oldFoot": -56.26911,
+      "lift": 0.98376,
+      "top": -55.22035,
+      "supportDepth": 0.12,
+      "footprint": [
+        4.55886,
+        6.34839
+      ]
+    },
+    "moveTarget": {
+      "id": "basin-kit-ding-e-2",
+      "position": [
+        18.2,
+        -55.27224,
+        -60
+      ]
+    }
+  },
+  {
+    "id": "ritual-plinth-skirt",
+    "group": 5,
+    "position": [
+      -39.02982,
+      -54.84087,
+      -43.84042
+    ],
+    "rotation": [
+      0,
+      1.571,
+      0
+    ],
+    "scale": [
+      1.27169,
+      1.21167,
+      0.80566
+    ],
+    "hide": [],
+    "target": "catalog-second-ceremonial-staff-mspwnzhk-7",
+    "fit": {
+      "part": "主支点",
+      "ground": [
+        -54.72087,
+        -53.61151,
+        -50.79631
+      ],
+      "relief": 1.53442,
+      "oldFoot": -54.59296,
+      "lift": 1.38342,
+      "top": -53.14454,
+      "supportDepth": 0.12,
+      "footprint": [
+        6.76539,
+        5.89744
+      ]
+    },
+    "moveTarget": {
+      "id": "catalog-second-ceremonial-staff-mspwnzhk-7",
+      "position": [
+        -39.299,
+        -45.67758,
+        -43.625
+      ]
+    }
+  },
+  {
+    "id": "ritual-plinth-chip",
+    "group": 5,
+    "position": [
+      -23.15062,
+      -55.58584,
+      -55.76043
+    ],
+    "rotation": [
+      0,
+      1.571,
+      0
+    ],
+    "scale": [
+      0.76723,
+      2.27895,
+      0.50449
+    ],
+    "hide": [],
+    "target": "catalog-second-ceremonial-staff-mspwnzhk-7",
+    "fit": {
+      "part": "远端",
+      "ground": [
+        -55.46584,
+        -54.78028,
+        -54.51465
+      ],
+      "relief": 0.70528,
+      "oldFoot": -53.84374,
+      "lift": 1.38342,
+      "top": -52.39532,
+      "supportDepth": 0.12,
+      "footprint": [
+        4.08167,
+        3.69285
+      ]
+    }
+  },
+  {
+    "id": "ritual-plinth-skirt",
+    "group": 5,
+    "position": [
+      50.94095,
+      -55.11537,
+      -72.32935
+    ],
+    "rotation": [
+      0,
+      -1.571,
+      0
+    ],
+    "scale": [
+      1.88126,
+      1.90447,
+      1.90302
+    ],
+    "hide": [],
+    "target": "basin-a18-twist-kneeler",
+    "fit": {
+      "part": "主支点",
+      "ground": [
+        -54.99537,
+        -53.16761,
+        -51.84907
+      ],
+      "relief": 2.58231,
+      "oldFoot": -53.88026,
+      "lift": 1.36615,
+      "top": -52.44911,
+      "supportDepth": 0.12,
+      "footprint": [
+        10.00832,
+        13.9301
+      ]
+    },
+    "moveTarget": {
+      "id": "basin-a18-twist-kneeler",
+      "position": [
+        51,
+        -52.50385,
+        -72.2
+      ]
+    }
+  },
+  {
+    "id": "ritual-pillar-foot",
+    "group": 6,
+    "position": [
+      -60.6,
+      -28.23682,
+      -25.1
+    ],
+    "rotation": [
+      0,
+      3.1415927,
+      0
+    ],
+    "scale": [
+      1.00446,
+      1.90966,
+      0.99065
+    ],
+    "hide": [],
+    "target": "catalog-tang-stone-lantern-mspx594w-1",
+    "fit": {
+      "ground": [
+        -28.05682,
+        -20.34
+      ],
+      "shaft": [
+        4.19866,
+        4.08149
+      ],
+      "collarY": -20.56
+    }
+  },
+  {
+    "id": "ritual-lantern",
+    "group": 6,
+    "position": [
+      -62.61459,
+      -21.26048,
+      -30.53888
+    ],
+    "rotation": [
+      0,
+      2.5963295,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "hide": [],
+    "target": "catalog-tang-stone-lantern-mspx594w-1",
+    "fit": {
+      "sideLight": true,
+      "ground": [
+        -21.18048,
+        -20.60776
+      ],
+      "openingBase": -18.99048
+    }
+  },
+  {
+    "id": "ritual-stele-shoe",
+    "group": 6,
+    "position": [
+      -90.3233,
+      -28.7705,
+      -200.56688
+    ],
+    "rotation": [
+      0,
+      0.663,
+      0
+    ],
+    "scale": [
+      0.94558,
+      1.05,
+      0.88778
+    ],
+    "hide": [],
+    "target": "catalog-duan-alliance-stele-mspul0vs-1",
+    "fit": {
+      "contact": "碑脚",
+      "socketY": -27.395
+    }
+  },
+  {
+    "id": "ritual-stele-shoe",
+    "group": 6,
+    "position": [
+      117.74288,
+      -26.6308,
+      -165.47335
+    ],
+    "rotation": [
+      0,
+      0.1047963,
+      0
+    ],
+    "scale": [
+      1.23434,
+      0.78,
+      1.62811
+    ],
+    "hide": [],
+    "target": "basin-a40-hakka-migration-stele",
+    "fit": {
+      "contact": "石璧原座上沿",
+      "socketY": -25.609
+    }
+  },
+  {
+    "id": "ritual-altar-base",
+    "group": 7,
+    "position": [
+      88.57317,
+      -42.86955,
+      -190.18202
+    ],
+    "rotation": [
+      0,
+      3.1415927,
+      0
+    ],
+    "scale": [
+      1.64365,
+      2.00337,
+      1.57698
+    ],
+    "hide": [],
+    "target": "catalog-xizi-pagoda-mspx5em6-2",
+    "fit": {
+      "ground": [
+        -42.70955,
+        -31.17922,
+        -11.48692
+      ],
+      "top": -30.84922,
+      "supportDepth": 0.16
+    }
+  },
+  {
+    "id": "ritual-eave",
+    "group": 7,
+    "position": [
+      88.66328,
+      -22.18355,
+      -190.15382
+    ],
+    "rotation": [
+      0,
+      3.1415927,
+      0
+    ],
+    "scale": [
+      1.22617,
+      0.59375,
+      1.20841
+    ],
+    "hide": [],
+    "target": "catalog-xizi-pagoda-mspx5em6-2",
+    "fit": {
+      "ledge": 0.478,
+      "contactY": -21.99355,
+      "section": [
+        11.2617,
+        11.08405
+      ]
+    }
+  },
+  {
+    "id": "ritual-eave",
+    "group": 7,
+    "position": [
+      88.64987,
+      -16.32374,
+      -190.13055
+    ],
+    "rotation": [
+      0,
+      3.1415927,
+      0
+    ],
+    "scale": [
+      0.96251,
+      0.59375,
+      0.95479
+    ],
+    "hide": [],
+    "target": "catalog-xizi-pagoda-mspx5em6-2",
+    "fit": {
+      "ledge": 0.77,
+      "contactY": -16.13374,
+      "section": [
+        8.62511,
+        8.54789
+      ]
+    }
+  },
+  {
+    "id": "ritual-eave",
+    "group": 7,
+    "position": [
+      88.54304,
+      -12.97241,
+      -190.20493
+    ],
+    "rotation": [
+      0,
+      3.1415927,
+      0
+    ],
+    "scale": [
+      0.74056,
+      0.59375,
+      0.78392
+    ],
+    "hide": [],
+    "target": "catalog-xizi-pagoda-mspx5em6-2",
+    "fit": {
+      "ledge": 0.937,
+      "contactY": -12.78241,
+      "section": [
+        6.40564,
+        6.83918
+      ]
+    }
+  },
+  {
+    "id": "ritual-altar-base",
+    "group": 7,
+    "position": [
+      98.17317,
+      -36.4628,
+      -84.58202
+    ],
+    "rotation": [
+      0,
+      3.1415927,
+      0
+    ],
+    "scale": [
+      1.64365,
+      1.56014,
+      1.57698
+    ],
+    "hide": [],
+    "target": "duplicate-msq00yb9-1",
+    "fit": {
+      "ground": [
+        -36.3028,
+        -27.43186,
+        -21.26039
+      ],
+      "top": -27.10186,
+      "supportDepth": 0.16
+    }
+  },
+  {
+    "id": "ritual-eave",
+    "group": 7,
+    "position": [
+      98.26328,
+      -18.83355,
+      -84.55382
+    ],
+    "rotation": [
+      0,
+      3.1415927,
+      0
+    ],
+    "scale": [
+      1.22617,
+      0.59375,
+      1.20841
+    ],
+    "hide": [],
+    "target": "duplicate-msq00yb9-1",
+    "fit": {
+      "ledge": 0.478,
+      "contactY": -18.64355,
+      "section": [
+        11.2617,
+        11.08405
+      ]
+    }
+  },
+  {
+    "id": "ritual-eave",
+    "group": 7,
+    "position": [
+      98.24987,
+      -12.97374,
+      -84.53055
+    ],
+    "rotation": [
+      0,
+      3.1415927,
+      0
+    ],
+    "scale": [
+      0.96251,
+      0.59375,
+      0.95479
+    ],
+    "hide": [],
+    "target": "duplicate-msq00yb9-1",
+    "fit": {
+      "ledge": 0.77,
+      "contactY": -12.78374,
+      "section": [
+        8.62511,
+        8.54789
+      ]
+    }
+  },
+  {
+    "id": "ritual-eave",
+    "group": 7,
+    "position": [
+      98.14304,
+      -9.62241,
+      -84.60493
+    ],
+    "rotation": [
+      0,
+      3.1415927,
+      0
+    ],
+    "scale": [
+      0.74056,
+      0.59375,
+      0.78392
+    ],
+    "hide": [],
+    "target": "duplicate-msq00yb9-1",
+    "fit": {
+      "ledge": 0.937,
+      "contactY": -9.43241,
+      "section": [
+        6.40564,
+        6.83918
+      ]
+    }
+  },
+  {
+    "id": "ritual-altar-base",
+    "group": 7,
+    "position": [
+      -107.82683,
+      -33.90171,
+      -91.78202
+    ],
+    "rotation": [
+      0,
+      3.1415927,
+      0
+    ],
+    "scale": [
+      1.64365,
+      1.4111,
+      1.57698
+    ],
+    "hide": [],
+    "target": "duplicate-msq01hiv-2",
+    "fit": {
+      "ground": [
+        -33.74171,
+        -26.0078,
+        -14.6127
+      ],
+      "top": -25.43498,
+      "supportDepth": 0.16
+    }
+  },
+  {
+    "id": "ritual-eave",
+    "group": 7,
+    "position": [
+      -107.73672,
+      -16.51255,
+      -91.75382
+    ],
+    "rotation": [
+      0,
+      3.1415927,
+      0
+    ],
+    "scale": [
+      1.22617,
+      0.59375,
+      1.20841
+    ],
+    "hide": [],
+    "target": "duplicate-msq01hiv-2",
+    "fit": {
+      "ledge": 0.478,
+      "contactY": -16.32255,
+      "section": [
+        11.2617,
+        11.08405
+      ]
+    }
+  },
+  {
+    "id": "ritual-eave",
+    "group": 7,
+    "position": [
+      -107.75013,
+      -10.65274,
+      -91.73055
+    ],
+    "rotation": [
+      0,
+      3.1415927,
+      0
+    ],
+    "scale": [
+      0.96251,
+      0.59375,
+      0.95479
+    ],
+    "hide": [],
+    "target": "duplicate-msq01hiv-2",
+    "fit": {
+      "ledge": 0.77,
+      "contactY": -10.46274,
+      "section": [
+        8.62511,
+        8.54789
+      ]
+    }
+  },
+  {
+    "id": "ritual-eave",
+    "group": 7,
+    "position": [
+      -107.85696,
+      -7.30141,
+      -91.80493
+    ],
+    "rotation": [
+      0,
+      3.1415927,
+      0
+    ],
+    "scale": [
+      0.74056,
+      0.59375,
+      0.78392
+    ],
+    "hide": [],
+    "target": "duplicate-msq01hiv-2",
+    "fit": {
+      "ledge": 0.937,
+      "contactY": -7.11141,
+      "section": [
+        6.40564,
+        6.83918
+      ]
+    }
+  },
+  {
+    "id": "ritual-altar-base",
+    "group": 7,
+    "position": [
+      -108.22683,
+      -34.40094,
+      -147.68202
+    ],
+    "rotation": [
+      0,
+      3.1415927,
+      0
+    ],
+    "scale": [
+      1.64365,
+      1.13265,
+      1.57698
+    ],
+    "hide": [],
+    "target": "duplicate-msq03glp-1",
+    "fit": {
+      "ground": [
+        -34.24094,
+        -27.93495,
+        -22.09707
+      ],
+      "top": -27.60495,
+      "supportDepth": 0.16
+    }
+  },
+  {
+    "id": "ritual-eave",
+    "group": 7,
+    "position": [
+      -108.13672,
+      -19.26355,
+      -147.65382
+    ],
+    "rotation": [
+      0,
+      3.1415927,
+      0
+    ],
+    "scale": [
+      1.22617,
+      0.59375,
+      1.20841
+    ],
+    "hide": [],
+    "target": "duplicate-msq03glp-1",
+    "fit": {
+      "ledge": 0.478,
+      "contactY": -19.07355,
+      "section": [
+        11.2617,
+        11.08405
+      ]
+    }
+  },
+  {
+    "id": "ritual-eave",
+    "group": 7,
+    "position": [
+      -108.15013,
+      -13.40374,
+      -147.63055
+    ],
+    "rotation": [
+      0,
+      3.1415927,
+      0
+    ],
+    "scale": [
+      0.96251,
+      0.59375,
+      0.95479
+    ],
+    "hide": [],
+    "target": "duplicate-msq03glp-1",
+    "fit": {
+      "ledge": 0.77,
+      "contactY": -13.21374,
+      "section": [
+        8.62511,
+        8.54789
+      ]
+    }
+  },
+  {
+    "id": "ritual-eave",
+    "group": 7,
+    "position": [
+      -108.25696,
+      -10.05241,
+      -147.70493
+    ],
+    "rotation": [
+      0,
+      3.1415927,
+      0
+    ],
+    "scale": [
+      0.74056,
+      0.59375,
+      0.78392
+    ],
+    "hide": [],
+    "target": "duplicate-msq03glp-1",
+    "fit": {
+      "ledge": 0.937,
+      "contactY": -9.86241,
+      "section": [
+        6.40564,
+        6.83918
+      ]
+    }
+  },
+  {
+    "id": "ritual-altar-base",
+    "group": 7,
+    "position": [
+      -71.70754,
+      -58.80094,
+      -119.59384
+    ],
+    "rotation": [
+      0,
+      1.571,
+      0
+    ],
+    "scale": [
+      2.32227,
+      0.65676,
+      2.3076
+    ],
+    "hide": [],
+    "target": "basin-a35-taixu-relic-stupa",
+    "fit": {
+      "ground": [
+        -55.7606,
+        -55.1903,
+        -51.02516
+      ],
+      "top": -54.8603,
+      "supportDepth": 3.04034
+    }
+  },
+  {
+    "id": "ritual-eave",
+    "group": 7,
+    "position": [
+      -71.79166,
+      -55.07224,
+      -119.58171
+    ],
+    "rotation": [
+      0,
+      1.571,
+      0
+    ],
+    "scale": [
+      2.00546,
+      0.78125,
+      1.99065
+    ],
+    "hide": [],
+    "target": "basin-a35-taixu-relic-stupa",
+    "fit": {
+      "ledge": 0.226,
+      "contactY": -54.82224,
+      "section": [
+        19.05457,
+        18.90651
+      ]
+    }
+  },
+  {
+    "id": "ritual-altar-base",
+    "group": 7,
+    "position": [
+      -98.60704,
+      -54.32075,
+      -121.78532
+    ],
+    "rotation": [
+      0,
+      2.7925926,
+      0
+    ],
+    "scale": [
+      2.72688,
+      2.39105,
+      2.76798
+    ],
+    "hide": [],
+    "target": "basin-a41-miaozhan-vajra-pagoda",
+    "fit": {
+      "ground": [
+        -54.16075,
+        -40.15488,
+        -25.29875
+      ],
+      "top": -39.97434,
+      "supportDepth": 0.16
+    }
+  },
+  {
+    "id": "ritual-eave",
+    "group": 7,
+    "position": [
+      -98.20506,
+      -38.60426,
+      -121.76715
+    ],
+    "rotation": [
+      0,
+      2.7925926,
+      0
+    ],
+    "scale": [
+      2.4844,
+      0.78125,
+      2.4582
+    ],
+    "hide": [],
+    "target": "basin-a41-miaozhan-vajra-pagoda",
+    "fit": {
+      "ledge": 0.233,
+      "contactY": -38.35426,
+      "section": [
+        23.84402,
+        23.58197
+      ]
+    }
+  },
+  {
+    "id": "ritual-eave",
+    "group": 7,
+    "position": [
+      -97.53321,
+      -30.54808,
+      -121.22045
+    ],
+    "rotation": [
+      0,
+      2.7925926,
+      0
+    ],
+    "scale": [
+      1.50231,
+      0.78125,
+      1.58582
+    ],
+    "hide": [],
+    "target": "basin-a41-miaozhan-vajra-pagoda",
+    "fit": {
+      "ledge": 0.865,
+      "contactY": -30.29808,
+      "section": [
+        14.02311,
+        14.85815
+      ]
+    }
+  },
+  {
+    "id": "wreck-stern-frame",
+    "group": 8,
+    "position": [
+      71.58106156502618,
+      -52.67291672881993,
+      -136.73837899210784
+    ],
+    "rotation": [
+      -2.326674740748393,
+      1.181235774822293,
+      2.1682011302438706
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "hide": []
+  },
+  {
+    "id": "wreck-bow-frame",
+    "group": 8,
+    "position": [
+      67.13687982486161,
+      -53.72219413101588,
+      -152.4467426860353
+    ],
+    "rotation": [
+      -2.3555139205492983,
+      1.271752729068741,
+      2.575600521460849
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "hide": []
+  },
+  {
+    "id": "wreck-mast-rig",
+    "group": 9,
+    "position": [
+      65.43427713969768,
+      -28.69772705379142,
+      -162.76156552675786
+    ],
+    "rotation": [
+      -3.141592653589793,
+      -0.2144934618063761,
+      -1.8415926535897935
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "hide": []
+  },
+  {
+    "id": "wreck-rudder-frame",
+    "group": 9,
+    "position": [
+      63.023314706029346,
+      -56.027138561628554,
+      -113.12222294771406
+    ],
+    "rotation": [
+      -2.4228865219668174,
+      0.7551700528298856,
+      2.6014775809993376
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-rock-pillar",
+    "group": 0,
+    "position": [
+      -22.289,
+      -32.78,
+      3.976
+    ],
+    "rotation": [
+      0,
+      0.35,
+      0
+    ],
+    "scale": [
+      1.0993928571428573,
+      1.0993928571428573,
+      1.0993928571428573
+    ],
+    "hide": [
+      "basin-kit-gate-pillar-w"
+    ]
+  },
+  {
+    "id": "basin-rock-pillar",
+    "group": 0,
+    "position": [
+      24.924,
+      -20.529,
+      19.224
+    ],
+    "rotation": [
+      0,
+      -0.55,
+      0
+    ],
+    "scale": [
+      0.6625714285714286,
+      0.6625714285714286,
+      0.6625714285714286
+    ],
+    "hide": [
+      "basin-kit-gate-pillar-e"
+    ]
+  },
+  {
+    "id": "basin-pit-frame",
+    "group": 0,
+    "position": [
+      -14.5,
+      -53.599,
+      -44
+    ],
+    "rotation": [
+      0,
+      1.5708,
+      0
+    ],
+    "scale": [
+      0.30010083388018377,
+      0.30010083388018377,
+      0.30010083388018377
+    ],
+    "hide": [
+      "basin-kit-minipit-w-1"
+    ]
+  },
+  {
+    "id": "basin-pit-frame",
+    "group": 0,
+    "position": [
+      -14.5,
+      -55.269,
+      -54
+    ],
+    "rotation": [
+      0,
+      1.5708,
+      0
+    ],
+    "scale": [
+      0.30010083388018377,
+      0.30010083388018377,
+      0.30010083388018377
+    ],
+    "hide": [
+      "basin-kit-minipit-w-2"
+    ]
+  },
+  {
+    "id": "basin-pit-frame",
+    "group": 0,
+    "position": [
+      14.5,
+      -53.572,
+      -44
+    ],
+    "rotation": [
+      0,
+      1.5708,
+      0
+    ],
+    "scale": [
+      0.30010083388018377,
+      0.30010083388018377,
+      0.30010083388018377
+    ],
+    "hide": [
+      "basin-kit-minipit-e-1"
+    ]
+  },
+  {
+    "id": "basin-pit-frame",
+    "group": 0,
+    "position": [
+      14.5,
+      -55.219,
+      -54
+    ],
+    "rotation": [
+      0,
+      1.5708,
+      0
+    ],
+    "scale": [
+      0.30010083388018377,
+      0.30010083388018377,
+      0.30010083388018377
+    ],
+    "hide": [
+      "basin-kit-minipit-e-2"
+    ]
+  },
+  {
+    "id": "basin-pit-frame",
+    "group": 0,
+    "position": [
+      34.607,
+      -54.385,
+      -60.715
+    ],
+    "rotation": [
+      0,
+      0.4938,
+      0
+    ],
+    "scale": [
+      1.0003361129339459,
+      1.423478288705005,
+      1.0003361129339459
+    ],
+    "hide": [
+      "basin-kit-pit-east"
+    ]
+  },
+  {
+    "id": "basin-pit-frame",
+    "group": 0,
+    "position": [
+      -35.717,
+      -55.445,
+      -64.872
+    ],
+    "rotation": [
+      0,
+      -0.536,
+      0
+    ],
+    "scale": [
+      1.0003361129339459,
+      1.1083724131308121,
+      1.0003361129339459
+    ],
+    "hide": [
+      "basin-kit-pit-southwest"
+    ]
+  },
+  {
+    "id": "basin-cliff-module",
+    "group": 0,
+    "position": [
+      48.852,
+      -53.029,
+      -47.325
+    ],
+    "rotation": [
+      0,
+      2.0799,
+      0
+    ],
+    "scale": [
+      0.5399999999999999,
+      0.9332999999999998,
+      0.9
+    ],
+    "hide": [
+      "basin-kit-cliff-a-146"
+    ]
+  },
+  {
+    "id": "basin-cliff-module",
+    "group": 0,
+    "position": [
+      37.603,
+      -55.124,
+      -42.317
+    ],
+    "rotation": [
+      0,
+      2.05,
+      0
+    ],
+    "scale": [
+      0.5723999999999999,
+      0.954,
+      0.954
+    ],
+    "hide": [
+      "basin-kit-cliff-a-154"
+    ]
+  },
+  {
+    "id": "basin-cliff-module",
+    "group": 0,
+    "position": [
+      -55.323,
+      -55.982,
+      -59.105
+    ],
+    "rotation": [
+      0,
+      0.82,
+      0
+    ],
+    "scale": [
+      0.5399999999999999,
+      0.9,
+      0.9
+    ],
+    "hide": [
+      "basin-kit-cliff-a-222"
+    ]
+  },
+  {
+    "id": "basin-cliff-module",
+    "group": 0,
+    "position": [
+      -64.415,
+      -56.278,
+      -64.947
+    ],
+    "rotation": [
+      0,
+      0.8027,
+      0
+    ],
+    "scale": [
+      0.5723999999999999,
+      0.954,
+      0.954
+    ],
+    "hide": [
+      "basin-kit-cliff-a-229"
+    ]
+  },
+  {
+    "id": "basin-cliff-module",
+    "group": 0,
+    "position": [
+      -27.714,
+      -47.79,
+      -27.783
+    ],
+    "rotation": [
+      0,
+      1.2407,
+      0
+    ],
+    "scale": [
+      1.1,
+      1.3211,
+      1.1
+    ],
+    "hide": [
+      "basin-kit-cliff-b-197"
+    ]
+  },
+  {
+    "id": "basin-cliff-module",
+    "group": 0,
+    "position": [
+      -40.459,
+      -45.392,
+      -27.543
+    ],
+    "rotation": [
+      0,
+      1.2297,
+      0
+    ],
+    "scale": [
+      1.166,
+      1.166,
+      1.166
+    ],
+    "hide": [
+      "basin-kit-cliff-b-204"
+    ]
+  },
+  {
+    "id": "basin-pedestal",
+    "group": 0,
+    "position": [
+      0.001,
+      -93,
+      -125
+    ],
+    "rotation": [
+      0,
+      1.5708,
+      0
+    ],
+    "scale": [
+      0.9999897739674961,
+      0.9999897739674961,
+      0.9999897739674961
+    ],
+    "hide": [
+      "basin-kit-pedestal"
+    ]
+  },
+  {
+    "id": "basin-grand-stair",
+    "group": 0,
+    "position": [
+      0,
+      -94.5,
+      -58
+    ],
+    "rotation": [
+      0,
+      1.5708,
+      0
+    ],
+    "scale": [
+      1.0000079219006224,
+      1.0000079219006224,
+      1.0000079219006224
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-giant-niche",
+    "group": 0,
+    "position": [
+      0,
+      -84,
+      -248.75
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-pit-ring-wall",
+    "group": 0,
+    "position": [
+      0,
+      -93,
+      -170.043
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-pit-ring-wall",
+    "group": 0,
+    "position": [
+      22.521,
+      -93,
+      -164.008
+    ],
+    "rotation": [
+      0,
+      -0.5236,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-pit-ring-wall",
+    "group": 0,
+    "position": [
+      39.008,
+      -93,
+      -147.521
+    ],
+    "rotation": [
+      0,
+      -1.0472,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-pit-ring-wall",
+    "group": 0,
+    "position": [
+      45.043,
+      -93,
+      -125
+    ],
+    "rotation": [
+      0,
+      -1.5708,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-pit-ring-wall",
+    "group": 0,
+    "position": [
+      39.008,
+      -93,
+      -102.479
+    ],
+    "rotation": [
+      0,
+      -2.0944,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-pit-ring-wall",
+    "group": 0,
+    "position": [
+      22.521,
+      -93,
+      -85.992
+    ],
+    "rotation": [
+      0,
+      -2.618,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-pit-ring-wall",
+    "group": 0,
+    "position": [
+      -22.521,
+      -93,
+      -85.992
+    ],
+    "rotation": [
+      0,
+      -3.6652,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-pit-ring-wall",
+    "group": 0,
+    "position": [
+      -39.008,
+      -93,
+      -102.479
+    ],
+    "rotation": [
+      0,
+      -4.1888,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-pit-ring-wall",
+    "group": 0,
+    "position": [
+      -45.043,
+      -93,
+      -125
+    ],
+    "rotation": [
+      0,
+      -4.7124,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-pit-ring-wall",
+    "group": 0,
+    "position": [
+      -39.008,
+      -93,
+      -147.521
+    ],
+    "rotation": [
+      0,
+      -5.236,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "hide": []
+  },
+  {
+    "id": "basin-pit-ring-wall",
+    "group": 0,
+    "position": [
+      -22.521,
+      -93,
+      -164.008
+    ],
+    "rotation": [
+      0,
+      -5.7596,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "hide": []
+  }
+]

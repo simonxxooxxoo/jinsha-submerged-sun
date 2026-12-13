@@ -1,0 +1,5656 @@
+{
+  "generator": "tools/blender/build-basin-details.py",
+  "assets": {
+    "basin-curb-broken": {
+      "label": "神道 · 崩断收尾",
+      "part": "gate",
+      "material": "stone",
+      "pivot": [
+        0,
+        -1.61,
+        0
+      ],
+      "dimensions": [
+        1.7,
+        2.21,
+        3.2
+      ],
+      "sizeMeters": 3.2,
+      "voxelMeters": 0.055172413793103454,
+      "lods": [
+        {
+          "file": "basin-curb-broken.glb",
+          "triangles": 192,
+          "bytes": 9432,
+          "sha256": "b653dc3128a481accf383a8b0cff0b8381ad8a9b24557655b4865b07a2219684",
+          "sourceSha256": "86ad2dc45d3a410860afe03eb83e4000280bc57df245e97485f4b037b99c84d9",
+          "bounds": {
+            "min": [
+              -0.8499282941676497,
+              -0.000014188499414702349,
+              -1.600000023841858
+            ],
+            "max": [
+              0.8499282941676497,
+              2.210014226646387,
+              1.600000023841858
+            ],
+            "size": [
+              1.6998565883352994,
+              2.2100284151458016,
+              3.200000047683716
+            ]
+          },
+          "dimensions": [
+            1.7,
+            2.21,
+            3.2
+          ],
+          "pivot": [
+            0,
+            -1.61,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-1024-base-f1860d12e7102276.ktx2",
+            "normal": "textures/stone-1024-normal-c2ef7329a89e7e56.ktx2",
+            "orm": "textures/stone-1024-orm-0a6b11defa370fb8.ktx2"
+          },
+          "textureBytes": 4194303,
+          "baseTextureBytes": 1398101
+        },
+        {
+          "file": "basin-curb-broken-lod1.glb",
+          "triangles": 108,
+          "bytes": 6356,
+          "sha256": "3ac7aa6d12361922502fc8e1dcdd1e28efb3b2118c0b5133d1e715ab88d312f2",
+          "sourceSha256": "6cf47e6a97d3061e0b635c4fbb1a9fa808eebbfcdbc7ac6ff4f399d736b4b72d",
+          "bounds": {
+            "min": [
+              -0.8499282941676497,
+              -0.000014188499414702349,
+              -1.600000023841858
+            ],
+            "max": [
+              0.8499282941676497,
+              2.210014226646387,
+              1.600000023841858
+            ],
+            "size": [
+              1.6998565883352994,
+              2.2100284151458016,
+              3.200000047683716
+            ]
+          },
+          "dimensions": [
+            1.7,
+            2.21,
+            3.2
+          ],
+          "pivot": [
+            0,
+            -1.61,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-512-base-9547d81f0c8f529d.ktx2",
+            "normal": "textures/stone-512-normal-3d457fbe336e166c.ktx2",
+            "orm": "textures/stone-512-orm-44daa3743ac4b2c1.ktx2"
+          },
+          "textureBytes": 1048575,
+          "baseTextureBytes": 349525
+        },
+        {
+          "file": "basin-curb-broken-lod2.glb",
+          "triangles": 36,
+          "bytes": 4600,
+          "sha256": "62df9134c1f5dd5df8b85da5f03673a170060af3bf0f480a7c0c2abc48b6df6e",
+          "sourceSha256": "cf4a9cf7b8977248929ecaa72d5e65b2cd9e0a039ef0e20de8a50a43360b6d01",
+          "bounds": {
+            "min": [
+              -0.8499282941676497,
+              -0.000014188499414702349,
+              -1.600000023841858
+            ],
+            "max": [
+              0.8499282941676497,
+              2.210014226646387,
+              1.600000023841858
+            ],
+            "size": [
+              1.6998565883352994,
+              2.2100284151458016,
+              3.200000047683716
+            ]
+          },
+          "dimensions": [
+            1.7,
+            2.21,
+            3.2
+          ],
+          "pivot": [
+            0,
+            -1.61,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-256-base-a93c1f87e7ff0a8e.ktx2",
+            "normal": "textures/stone-256-normal-8de9f8813fe81fd4.ktx2",
+            "orm": "textures/stone-256-orm-eda27e8600e46f5f.ktx2"
+          },
+          "textureBytes": 262143,
+          "baseTextureBytes": 87381
+        }
+      ],
+      "collider": {
+        "file": "colliders/basin-curb-broken.json",
+        "boxes": 85,
+        "voxel": 0.055172,
+        "source": "basin-curb-broken.glb",
+        "sourceSha256": "b653dc3128a481accf383a8b0cff0b8381ad8a9b24557655b4865b07a2219684",
+        "bytes": 4481,
+        "sha256": "0df476277e14cf2cbd450a3ff5dec279f4c660a72f7e9074215b1dc0908ad3c6"
+      }
+    },
+    "basin-curb-corner": {
+      "label": "环沟 · 转角接石",
+      "part": "gate",
+      "material": "stone",
+      "pivot": [
+        0.276,
+        -0.66,
+        0
+      ],
+      "dimensions": [
+        2.252,
+        1.96,
+        2.4
+      ],
+      "sizeMeters": 2.4,
+      "voxelMeters": 0.041379310344827586,
+      "lods": [
+        {
+          "file": "basin-curb-corner.glb",
+          "triangles": 256,
+          "bytes": 11376,
+          "sha256": "e26d406463c3aa3db85dd2b274f1d3cf63e3e54dea04cdc2cc24cd0db39d2148",
+          "sourceSha256": "b95346958212b7a58d8132d98b62510420b612f417ed8a20163ddfc2cdf64c86",
+          "bounds": {
+            "min": [
+              -1.126023177774322,
+              0.000026226050977351534,
+              -1.2000000476837158
+            ],
+            "max": [
+              1.126023177774322,
+              1.9599738120959953,
+              1.2000000476837158
+            ],
+            "size": [
+              2.252046355548644,
+              1.959947586045018,
+              2.4000000953674316
+            ]
+          },
+          "dimensions": [
+            2.252,
+            1.96,
+            2.4
+          ],
+          "pivot": [
+            0.276,
+            -0.66,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-1024-base-f1860d12e7102276.ktx2",
+            "normal": "textures/stone-1024-normal-c2ef7329a89e7e56.ktx2",
+            "orm": "textures/stone-1024-orm-0a6b11defa370fb8.ktx2"
+          },
+          "textureBytes": 4194303,
+          "baseTextureBytes": 1398101
+        },
+        {
+          "file": "basin-curb-corner-lod1.glb",
+          "triangles": 192,
+          "bytes": 8860,
+          "sha256": "0bebbe5118165d8a5ef831ba85b56c908a91a79e0859d9d43a15fa0422ecfe41",
+          "sourceSha256": "8ca4b65e5ca0c97c449c8f68fd773b99021da582ea3477386e012d448ad7e4f9",
+          "bounds": {
+            "min": [
+              -1.126023177774322,
+              0.000026226050977351534,
+              -1.2000000476837158
+            ],
+            "max": [
+              1.126023177774322,
+              1.9599738120959953,
+              1.2000000476837158
+            ],
+            "size": [
+              2.252046355548644,
+              1.959947586045018,
+              2.4000000953674316
+            ]
+          },
+          "dimensions": [
+            2.252,
+            1.96,
+            2.4
+          ],
+          "pivot": [
+            0.276,
+            -0.66,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-512-base-9547d81f0c8f529d.ktx2",
+            "normal": "textures/stone-512-normal-3d457fbe336e166c.ktx2",
+            "orm": "textures/stone-512-orm-44daa3743ac4b2c1.ktx2"
+          },
+          "textureBytes": 1048575,
+          "baseTextureBytes": 349525
+        },
+        {
+          "file": "basin-curb-corner-lod2.glb",
+          "triangles": 48,
+          "bytes": 4884,
+          "sha256": "a21da6407a64fad4fc081439748209ece5180d49f2ca7de8ce8a47695d090dfd",
+          "sourceSha256": "f5d399ef2dd3e8b874aba294af3316dadabe7498caa7a449a370ab9a6d0dade7",
+          "bounds": {
+            "min": [
+              -1.126023177774322,
+              0.000026226050977351534,
+              -1.2000000476837158
+            ],
+            "max": [
+              1.126023177774322,
+              1.9599738120959953,
+              1.2000000476837158
+            ],
+            "size": [
+              2.252046355548644,
+              1.959947586045018,
+              2.4000000953674316
+            ]
+          },
+          "dimensions": [
+            2.252,
+            1.96,
+            2.4
+          ],
+          "pivot": [
+            0.276,
+            -0.66,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-256-base-a93c1f87e7ff0a8e.ktx2",
+            "normal": "textures/stone-256-normal-8de9f8813fe81fd4.ktx2",
+            "orm": "textures/stone-256-orm-eda27e8600e46f5f.ktx2"
+          },
+          "textureBytes": 262143,
+          "baseTextureBytes": 87381
+        }
+      ],
+      "collider": {
+        "file": "colliders/basin-curb-corner.json",
+        "boxes": 103,
+        "voxel": 0.041379,
+        "source": "basin-curb-corner.glb",
+        "sourceSha256": "e26d406463c3aa3db85dd2b274f1d3cf63e3e54dea04cdc2cc24cd0db39d2148",
+        "bytes": 5378,
+        "sha256": "6eb8690342918b3e6469fccab6e73bcfb31adb8bbe10ceeac62304f2006ed4b2"
+      }
+    },
+    "basin-ditch-arc": {
+      "label": "环沟 · 三十度弧墙",
+      "part": "gate",
+      "material": "stone",
+      "pivot": [
+        -0.00457,
+        -2.62,
+        0.63113
+      ],
+      "dimensions": [
+        20.2913,
+        3.92,
+        2.94214
+      ],
+      "sizeMeters": 20.2913,
+      "voxelMeters": 0.34985,
+      "lods": [
+        {
+          "file": "basin-ditch-arc.glb",
+          "triangles": 960,
+          "bytes": 32176,
+          "sha256": "95c0198758cacded1a8e29160839610fb35bac68d08e7fb26e6690b6e4034452",
+          "sourceSha256": "986923c2014cf98c64599d83605170274720e68483789bcce5cb472c0eab0cdb",
+          "bounds": {
+            "min": [
+              -10.145650863647461,
+              0.0006604994293257782,
+              -1.4713624348903696
+            ],
+            "max": [
+              10.145650863647461,
+              3.9193395768646195,
+              1.4713624348903696
+            ],
+            "size": [
+              20.291301727294922,
+              3.9186790774352938,
+              2.942724869780739
+            ]
+          },
+          "dimensions": [
+            20.2913,
+            3.92,
+            2.94214
+          ],
+          "pivot": [
+            -0.00457,
+            -2.62,
+            0.63113
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-1024-base-f1860d12e7102276.ktx2",
+            "normal": "textures/stone-1024-normal-c2ef7329a89e7e56.ktx2",
+            "orm": "textures/stone-1024-orm-0a6b11defa370fb8.ktx2"
+          },
+          "textureBytes": 4194303,
+          "baseTextureBytes": 1398101
+        },
+        {
+          "file": "basin-ditch-arc-lod1.glb",
+          "triangles": 408,
+          "bytes": 14692,
+          "sha256": "e21c0d4e47a8fed07819075cd46b03cd7f6c98ebebb299483ef09627b47bccd5",
+          "sourceSha256": "a634d399f758aa137b4709d31bb9f0d60eb8a49df37ce0d1fc5dc3ee00ac79e5",
+          "bounds": {
+            "min": [
+              -10.166892051696777,
+              0.00028171793099796005,
+              -1.4558262125480295
+            ],
+            "max": [
+              10.166892051696777,
+              3.9197183583629474,
+              1.4558262125480295
+            ],
+            "size": [
+              20.333784103393555,
+              3.9194366404319494,
+              2.911652425096059
+            ]
+          },
+          "dimensions": [
+            20.33378,
+            3.92,
+            2.9114
+          ],
+          "pivot": [
+            0,
+            -2.62,
+            0.63311
+          ],
+          "pivotOffset": [
+            0.00457,
+            0,
+            0.00198
+          ],
+          "textures": {
+            "base": "textures/stone-512-base-9547d81f0c8f529d.ktx2",
+            "normal": "textures/stone-512-normal-3d457fbe336e166c.ktx2",
+            "orm": "textures/stone-512-orm-44daa3743ac4b2c1.ktx2"
+          },
+          "textureBytes": 1048575,
+          "baseTextureBytes": 349525
+        },
+        {
+          "file": "basin-ditch-arc-lod2.glb",
+          "triangles": 72,
+          "bytes": 5948,
+          "sha256": "4ebc79ef64d4cf8adf521ae3739d3038be0b4bda1cb76500cd717d90335cdd06",
+          "sourceSha256": "666291d9f59e8f85c923c76424df0f7a71ce21f0b685aea951bbc542a4f7e219",
+          "bounds": {
+            "min": [
+              -10.184996604919434,
+              0.0005219474639039934,
+              -1.4807984809667099
+            ],
+            "max": [
+              10.184996604919434,
+              3.9194781288300415,
+              1.4807984809667099
+            ],
+            "size": [
+              20.369993209838867,
+              3.9189561813661378,
+              2.9615969619334197
+            ]
+          },
+          "dimensions": [
+            20.36999,
+            3.92,
+            2.96255
+          ],
+          "pivot": [
+            0,
+            -2.62,
+            0.6415
+          ],
+          "pivotOffset": [
+            0.00457,
+            0,
+            0.01037
+          ],
+          "textures": {
+            "base": "textures/stone-256-base-a93c1f87e7ff0a8e.ktx2",
+            "normal": "textures/stone-256-normal-8de9f8813fe81fd4.ktx2",
+            "orm": "textures/stone-256-orm-eda27e8600e46f5f.ktx2"
+          },
+          "textureBytes": 262143,
+          "baseTextureBytes": 87381
+        }
+      ],
+      "collider": {
+        "file": "colliders/basin-ditch-arc.json",
+        "boxes": 30,
+        "voxel": 0.34985,
+        "source": "basin-ditch-arc.glb",
+        "sourceSha256": "95c0198758cacded1a8e29160839610fb35bac68d08e7fb26e6690b6e4034452",
+        "bytes": 1711,
+        "sha256": "2e7182f044cdc421584f70411eee6857037d8b3b029ec5c05e1c2b9321461cda"
+      }
+    },
+    "basin-gate-lintel": {
+      "label": "南口 · 纵目托梁",
+      "part": "gate",
+      "material": "stone",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "dimensions": [
+        35,
+        6.4,
+        4
+      ],
+      "sizeMeters": 35,
+      "voxelMeters": 0.35,
+      "lods": [
+        {
+          "file": "basin-gate-lintel.glb",
+          "triangles": 3744,
+          "bytes": 107224,
+          "sha256": "cf9af21d83f20b6fa7fd40c34f28c95c2232ffa8702fd97cc4eb31acdac8068c",
+          "sourceSha256": "8bb0a718360f40eb736c4328cf5b8ad8762bdf17c16455dc7ee9a48c50719b5b",
+          "bounds": {
+            "min": [
+              -17.5,
+              -0.00017085596934984792,
+              -1.999572740867336
+            ],
+            "max": [
+              17.5,
+              6.400170951336781,
+              1.999572740867336
+            ],
+            "size": [
+              35,
+              6.4003418073061304,
+              3.999145481734672
+            ]
+          },
+          "dimensions": [
+            35,
+            6.4,
+            4
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-1024-base-f1860d12e7102276.ktx2",
+            "normal": "textures/stone-1024-normal-c2ef7329a89e7e56.ktx2",
+            "orm": "textures/stone-1024-orm-0a6b11defa370fb8.ktx2"
+          },
+          "textureBytes": 4194303,
+          "baseTextureBytes": 1398101
+        },
+        {
+          "file": "basin-gate-lintel-lod1.glb",
+          "triangles": 2576,
+          "bytes": 70816,
+          "sha256": "d91cb3c61abc0067b7cb9ec4c15d3d27325c60d624ebab2ffcedf9f98c36affd",
+          "sourceSha256": "ffb56b4f674abaecc1fc40100ce6361b1f7b601199de1085c3aea7d6263eef73",
+          "bounds": {
+            "min": [
+              -17.5,
+              -0.00017085596934984792,
+              -1.999572740867336
+            ],
+            "max": [
+              17.5,
+              6.400170951336781,
+              1.999572740867336
+            ],
+            "size": [
+              35,
+              6.4003418073061304,
+              3.999145481734672
+            ]
+          },
+          "dimensions": [
+            35,
+            6.4,
+            4
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-512-base-9547d81f0c8f529d.ktx2",
+            "normal": "textures/stone-512-normal-3d457fbe336e166c.ktx2",
+            "orm": "textures/stone-512-orm-44daa3743ac4b2c1.ktx2"
+          },
+          "textureBytes": 1048575,
+          "baseTextureBytes": 349525
+        },
+        {
+          "file": "basin-gate-lintel-lod2.glb",
+          "triangles": 468,
+          "bytes": 19100,
+          "sha256": "d5407293ad0a17654c3534a7d53133791da6bd19be709ab6becac3469a864342",
+          "sourceSha256": "5d0c8615a1182e891f8184a645dac247141a9a2eb8e27b02fd288d98cf9c7780",
+          "bounds": {
+            "min": [
+              -17.5,
+              -0.00017085596934984792,
+              -1.999572740867336
+            ],
+            "max": [
+              17.5,
+              6.400170951336781,
+              1.999572740867336
+            ],
+            "size": [
+              35,
+              6.4003418073061304,
+              3.999145481734672
+            ]
+          },
+          "dimensions": [
+            35,
+            6.4,
+            4
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-256-base-a93c1f87e7ff0a8e.ktx2",
+            "normal": "textures/stone-256-normal-8de9f8813fe81fd4.ktx2",
+            "orm": "textures/stone-256-orm-eda27e8600e46f5f.ktx2"
+          },
+          "textureBytes": 262143,
+          "baseTextureBytes": 87381
+        }
+      ],
+      "collider": {
+        "file": "colliders/basin-gate-lintel.json",
+        "boxes": 57,
+        "voxel": 0.35,
+        "source": "basin-gate-lintel.glb",
+        "sourceSha256": "cf9af21d83f20b6fa7fd40c34f28c95c2232ffa8702fd97cc4eb31acdac8068c",
+        "bytes": 2568,
+        "sha256": "fac5ad983eccce97252e8aa83c46db449baaed6b4cabd86a829a8a549ceba913"
+      }
+    },
+    "basin-gate-shoulder": {
+      "label": "南口 · 收分石肩",
+      "part": "gate",
+      "material": "stone",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "dimensions": [
+        6.88,
+        46.31,
+        10.26
+      ],
+      "sizeMeters": 46.31,
+      "voxelMeters": 0.35,
+      "lods": [
+        {
+          "file": "basin-gate-shoulder.glb",
+          "triangles": 5952,
+          "bytes": 172208,
+          "sha256": "d7c9d5cb707a6240b2c3060e472c9fbadc2fff74652114b633e33042e4d87375",
+          "sourceSha256": "5839def54b5a178b8d3e5484ed18e092e61be0b7d206ecbce5612011fab96dd8",
+          "bounds": {
+            "min": [
+              -3.4400019331214433,
+              0,
+              -5.130323343151536
+            ],
+            "max": [
+              3.4400019331214433,
+              46.310001373291016,
+              5.130323343151536
+            ],
+            "size": [
+              6.880003866242887,
+              46.310001373291016,
+              10.260646686303073
+            ]
+          },
+          "dimensions": [
+            6.88,
+            46.31,
+            10.26
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-1024-base-f1860d12e7102276.ktx2",
+            "normal": "textures/stone-1024-normal-c2ef7329a89e7e56.ktx2",
+            "orm": "textures/stone-1024-orm-0a6b11defa370fb8.ktx2"
+          },
+          "textureBytes": 4194303,
+          "baseTextureBytes": 1398101
+        },
+        {
+          "file": "basin-gate-shoulder-lod1.glb",
+          "triangles": 3280,
+          "bytes": 84148,
+          "sha256": "690b7e0a6fb1bbabec2b1905233e112c6c746877ca033d51570e92b2748cf9cb",
+          "sourceSha256": "7b89db73a737a5e7b7c40eb901450fd24bc9f4d2016d5aab9e9285f634826d4d",
+          "bounds": {
+            "min": [
+              -3.4400019331214433,
+              0,
+              -5.130323343151536
+            ],
+            "max": [
+              3.4400019331214433,
+              46.310001373291016,
+              5.130323343151536
+            ],
+            "size": [
+              6.880003866242887,
+              46.310001373291016,
+              10.260646686303073
+            ]
+          },
+          "dimensions": [
+            6.88,
+            46.31,
+            10.26
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-512-base-9547d81f0c8f529d.ktx2",
+            "normal": "textures/stone-512-normal-3d457fbe336e166c.ktx2",
+            "orm": "textures/stone-512-orm-44daa3743ac4b2c1.ktx2"
+          },
+          "textureBytes": 1048575,
+          "baseTextureBytes": 349525
+        },
+        {
+          "file": "basin-gate-shoulder-lod2.glb",
+          "triangles": 396,
+          "bytes": 15972,
+          "sha256": "8166f2e265154e05460b22587d2e281c8ad35182fdb2fe70123848ffb7e7e30f",
+          "sourceSha256": "8fd3e33b475cb81916029d1b42d57068573a940983cbb3fa036b2f3d37c3bc61",
+          "bounds": {
+            "min": [
+              -3.4400019331214433,
+              0,
+              -5.130323343151536
+            ],
+            "max": [
+              3.4400019331214433,
+              46.310001373291016,
+              5.130323343151536
+            ],
+            "size": [
+              6.880003866242887,
+              46.310001373291016,
+              10.260646686303073
+            ]
+          },
+          "dimensions": [
+            6.88,
+            46.31,
+            10.26
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-256-base-a93c1f87e7ff0a8e.ktx2",
+            "normal": "textures/stone-256-normal-8de9f8813fe81fd4.ktx2",
+            "orm": "textures/stone-256-orm-eda27e8600e46f5f.ktx2"
+          },
+          "textureBytes": 262143,
+          "baseTextureBytes": 87381
+        }
+      ],
+      "collider": {
+        "file": "colliders/basin-gate-shoulder.json",
+        "boxes": 163,
+        "voxel": 0.35,
+        "source": "basin-gate-shoulder.glb",
+        "sourceSha256": "d7c9d5cb707a6240b2c3060e472c9fbadc2fff74652114b633e33042e4d87375",
+        "bytes": 6650,
+        "sha256": "c15e9b62fa7304ccc389dc8df9492fa1c92fbfd893bfdc01f9ab671fd6472281"
+      }
+    },
+    "basin-way-curb": {
+      "label": "神道 · 直段路缘",
+      "part": "gate",
+      "material": "stone",
+      "pivot": [
+        0,
+        -1.61,
+        0
+      ],
+      "dimensions": [
+        1.7,
+        2.21,
+        3.2
+      ],
+      "sizeMeters": 3.2,
+      "voxelMeters": 0.055172413793103454,
+      "lods": [
+        {
+          "file": "basin-way-curb.glb",
+          "triangles": 192,
+          "bytes": 9404,
+          "sha256": "73ac7761ed44c0d69b0d17ed28cfd20de0fa6dfb852c8d94a692e3eac9b905ec",
+          "sourceSha256": "77ca87b8cf2b68fc6997c6505cefe818735d815e50e0fbaf84e3a2dc7535d76a",
+          "bounds": {
+            "min": [
+              -0.8499282941676497,
+              -0.000014188499414702349,
+              -1.600000023841858
+            ],
+            "max": [
+              0.8499282941676497,
+              2.210014226646387,
+              1.600000023841858
+            ],
+            "size": [
+              1.6998565883352994,
+              2.2100284151458016,
+              3.200000047683716
+            ]
+          },
+          "dimensions": [
+            1.7,
+            2.21,
+            3.2
+          ],
+          "pivot": [
+            0,
+            -1.61,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-1024-base-f1860d12e7102276.ktx2",
+            "normal": "textures/stone-1024-normal-c2ef7329a89e7e56.ktx2",
+            "orm": "textures/stone-1024-orm-0a6b11defa370fb8.ktx2"
+          },
+          "textureBytes": 4194303,
+          "baseTextureBytes": 1398101
+        },
+        {
+          "file": "basin-way-curb-lod1.glb",
+          "triangles": 60,
+          "bytes": 4852,
+          "sha256": "4f4d0d8fb6e274ddd28ad5eed8f65ff35f9edfd926f0986ab7e59df7225ffadd",
+          "sourceSha256": "e5d418c3f9bad91b2868cc8ddba78b3e6e4dba9b534d53bd4e26ff56f8c3c71a",
+          "bounds": {
+            "min": [
+              -0.8499282941676497,
+              -0.000014188499414702349,
+              -1.600000023841858
+            ],
+            "max": [
+              0.8499282941676497,
+              2.210014226646387,
+              1.600000023841858
+            ],
+            "size": [
+              1.6998565883352994,
+              2.2100284151458016,
+              3.200000047683716
+            ]
+          },
+          "dimensions": [
+            1.7,
+            2.21,
+            3.2
+          ],
+          "pivot": [
+            0,
+            -1.61,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-512-base-9547d81f0c8f529d.ktx2",
+            "normal": "textures/stone-512-normal-3d457fbe336e166c.ktx2",
+            "orm": "textures/stone-512-orm-44daa3743ac4b2c1.ktx2"
+          },
+          "textureBytes": 1048575,
+          "baseTextureBytes": 349525
+        },
+        {
+          "file": "basin-way-curb-lod2.glb",
+          "triangles": 12,
+          "bytes": 3716,
+          "sha256": "5227bc45e8692bfd422badb32878b3f6cb2fc4c67fdd0e41a4c358a33f0b152a",
+          "sourceSha256": "b770782a8203aea2e5a9921d27d9fa6348f2ba5862e7c055dea7f49a87be7739",
+          "bounds": {
+            "min": [
+              -0.8499282941676497,
+              -0.000014188499414702349,
+              -1.600000023841858
+            ],
+            "max": [
+              0.8499282941676497,
+              2.210014226646387,
+              1.600000023841858
+            ],
+            "size": [
+              1.6998565883352994,
+              2.2100284151458016,
+              3.200000047683716
+            ]
+          },
+          "dimensions": [
+            1.7,
+            2.21,
+            3.2
+          ],
+          "pivot": [
+            0,
+            -1.61,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-256-base-a93c1f87e7ff0a8e.ktx2",
+            "normal": "textures/stone-256-normal-8de9f8813fe81fd4.ktx2",
+            "orm": "textures/stone-256-orm-eda27e8600e46f5f.ktx2"
+          },
+          "textureBytes": 262143,
+          "baseTextureBytes": 87381
+        }
+      ],
+      "collider": {
+        "file": "colliders/basin-way-curb.json",
+        "boxes": 45,
+        "voxel": 0.055172,
+        "source": "basin-way-curb.glb",
+        "sourceSha256": "73ac7761ed44c0d69b0d17ed28cfd20de0fa6dfb852c8d94a692e3eac9b905ec",
+        "bytes": 2489,
+        "sha256": "d8450e87d221f1006103352022ff046f639991a90e69ba71ff5e25a3fd1ff357"
+      }
+    },
+    "basin-way-descent": {
+      "label": "神道 · 二十四级侧缘",
+      "part": "gate",
+      "material": "stone",
+      "pivot": [
+        0,
+        -1.49667,
+        0
+      ],
+      "dimensions": [
+        1.7,
+        38.13,
+        16
+      ],
+      "sizeMeters": 38.13,
+      "voxelMeters": 0.18,
+      "lods": [
+        {
+          "file": "basin-way-descent.glb",
+          "triangles": 3072,
+          "bytes": 91568,
+          "sha256": "57cb87fc1754a55b6c3be0041d01ad696be9731fe2538af45fd8282de8fdc7d0",
+          "sourceSha256": "eede5f77bf01692e5b1d5b0f78663ef201d705419b5ee1e4013d3f7bb6874a4a",
+          "bounds": {
+            "min": [
+              -0.8494796832094523,
+              0,
+              -7.999654907155314
+            ],
+            "max": [
+              0.8494796832094523,
+              38.130001068115234,
+              7.999654907155314
+            ],
+            "size": [
+              1.6989593664189047,
+              38.130001068115234,
+              15.999309814310628
+            ]
+          },
+          "dimensions": [
+            1.7,
+            38.13,
+            16
+          ],
+          "pivot": [
+            0,
+            -1.49667,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-1024-base-f1860d12e7102276.ktx2",
+            "normal": "textures/stone-1024-normal-c2ef7329a89e7e56.ktx2",
+            "orm": "textures/stone-1024-orm-0a6b11defa370fb8.ktx2"
+          },
+          "textureBytes": 4194303,
+          "baseTextureBytes": 1398101
+        },
+        {
+          "file": "basin-way-descent-lod1.glb",
+          "triangles": 1152,
+          "bytes": 32620,
+          "sha256": "4896ad03110996d3ce3d52079922608b434d2efe1c9fd8c209d2c73cfd180ceb",
+          "sourceSha256": "84e10356d88034915e407819ea41c20c7acc20dedda46de2fbfd1d91856ce146",
+          "bounds": {
+            "min": [
+              -0.8494796832094523,
+              0,
+              -7.999654907155314
+            ],
+            "max": [
+              0.8494796832094523,
+              38.130001068115234,
+              7.999654907155314
+            ],
+            "size": [
+              1.6989593664189047,
+              38.130001068115234,
+              15.999309814310628
+            ]
+          },
+          "dimensions": [
+            1.7,
+            38.13,
+            16
+          ],
+          "pivot": [
+            0,
+            -1.49667,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-512-base-9547d81f0c8f529d.ktx2",
+            "normal": "textures/stone-512-normal-3d457fbe336e166c.ktx2",
+            "orm": "textures/stone-512-orm-44daa3743ac4b2c1.ktx2"
+          },
+          "textureBytes": 1048575,
+          "baseTextureBytes": 349525
+        },
+        {
+          "file": "basin-way-descent-lod2.glb",
+          "triangles": 288,
+          "bytes": 12372,
+          "sha256": "6228e7af5ae2e8d9f96ee7fe4cbfd676e7bddcbb183331b06a89f7c7fd3a5ef7",
+          "sourceSha256": "b64196e313aaecb4c29578afa8c81e3eead5607d61df151c76804b1966f1ae2e",
+          "bounds": {
+            "min": [
+              -0.8494796832094523,
+              0,
+              -7.999654907155314
+            ],
+            "max": [
+              0.8494796832094523,
+              38.130001068115234,
+              7.999654907155314
+            ],
+            "size": [
+              1.6989593664189047,
+              38.130001068115234,
+              15.999309814310628
+            ]
+          },
+          "dimensions": [
+            1.7,
+            38.13,
+            16
+          ],
+          "pivot": [
+            0,
+            -1.49667,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-256-base-a93c1f87e7ff0a8e.ktx2",
+            "normal": "textures/stone-256-normal-8de9f8813fe81fd4.ktx2",
+            "orm": "textures/stone-256-orm-eda27e8600e46f5f.ktx2"
+          },
+          "textureBytes": 262143,
+          "baseTextureBytes": 87381
+        }
+      ],
+      "collider": {
+        "file": "colliders/basin-way-descent.json",
+        "boxes": 90,
+        "voxel": 0.18,
+        "source": "basin-way-descent.glb",
+        "sourceSha256": "57cb87fc1754a55b6c3be0041d01ad696be9731fe2538af45fd8282de8fdc7d0",
+        "bytes": 3739,
+        "sha256": "b7cbd4e0592c707e5e5a2f9e757b7fb94661e453b85062f889cb910439df7db8"
+      }
+    },
+    "ritual-altar-base": {
+      "label": "塔台 · 错缝收分挡土石基",
+      "part": "ritual",
+      "material": "stone",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "dimensions": [
+        9.94,
+        6,
+        9.94
+      ],
+      "sizeMeters": 9.94,
+      "voxelMeters": 0.1713793103448276,
+      "lods": [
+        {
+          "file": "ritual-altar-base.glb",
+          "triangles": 6612,
+          "bytes": 204464,
+          "sha256": "9c48c50f5a645f8f586527015773acfa5443d5dbc214a16c041fd02d0305cbe4",
+          "sourceSha256": "b476fa6888f6ce631759b29efbc06691638ccef9e408c0116c0e80e71d40ad8a",
+          "bounds": {
+            "min": [
+              -4.96999979019165,
+              0.00013257697041302308,
+              -4.96999979019165
+            ],
+            "max": [
+              4.96999979019165,
+              5.9998674230295865,
+              4.96999979019165
+            ],
+            "size": [
+              9.9399995803833,
+              5.999734846059173,
+              9.9399995803833
+            ]
+          },
+          "dimensions": [
+            9.94,
+            6,
+            9.94
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-1024-base-f1860d12e7102276.ktx2",
+            "normal": "textures/stone-1024-normal-c2ef7329a89e7e56.ktx2",
+            "orm": "textures/stone-1024-orm-0a6b11defa370fb8.ktx2"
+          },
+          "textureBytes": 4194303,
+          "baseTextureBytes": 1398101
+        },
+        {
+          "file": "ritual-altar-base-lod1.glb",
+          "triangles": 2724,
+          "bytes": 69320,
+          "sha256": "b5f9fc712df134a1e1e39cfd998bd03edc2336815e35a1c66f308c75d9fb5cad",
+          "sourceSha256": "29a42c283e8b2f04d1764fd6fa77cd4f37281028ee8f796f67b84afe29dc1679",
+          "bounds": {
+            "min": [
+              -4.96999979019165,
+              0.00013257697041302308,
+              -4.96999979019165
+            ],
+            "max": [
+              4.96999979019165,
+              5.9998674230295865,
+              4.96999979019165
+            ],
+            "size": [
+              9.9399995803833,
+              5.999734846059173,
+              9.9399995803833
+            ]
+          },
+          "dimensions": [
+            9.94,
+            6,
+            9.94
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-512-base-9547d81f0c8f529d.ktx2",
+            "normal": "textures/stone-512-normal-3d457fbe336e166c.ktx2",
+            "orm": "textures/stone-512-orm-44daa3743ac4b2c1.ktx2"
+          },
+          "textureBytes": 1048575,
+          "baseTextureBytes": 349525
+        },
+        {
+          "file": "ritual-altar-base-lod2.glb",
+          "triangles": 600,
+          "bytes": 23404,
+          "sha256": "b98cf7896118193eccb9850dc3013c1b9bf4fa3592a5293e181f8f1a03533ff3",
+          "sourceSha256": "0af81b1c8c43eb4e052028d8843efbb5da4530705bb48caa7c11f187d778db83",
+          "bounds": {
+            "min": [
+              -4.96999979019165,
+              0.00013257697041302308,
+              -4.96999979019165
+            ],
+            "max": [
+              4.96999979019165,
+              5.9998674230295865,
+              4.96999979019165
+            ],
+            "size": [
+              9.9399995803833,
+              5.999734846059173,
+              9.9399995803833
+            ]
+          },
+          "dimensions": [
+            9.94,
+            6,
+            9.94
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-256-base-a93c1f87e7ff0a8e.ktx2",
+            "normal": "textures/stone-256-normal-8de9f8813fe81fd4.ktx2",
+            "orm": "textures/stone-256-orm-eda27e8600e46f5f.ktx2"
+          },
+          "textureBytes": 262143,
+          "baseTextureBytes": 87381
+        }
+      ],
+      "collider": {
+        "file": "colliders/ritual-altar-base.json",
+        "boxes": 99,
+        "voxel": 0.171379,
+        "source": "ritual-altar-base.glb",
+        "sourceSha256": "9c48c50f5a645f8f586527015773acfa5443d5dbc214a16c041fd02d0305cbe4",
+        "bytes": 5147,
+        "sha256": "35ef263a0e9948d3d8ee0e3a0defdfdfb5ab7919cb7009f45b3333680dea074a"
+      }
+    },
+    "ritual-eave": {
+      "label": "塔台 · 空心挑檐与起翘转角",
+      "part": "ritual",
+      "material": "stone",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "dimensions": [
+        10,
+        0.7424,
+        10
+      ],
+      "sizeMeters": 10,
+      "voxelMeters": 0.1724137931034483,
+      "lods": [
+        {
+          "file": "ritual-eave.glb",
+          "triangles": 640,
+          "bytes": 13880,
+          "sha256": "4a369c85ec06385f9f88ba6a72baf8898291839774bfb7da15bb1646632c43b5",
+          "sourceSha256": "c74af76c46a094f1be6c22c46c63af5319cfc70071d0a6e85ae5b1e32a759024",
+          "bounds": {
+            "min": [
+              -5,
+              0.00009492005118627578,
+              -5
+            ],
+            "max": [
+              5,
+              0.742305070507438,
+              5
+            ],
+            "size": [
+              10,
+              0.7422101504562517,
+              10
+            ]
+          },
+          "dimensions": [
+            10,
+            0.7424,
+            10
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-1024-base-f1860d12e7102276.ktx2",
+            "normal": "textures/stone-1024-normal-c2ef7329a89e7e56.ktx2",
+            "orm": "textures/stone-1024-orm-0a6b11defa370fb8.ktx2"
+          },
+          "textureBytes": 4194303,
+          "baseTextureBytes": 1398101
+        },
+        {
+          "file": "ritual-eave-lod1.glb",
+          "triangles": 320,
+          "bytes": 9268,
+          "sha256": "66e3bb1e342902f1e3cc13d09f003d38dd69b89942119fab07fead5987628d9c",
+          "sourceSha256": "01517f4b091c24b22d71106aa494429508e2b593e222bd63b5aa83c5b5ce5122",
+          "bounds": {
+            "min": [
+              -5,
+              0.00009492005118627578,
+              -5
+            ],
+            "max": [
+              5,
+              0.742305070507438,
+              5
+            ],
+            "size": [
+              10,
+              0.7422101504562517,
+              10
+            ]
+          },
+          "dimensions": [
+            10,
+            0.7424,
+            10
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-512-base-9547d81f0c8f529d.ktx2",
+            "normal": "textures/stone-512-normal-3d457fbe336e166c.ktx2",
+            "orm": "textures/stone-512-orm-44daa3743ac4b2c1.ktx2"
+          },
+          "textureBytes": 1048575,
+          "baseTextureBytes": 349525
+        },
+        {
+          "file": "ritual-eave-lod2.glb",
+          "triangles": 80,
+          "bytes": 4920,
+          "sha256": "c4c05906148a1e156dbd0ca0cb76991fd1cee8705e03fcbd15cb33f7ee02fe78",
+          "sourceSha256": "8ec5f25d0f04db73100dd7ba4eacbc2f459f9dfa3e89b167c67ca2323a3d7485",
+          "bounds": {
+            "min": [
+              -5,
+              -0.00016583533898539837,
+              -5
+            ],
+            "max": [
+              5,
+              0.6785658154071922,
+              5
+            ],
+            "size": [
+              10,
+              0.6787316507461776,
+              10
+            ]
+          },
+          "dimensions": [
+            10,
+            0.6784,
+            10
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-256-base-a93c1f87e7ff0a8e.ktx2",
+            "normal": "textures/stone-256-normal-8de9f8813fe81fd4.ktx2",
+            "orm": "textures/stone-256-orm-eda27e8600e46f5f.ktx2"
+          },
+          "textureBytes": 262143,
+          "baseTextureBytes": 87381
+        }
+      ],
+      "collider": {
+        "file": "colliders/ritual-eave.json",
+        "boxes": 102,
+        "voxel": 0.172414,
+        "source": "ritual-eave.glb",
+        "sourceSha256": "4a369c85ec06385f9f88ba6a72baf8898291839774bfb7da15bb1646632c43b5",
+        "bytes": 5145,
+        "sha256": "f39cbbce6189ee89cfb2bc898d5b49d1e039c484185f3640d3d8d4b96ebec155"
+      }
+    },
+    "ritual-lantern": {
+      "label": "祭柱侧灯 · 四面通光石灯",
+      "part": "ritual",
+      "material": "stone",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "dimensions": [
+        2.85,
+        4.75,
+        2.85
+      ],
+      "sizeMeters": 4.75,
+      "voxelMeters": 0.08189655172413793,
+      "lods": [
+        {
+          "file": "ritual-lantern.glb",
+          "triangles": 1632,
+          "bytes": 43580,
+          "sha256": "04ddded1196e5043463b6f9aed20283282250912ddd31310ac80db9e960413fd",
+          "sourceSha256": "4838ba7e7765361b5b007b496fbc001f3daf0be07d6e42f86960cac7a769b53d",
+          "bounds": {
+            "min": [
+              -1.42513046662801,
+              0,
+              -1.42513046662801
+            ],
+            "max": [
+              1.42513046662801,
+              4.75,
+              1.42513046662801
+            ],
+            "size": [
+              2.85026093325602,
+              4.75,
+              2.85026093325602
+            ]
+          },
+          "dimensions": [
+            2.85,
+            4.75,
+            2.85
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-1024-base-f1860d12e7102276.ktx2",
+            "normal": "textures/stone-1024-normal-c2ef7329a89e7e56.ktx2",
+            "orm": "textures/stone-1024-orm-0a6b11defa370fb8.ktx2"
+          },
+          "textureBytes": 4194303,
+          "baseTextureBytes": 1398101
+        },
+        {
+          "file": "ritual-lantern-lod1.glb",
+          "triangles": 992,
+          "bytes": 28408,
+          "sha256": "96e3374fab969ac6f0677b568587c40566b0fbd8c261247d1cf866b3fe591188",
+          "sourceSha256": "9a8000bcf9fb9d441e3dc16ce119fcb669108db0a1050656a919cdbf33938bfb",
+          "bounds": {
+            "min": [
+              -1.42513046662801,
+              0,
+              -1.42513046662801
+            ],
+            "max": [
+              1.42513046662801,
+              4.75,
+              1.42513046662801
+            ],
+            "size": [
+              2.85026093325602,
+              4.75,
+              2.85026093325602
+            ]
+          },
+          "dimensions": [
+            2.85,
+            4.75,
+            2.85
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-512-base-9547d81f0c8f529d.ktx2",
+            "normal": "textures/stone-512-normal-3d457fbe336e166c.ktx2",
+            "orm": "textures/stone-512-orm-44daa3743ac4b2c1.ktx2"
+          },
+          "textureBytes": 1048575,
+          "baseTextureBytes": 349525
+        },
+        {
+          "file": "ritual-lantern-lod2.glb",
+          "triangles": 352,
+          "bytes": 13700,
+          "sha256": "da2f070676f866a7611f987939a4f9235326f06d368cabc5cc56074e05c5360a",
+          "sourceSha256": "4144964bbefc390b7bacfee32a065df74c776faf9611ab45f3c59271b1508df8",
+          "bounds": {
+            "min": [
+              -1.42513046662801,
+              0,
+              -1.42513046662801
+            ],
+            "max": [
+              1.42513046662801,
+              4.75,
+              1.42513046662801
+            ],
+            "size": [
+              2.85026093325602,
+              4.75,
+              2.85026093325602
+            ]
+          },
+          "dimensions": [
+            2.85,
+            4.75,
+            2.85
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-256-base-a93c1f87e7ff0a8e.ktx2",
+            "normal": "textures/stone-256-normal-8de9f8813fe81fd4.ktx2",
+            "orm": "textures/stone-256-orm-eda27e8600e46f5f.ktx2"
+          },
+          "textureBytes": 262143,
+          "baseTextureBytes": 87381
+        }
+      ],
+      "collider": {
+        "file": "colliders/ritual-lantern.json",
+        "boxes": 157,
+        "voxel": 0.081897,
+        "source": "ritual-lantern.glb",
+        "sourceSha256": "04ddded1196e5043463b6f9aed20283282250912ddd31310ac80db9e960413fd",
+        "bytes": 8069,
+        "sha256": "e6a32cad21215221dcb3985e45f5814641d34b574df3f6afa746ef68d0ec8191"
+      }
+    },
+    "ritual-mask-seat-left": {
+      "label": "纵目壁龛 · 左侧崩损",
+      "part": "ritual",
+      "material": "stone",
+      "pivot": [
+        0.0356,
+        -13.12,
+        -0.69705
+      ],
+      "dimensions": [
+        17.8412,
+        23.28,
+        10.82939
+      ],
+      "sizeMeters": 23.28,
+      "voxelMeters": 0.35,
+      "lods": [
+        {
+          "file": "ritual-mask-seat-left.glb",
+          "triangles": 7560,
+          "bytes": 222388,
+          "sha256": "eaa0267a734ade13f30daa5e11d997ebcb072a5710bd4a3cce4394707a3c660a",
+          "sourceSha256": "6d23803931626ee4de2916f12939912a20169f68e49489e4ce4de7302b4a3c89",
+          "bounds": {
+            "min": [
+              -8.920317655604043,
+              0,
+              -5.414143657722162
+            ],
+            "max": [
+              8.920317655604043,
+              23.280000686645508,
+              5.414143657722162
+            ],
+            "size": [
+              17.840635311208086,
+              23.280000686645508,
+              10.828287315444324
+            ]
+          },
+          "dimensions": [
+            17.8412,
+            23.28,
+            10.82939
+          ],
+          "pivot": [
+            0.0356,
+            -13.12,
+            -0.69705
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-1024-base-f1860d12e7102276.ktx2",
+            "normal": "textures/stone-1024-normal-c2ef7329a89e7e56.ktx2",
+            "orm": "textures/stone-1024-orm-0a6b11defa370fb8.ktx2"
+          },
+          "textureBytes": 4194303,
+          "baseTextureBytes": 1398101
+        },
+        {
+          "file": "ritual-mask-seat-left-lod1.glb",
+          "triangles": 4056,
+          "bytes": 100164,
+          "sha256": "805967407c2546583d3689b2097b27dfccc0dad6810d2c1cfebd54b6f0e4124b",
+          "sourceSha256": "0118a77e9f94b3739d45616008af88b56ec6fe2fa23efa386dedbc189c6f29bf",
+          "bounds": {
+            "min": [
+              -8.920317655604043,
+              0,
+              -5.418406483251502
+            ],
+            "max": [
+              8.920317655604043,
+              23.280000686645508,
+              5.418406483251502
+            ],
+            "size": [
+              17.840635311208086,
+              23.280000686645508,
+              10.836812966503004
+            ]
+          },
+          "dimensions": [
+            17.84099,
+            23.28,
+            10.83663
+          ],
+          "pivot": [
+            0.0355,
+            -13.12,
+            -0.70061
+          ],
+          "pivotOffset": [
+            -0.0001,
+            0,
+            -0.00356
+          ],
+          "textures": {
+            "base": "textures/stone-512-base-9547d81f0c8f529d.ktx2",
+            "normal": "textures/stone-512-normal-3d457fbe336e166c.ktx2",
+            "orm": "textures/stone-512-orm-44daa3743ac4b2c1.ktx2"
+          },
+          "textureBytes": 1048575,
+          "baseTextureBytes": 349525
+        },
+        {
+          "file": "ritual-mask-seat-left-lod2.glb",
+          "triangles": 644,
+          "bytes": 22980,
+          "sha256": "5cb202dfa421c7c2579f67b63f36c337673fbaf1e4991626ad85eb8fa6a30783",
+          "sourceSha256": "0e378392818f730c28fa94cbfc6011aba1864e4664b2e3bc3574e47d6c9b850a",
+          "bounds": {
+            "min": [
+              -8.91889671376093,
+              0,
+              -5.3885667045461245
+            ],
+            "max": [
+              8.91889671376093,
+              23.280000686645508,
+              5.3885667045461245
+            ],
+            "size": [
+              17.83779342752186,
+              23.280000686645508,
+              10.777133409092249
+            ]
+          },
+          "dimensions": [
+            17.837,
+            23.28,
+            10.777
+          ],
+          "pivot": [
+            0.0335,
+            -13.12,
+            -0.7185
+          ],
+          "pivotOffset": [
+            -0.0021,
+            0,
+            -0.02145
+          ],
+          "textures": {
+            "base": "textures/stone-256-base-a93c1f87e7ff0a8e.ktx2",
+            "normal": "textures/stone-256-normal-8de9f8813fe81fd4.ktx2",
+            "orm": "textures/stone-256-orm-eda27e8600e46f5f.ktx2"
+          },
+          "textureBytes": 262143,
+          "baseTextureBytes": 87381
+        }
+      ],
+      "collider": {
+        "file": "colliders/ritual-mask-seat-left.json",
+        "boxes": 80,
+        "voxel": 0.35,
+        "source": "ritual-mask-seat-left.glb",
+        "sourceSha256": "eaa0267a734ade13f30daa5e11d997ebcb072a5710bd4a3cce4394707a3c660a",
+        "bytes": 3562,
+        "sha256": "3cd9710928b93ece02f0420b33fd007f1db37cc527482a7b791ded6752dbc22f"
+      }
+    },
+    "ritual-mask-seat-right": {
+      "label": "纵目壁龛 · 右侧崩损",
+      "part": "ritual",
+      "material": "stone",
+      "pivot": [
+        -0.03555,
+        -13.12,
+        -0.69705
+      ],
+      "dimensions": [
+        17.8411,
+        23.28,
+        10.82939
+      ],
+      "sizeMeters": 23.28,
+      "voxelMeters": 0.35,
+      "lods": [
+        {
+          "file": "ritual-mask-seat-right.glb",
+          "triangles": 7560,
+          "bytes": 222764,
+          "sha256": "199e86ec262bcf28585f64b47d999e18453457a377a649bd0793413cf8449af5",
+          "sourceSha256": "10b6f46e82a79e0089a19f0cadb230d5fa2b4916b4ff4aaf5f5f3423a123fc05",
+          "bounds": {
+            "min": [
+              -8.920317655604043,
+              0,
+              -5.414143657722162
+            ],
+            "max": [
+              8.920317655604043,
+              23.280000686645508,
+              5.414143657722162
+            ],
+            "size": [
+              17.840635311208086,
+              23.280000686645508,
+              10.828287315444324
+            ]
+          },
+          "dimensions": [
+            17.8411,
+            23.28,
+            10.82939
+          ],
+          "pivot": [
+            -0.03555,
+            -13.12,
+            -0.69705
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-1024-base-f1860d12e7102276.ktx2",
+            "normal": "textures/stone-1024-normal-c2ef7329a89e7e56.ktx2",
+            "orm": "textures/stone-1024-orm-0a6b11defa370fb8.ktx2"
+          },
+          "textureBytes": 4194303,
+          "baseTextureBytes": 1398101
+        },
+        {
+          "file": "ritual-mask-seat-right-lod1.glb",
+          "triangles": 4056,
+          "bytes": 99820,
+          "sha256": "a2c887147d91efadb0c6a5106facbb7e02657a13cdf0bfc0676a9cbb53e2bf91",
+          "sourceSha256": "eb3f75d68c78aed17f13df329e6858f2e84bef0937f423f88c4968ba602a63ed",
+          "bounds": {
+            "min": [
+              -8.920317655604043,
+              0,
+              -5.418406483251502
+            ],
+            "max": [
+              8.920317655604043,
+              23.280000686645508,
+              5.418406483251502
+            ],
+            "size": [
+              17.840635311208086,
+              23.280000686645508,
+              10.836812966503004
+            ]
+          },
+          "dimensions": [
+            17.84152,
+            23.28,
+            10.83663
+          ],
+          "pivot": [
+            -0.03576,
+            -13.12,
+            -0.70061
+          ],
+          "pivotOffset": [
+            -0.00021,
+            0,
+            -0.00356
+          ],
+          "textures": {
+            "base": "textures/stone-512-base-9547d81f0c8f529d.ktx2",
+            "normal": "textures/stone-512-normal-3d457fbe336e166c.ktx2",
+            "orm": "textures/stone-512-orm-44daa3743ac4b2c1.ktx2"
+          },
+          "textureBytes": 1048575,
+          "baseTextureBytes": 349525
+        },
+        {
+          "file": "ritual-mask-seat-right-lod2.glb",
+          "triangles": 644,
+          "bytes": 23056,
+          "sha256": "bc1311f2eda609a6ff57c2ac46bca03b720931c1203afc3aaba558047e0dc190",
+          "sourceSha256": "9aa8631bfb20ed6fa195ad68986aabbcaae54196b5ac70621be074a6edfb78ea",
+          "bounds": {
+            "min": [
+              -8.91889671376093,
+              0,
+              -5.3885667045461245
+            ],
+            "max": [
+              8.91889671376093,
+              23.280000686645508,
+              5.3885667045461245
+            ],
+            "size": [
+              17.83779342752186,
+              23.280000686645508,
+              10.777133409092249
+            ]
+          },
+          "dimensions": [
+            17.837,
+            23.28,
+            10.777
+          ],
+          "pivot": [
+            -0.0335,
+            -13.12,
+            -0.7185
+          ],
+          "pivotOffset": [
+            0.00205,
+            0,
+            -0.02145
+          ],
+          "textures": {
+            "base": "textures/stone-256-base-a93c1f87e7ff0a8e.ktx2",
+            "normal": "textures/stone-256-normal-8de9f8813fe81fd4.ktx2",
+            "orm": "textures/stone-256-orm-eda27e8600e46f5f.ktx2"
+          },
+          "textureBytes": 262143,
+          "baseTextureBytes": 87381
+        }
+      ],
+      "collider": {
+        "file": "colliders/ritual-mask-seat-right.json",
+        "boxes": 69,
+        "voxel": 0.35,
+        "source": "ritual-mask-seat-right.glb",
+        "sourceSha256": "199e86ec262bcf28585f64b47d999e18453457a377a649bd0793413cf8449af5",
+        "bytes": 3126,
+        "sha256": "b0c89a634e377a8b727595eaf2a4236bd82194d99fecebfa4386d6962af725cb"
+      }
+    },
+    "ritual-mask-seat": {
+      "label": "纵目壁龛 · 双耳托石与下颌座",
+      "part": "ritual",
+      "material": "stone",
+      "pivot": [
+        -0.002,
+        -13.12,
+        -0.69702
+      ],
+      "dimensions": [
+        17.9082,
+        23.28,
+        10.82946
+      ],
+      "sizeMeters": 23.28,
+      "voxelMeters": 0.35,
+      "lods": [
+        {
+          "file": "ritual-mask-seat.glb",
+          "triangles": 7632,
+          "bytes": 225224,
+          "sha256": "838f4ac74285c864632e7c9cf46263c03870f184f1a08f9e550790e4933be071",
+          "sourceSha256": "b63aedf233bb194e6ea05fca0249ce78621fe23754ed1b17ddce53db1ee09e6f",
+          "bounds": {
+            "min": [
+              -8.954420259838761,
+              0,
+              -5.414143657722162
+            ],
+            "max": [
+              8.954420259838761,
+              23.280000686645508,
+              5.414143657722162
+            ],
+            "size": [
+              17.908840519677522,
+              23.280000686645508,
+              10.828287315444324
+            ]
+          },
+          "dimensions": [
+            17.9082,
+            23.28,
+            10.82946
+          ],
+          "pivot": [
+            -0.002,
+            -13.12,
+            -0.69702
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-1024-base-f1860d12e7102276.ktx2",
+            "normal": "textures/stone-1024-normal-c2ef7329a89e7e56.ktx2",
+            "orm": "textures/stone-1024-orm-0a6b11defa370fb8.ktx2"
+          },
+          "textureBytes": 4194303,
+          "baseTextureBytes": 1398101
+        },
+        {
+          "file": "ritual-mask-seat-lod1.glb",
+          "triangles": 4080,
+          "bytes": 101080,
+          "sha256": "5f7b6c8610cf76fe3263c6bb46b917a55bea714a17c656c3de6773f0ac8592cf",
+          "sourceSha256": "89d2d1e57fd1e7cbffd501d0f2ffb0481565931c352008c2cec47b2547836ed2",
+          "bounds": {
+            "min": [
+              -8.954420259838761,
+              0,
+              -5.418406483251502
+            ],
+            "max": [
+              8.954420259838761,
+              23.280000686645508,
+              5.418406483251502
+            ],
+            "size": [
+              17.908840519677522,
+              23.280000686645508,
+              10.836812966503004
+            ]
+          },
+          "dimensions": [
+            17.90928,
+            23.28,
+            10.83659
+          ],
+          "pivot": [
+            -0.00188,
+            -13.12,
+            -0.70063
+          ],
+          "pivotOffset": [
+            0.00012,
+            0,
+            -0.00361
+          ],
+          "textures": {
+            "base": "textures/stone-512-base-9547d81f0c8f529d.ktx2",
+            "normal": "textures/stone-512-normal-3d457fbe336e166c.ktx2",
+            "orm": "textures/stone-512-orm-44daa3743ac4b2c1.ktx2"
+          },
+          "textureBytes": 1048575,
+          "baseTextureBytes": 349525
+        },
+        {
+          "file": "ritual-mask-seat-lod2.glb",
+          "triangles": 612,
+          "bytes": 22048,
+          "sha256": "199238728518761d0db12d8f0bd3ab0e8ab45997b0d95902677a4e13ae7f2277",
+          "sourceSha256": "290556534294890262ad9c29f5453e4a0123ae87c5062a0bdc8b122ec937996a",
+          "bounds": {
+            "min": [
+              -8.951578376152534,
+              0,
+              -5.3885667045461245
+            ],
+            "max": [
+              8.951578376152534,
+              23.280000686645508,
+              5.3885667045461245
+            ],
+            "size": [
+              17.90315675230507,
+              23.280000686645508,
+              10.777133409092249
+            ]
+          },
+          "dimensions": [
+            17.904,
+            23.28,
+            10.777
+          ],
+          "pivot": [
+            0,
+            -13.12,
+            -0.7185
+          ],
+          "pivotOffset": [
+            0.002,
+            0,
+            -0.02148
+          ],
+          "textures": {
+            "base": "textures/stone-256-base-a93c1f87e7ff0a8e.ktx2",
+            "normal": "textures/stone-256-normal-8de9f8813fe81fd4.ktx2",
+            "orm": "textures/stone-256-orm-eda27e8600e46f5f.ktx2"
+          },
+          "textureBytes": 262143,
+          "baseTextureBytes": 87381
+        }
+      ],
+      "collider": {
+        "file": "colliders/ritual-mask-seat.json",
+        "boxes": 59,
+        "voxel": 0.35,
+        "source": "ritual-mask-seat.glb",
+        "sourceSha256": "838f4ac74285c864632e7c9cf46263c03870f184f1a08f9e550790e4933be071",
+        "bytes": 2701,
+        "sha256": "448dd44d04124331dc83caddaf22a7aeed4db2998ce8dcaed2bf60a4e954ffff"
+      }
+    },
+    "ritual-pillar-foot": {
+      "label": "立鸟祭柱 · 分节柱础",
+      "part": "ritual",
+      "material": "stone",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "dimensions": [
+        7.3257,
+        4.02,
+        7.3257
+      ],
+      "sizeMeters": 7.3257,
+      "voxelMeters": 0.1263051724137931,
+      "lods": [
+        {
+          "file": "ritual-pillar-foot.glb",
+          "triangles": 420,
+          "bytes": 16864,
+          "sha256": "2438876884dc47ae09b547e9ec579f9015b9aa7e8becc6a18444229702ff7eb4",
+          "sourceSha256": "32dc22dd9f30c9de544e011a137736b1293db078a37fcf15a6f65cc13e6268cc",
+          "bounds": {
+            "min": [
+              -3.6628479957580566,
+              -0.00011178845215686906,
+              -3.6628479957580566
+            ],
+            "max": [
+              3.6628479957580566,
+              4.020111769378671,
+              3.6628479957580566
+            ],
+            "size": [
+              7.325695991516113,
+              4.020223557830828,
+              7.325695991516113
+            ]
+          },
+          "dimensions": [
+            7.3257,
+            4.02,
+            7.3257
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-1024-base-f1860d12e7102276.ktx2",
+            "normal": "textures/stone-1024-normal-c2ef7329a89e7e56.ktx2",
+            "orm": "textures/stone-1024-orm-0a6b11defa370fb8.ktx2"
+          },
+          "textureBytes": 4194303,
+          "baseTextureBytes": 1398101
+        },
+        {
+          "file": "ritual-pillar-foot-lod1.glb",
+          "triangles": 420,
+          "bytes": 16872,
+          "sha256": "5957537ab8bb131db631550cbeff43f1abfe93257162943b22013286d80f42af",
+          "sourceSha256": "c396bc79bf58f121bdae9bde394ea224e904565b3d03dc308d55e24d28c66189",
+          "bounds": {
+            "min": [
+              -3.6628479957580566,
+              -0.00011178845215686906,
+              -3.6628479957580566
+            ],
+            "max": [
+              3.6628479957580566,
+              4.020111769378671,
+              3.6628479957580566
+            ],
+            "size": [
+              7.325695991516113,
+              4.020223557830828,
+              7.325695991516113
+            ]
+          },
+          "dimensions": [
+            7.3257,
+            4.02,
+            7.3257
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-512-base-9547d81f0c8f529d.ktx2",
+            "normal": "textures/stone-512-normal-3d457fbe336e166c.ktx2",
+            "orm": "textures/stone-512-orm-44daa3743ac4b2c1.ktx2"
+          },
+          "textureBytes": 1048575,
+          "baseTextureBytes": 349525
+        },
+        {
+          "file": "ritual-pillar-foot-lod2.glb",
+          "triangles": 196,
+          "bytes": 9124,
+          "sha256": "7f1073672a1c6821eb65fe29bd3d1ac496c81381f43760c9d495a94a04392750",
+          "sourceSha256": "315112ba417626a975c5bd91a7dc30cffacc109d28f3163dbfb134facf0dd64b",
+          "bounds": {
+            "min": [
+              -3.674999952316284,
+              -0.000051254551924451164,
+              -3.674999952316284
+            ],
+            "max": [
+              3.674999952316284,
+              4.020051235478438,
+              3.674999952316284
+            ],
+            "size": [
+              7.349999904632568,
+              4.020102490030363,
+              7.349999904632568
+            ]
+          },
+          "dimensions": [
+            7.35,
+            4.02,
+            7.35
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-256-base-a93c1f87e7ff0a8e.ktx2",
+            "normal": "textures/stone-256-normal-8de9f8813fe81fd4.ktx2",
+            "orm": "textures/stone-256-orm-eda27e8600e46f5f.ktx2"
+          },
+          "textureBytes": 262143,
+          "baseTextureBytes": 87381
+        }
+      ],
+      "collider": {
+        "file": "colliders/ritual-pillar-foot.json",
+        "boxes": 167,
+        "voxel": 0.126305,
+        "source": "ritual-pillar-foot.glb",
+        "sourceSha256": "2438876884dc47ae09b547e9ec579f9015b9aa7e8becc6a18444229702ff7eb4",
+        "bytes": 7892,
+        "sha256": "d5486b76e02b4383b2a55500fe22bf5142e2574102434703cd90c6c8e51fe034"
+      }
+    },
+    "ritual-plinth-chip": {
+      "label": "神道 · 残角承台",
+      "part": "ritual",
+      "material": "stone",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "dimensions": [
+        5.32,
+        1.4,
+        7.32
+      ],
+      "sizeMeters": 7.32,
+      "voxelMeters": 0.12620689655172415,
+      "lods": [
+        {
+          "file": "ritual-plinth-chip.glb",
+          "triangles": 1456,
+          "bytes": 45012,
+          "sha256": "64ac91b676455795109ff342a80c436afb869a1c8ca3e1e8d8e41fd9e15406c8",
+          "sourceSha256": "a385ed9dfc676f81fc28502343af4073edc387e40cdab67b1958a6cc75860818",
+          "bounds": {
+            "min": [
+              -2.659970154239693,
+              -0.00012149200719735465,
+              -3.6600000858306885
+            ],
+            "max": [
+              2.659970154239693,
+              1.4001214681653393,
+              3.6600000858306885
+            ],
+            "size": [
+              5.319940308479386,
+              1.4002429601725366,
+              7.320000171661377
+            ]
+          },
+          "dimensions": [
+            5.32,
+            1.4,
+            7.32
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-1024-base-f1860d12e7102276.ktx2",
+            "normal": "textures/stone-1024-normal-c2ef7329a89e7e56.ktx2",
+            "orm": "textures/stone-1024-orm-0a6b11defa370fb8.ktx2"
+          },
+          "textureBytes": 4194303,
+          "baseTextureBytes": 1398101
+        },
+        {
+          "file": "ritual-plinth-chip-lod1.glb",
+          "triangles": 576,
+          "bytes": 17132,
+          "sha256": "6f189a8acbcfcb81b989c6b9ce6eaa0cc8d207f1e1de52d68fc37c81d421debb",
+          "sourceSha256": "abc876aea09d3e22c7f17daf8f68fb84f83c50f6479fed278305d53f8476364c",
+          "bounds": {
+            "min": [
+              -2.659970154239693,
+              -0.00012149200719735465,
+              -3.6600000858306885
+            ],
+            "max": [
+              2.659970154239693,
+              1.4001214681653393,
+              3.6600000858306885
+            ],
+            "size": [
+              5.319940308479386,
+              1.4002429601725366,
+              7.320000171661377
+            ]
+          },
+          "dimensions": [
+            5.32,
+            1.4,
+            7.32
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-512-base-9547d81f0c8f529d.ktx2",
+            "normal": "textures/stone-512-normal-3d457fbe336e166c.ktx2",
+            "orm": "textures/stone-512-orm-44daa3743ac4b2c1.ktx2"
+          },
+          "textureBytes": 1048575,
+          "baseTextureBytes": 349525
+        },
+        {
+          "file": "ritual-plinth-chip-lod2.glb",
+          "triangles": 112,
+          "bytes": 6904,
+          "sha256": "339fc89b61e3fc141c517e26461f02751b695d61642585d176cb84c0ab1169cd",
+          "sourceSha256": "78df68f29fd7c1ef793dfd5bc53861b6fc202932cb7c3cf6dc4e5b1e972631e6",
+          "bounds": {
+            "min": [
+              -2.659970154239693,
+              -0.00012149200719735465,
+              -3.6600000858306885
+            ],
+            "max": [
+              2.659970154239693,
+              1.4001214681653393,
+              3.6600000858306885
+            ],
+            "size": [
+              5.319940308479386,
+              1.4002429601725366,
+              7.320000171661377
+            ]
+          },
+          "dimensions": [
+            5.32,
+            1.4,
+            7.32
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-256-base-a93c1f87e7ff0a8e.ktx2",
+            "normal": "textures/stone-256-normal-8de9f8813fe81fd4.ktx2",
+            "orm": "textures/stone-256-orm-eda27e8600e46f5f.ktx2"
+          },
+          "textureBytes": 262143,
+          "baseTextureBytes": 87381
+        }
+      ],
+      "collider": {
+        "file": "colliders/ritual-plinth-chip.json",
+        "boxes": 101,
+        "voxel": 0.126207,
+        "source": "ritual-plinth-chip.glb",
+        "sourceSha256": "64ac91b676455795109ff342a80c436afb869a1c8ca3e1e8d8e41fd9e15406c8",
+        "bytes": 5106,
+        "sha256": "ccfbd7badce4cb62f45448137953b4e05f9952c14e4ad58ec2df64f5a56a0b03"
+      }
+    },
+    "ritual-plinth-low": {
+      "label": "神道 · 低方座",
+      "part": "ritual",
+      "material": "stone",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "dimensions": [
+        5.32,
+        1.4,
+        7.32
+      ],
+      "sizeMeters": 7.32,
+      "voxelMeters": 0.12620689655172415,
+      "lods": [
+        {
+          "file": "ritual-plinth-low.glb",
+          "triangles": 1648,
+          "bytes": 50184,
+          "sha256": "0172f0958a86477d724e6616f4df2cadad41428e2a6409974517bd937ac4e426",
+          "sourceSha256": "8b33702edc3ae279adc5789e8d7c158f87a46ff377fb85a216394375f64d3609",
+          "bounds": {
+            "min": [
+              -2.659970154239693,
+              -0.00012149200719735465,
+              -3.6600000858306885
+            ],
+            "max": [
+              2.659970154239693,
+              1.4001214681653393,
+              3.6600000858306885
+            ],
+            "size": [
+              5.319940308479386,
+              1.4002429601725366,
+              7.320000171661377
+            ]
+          },
+          "dimensions": [
+            5.32,
+            1.4,
+            7.32
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-1024-base-f1860d12e7102276.ktx2",
+            "normal": "textures/stone-1024-normal-c2ef7329a89e7e56.ktx2",
+            "orm": "textures/stone-1024-orm-0a6b11defa370fb8.ktx2"
+          },
+          "textureBytes": 4194303,
+          "baseTextureBytes": 1398101
+        },
+        {
+          "file": "ritual-plinth-low-lod1.glb",
+          "triangles": 624,
+          "bytes": 18060,
+          "sha256": "72526a9032c97a40fd81ad7009351220598b109102079855f33cf8c8d56bf00b",
+          "sourceSha256": "ad21ae23c3327322156a79f84172d35869d89156405cc1198e5a145dd1196f68",
+          "bounds": {
+            "min": [
+              -2.659970154239693,
+              -0.00012149200719735465,
+              -3.6600000858306885
+            ],
+            "max": [
+              2.659970154239693,
+              1.4001214681653393,
+              3.6600000858306885
+            ],
+            "size": [
+              5.319940308479386,
+              1.4002429601725366,
+              7.320000171661377
+            ]
+          },
+          "dimensions": [
+            5.32,
+            1.4,
+            7.32
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-512-base-9547d81f0c8f529d.ktx2",
+            "normal": "textures/stone-512-normal-3d457fbe336e166c.ktx2",
+            "orm": "textures/stone-512-orm-44daa3743ac4b2c1.ktx2"
+          },
+          "textureBytes": 1048575,
+          "baseTextureBytes": 349525
+        },
+        {
+          "file": "ritual-plinth-low-lod2.glb",
+          "triangles": 112,
+          "bytes": 6612,
+          "sha256": "86d04bd29abc0b65f822fd6cf21dc6785f32920efc4d898895ad30784fa59812",
+          "sourceSha256": "481a9135ff60e8068822d957d2e7343be36bda87609771b971654f147501492a",
+          "bounds": {
+            "min": [
+              -2.659970154239693,
+              -0.00012149200719735465,
+              -3.6600000858306885
+            ],
+            "max": [
+              2.659970154239693,
+              1.4001214681653393,
+              3.6600000858306885
+            ],
+            "size": [
+              5.319940308479386,
+              1.4002429601725366,
+              7.320000171661377
+            ]
+          },
+          "dimensions": [
+            5.32,
+            1.4,
+            7.32
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-256-base-a93c1f87e7ff0a8e.ktx2",
+            "normal": "textures/stone-256-normal-8de9f8813fe81fd4.ktx2",
+            "orm": "textures/stone-256-orm-eda27e8600e46f5f.ktx2"
+          },
+          "textureBytes": 262143,
+          "baseTextureBytes": 87381
+        }
+      ],
+      "collider": {
+        "file": "colliders/ritual-plinth-low.json",
+        "boxes": 39,
+        "voxel": 0.126207,
+        "source": "ritual-plinth-low.glb",
+        "sourceSha256": "0172f0958a86477d724e6616f4df2cadad41428e2a6409974517bd937ac4e426",
+        "bytes": 2124,
+        "sha256": "b49c8398123557b92a42c8ef876cbb1af1b06796df58ebec4c7ba300a5b9010c"
+      }
+    },
+    "ritual-plinth-skirt": {
+      "label": "神道 · 坡面收分裙座",
+      "part": "ritual",
+      "material": "stone",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "dimensions": [
+        5.32,
+        1.4,
+        7.32
+      ],
+      "sizeMeters": 7.32,
+      "voxelMeters": 0.12620689655172415,
+      "lods": [
+        {
+          "file": "ritual-plinth-skirt.glb",
+          "triangles": 1648,
+          "bytes": 50152,
+          "sha256": "73e45576f33a89d9f2a1f706a7e78c2f891fecffa8b984a3a791cfa41dda3c2e",
+          "sourceSha256": "8e40c3830782edad4b666650823ee271cdeb29f5bd7b3f5caf6919a6a6ce290b",
+          "bounds": {
+            "min": [
+              -2.659970154239693,
+              -0.00012149200719735465,
+              -3.6600000858306885
+            ],
+            "max": [
+              2.659970154239693,
+              1.4001214681653393,
+              3.6600000858306885
+            ],
+            "size": [
+              5.319940308479386,
+              1.4002429601725366,
+              7.320000171661377
+            ]
+          },
+          "dimensions": [
+            5.32,
+            1.4,
+            7.32
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-1024-base-f1860d12e7102276.ktx2",
+            "normal": "textures/stone-1024-normal-c2ef7329a89e7e56.ktx2",
+            "orm": "textures/stone-1024-orm-0a6b11defa370fb8.ktx2"
+          },
+          "textureBytes": 4194303,
+          "baseTextureBytes": 1398101
+        },
+        {
+          "file": "ritual-plinth-skirt-lod1.glb",
+          "triangles": 624,
+          "bytes": 18000,
+          "sha256": "75543b00a8a633de419872bcd013a4826c152eb62325f55b9e06dd7c02da8f00",
+          "sourceSha256": "47f210beb90f16e033c3f1b4e1578e00c051c27d4bfd2b5d111f8d384fedb43c",
+          "bounds": {
+            "min": [
+              -2.659970154239693,
+              -0.00012149200719735465,
+              -3.6600000858306885
+            ],
+            "max": [
+              2.659970154239693,
+              1.4001214681653393,
+              3.6600000858306885
+            ],
+            "size": [
+              5.319940308479386,
+              1.4002429601725366,
+              7.320000171661377
+            ]
+          },
+          "dimensions": [
+            5.32,
+            1.4,
+            7.32
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-512-base-9547d81f0c8f529d.ktx2",
+            "normal": "textures/stone-512-normal-3d457fbe336e166c.ktx2",
+            "orm": "textures/stone-512-orm-44daa3743ac4b2c1.ktx2"
+          },
+          "textureBytes": 1048575,
+          "baseTextureBytes": 349525
+        },
+        {
+          "file": "ritual-plinth-skirt-lod2.glb",
+          "triangles": 112,
+          "bytes": 6536,
+          "sha256": "c846a875e74102968294a044925332a59d4c2147341083b302fa0ffc980b6924",
+          "sourceSha256": "5698a7c80d22783f8534659226803405c001d1f1b8f97939d8b1d411500198d3",
+          "bounds": {
+            "min": [
+              -2.659970154239693,
+              -0.00012149200719735465,
+              -3.6600000858306885
+            ],
+            "max": [
+              2.659970154239693,
+              1.4001214681653393,
+              3.6600000858306885
+            ],
+            "size": [
+              5.319940308479386,
+              1.4002429601725366,
+              7.320000171661377
+            ]
+          },
+          "dimensions": [
+            5.32,
+            1.4,
+            7.32
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-256-base-a93c1f87e7ff0a8e.ktx2",
+            "normal": "textures/stone-256-normal-8de9f8813fe81fd4.ktx2",
+            "orm": "textures/stone-256-orm-eda27e8600e46f5f.ktx2"
+          },
+          "textureBytes": 262143,
+          "baseTextureBytes": 87381
+        }
+      ],
+      "collider": {
+        "file": "colliders/ritual-plinth-skirt.json",
+        "boxes": 48,
+        "voxel": 0.126207,
+        "source": "ritual-plinth-skirt.glb",
+        "sourceSha256": "73e45576f33a89d9f2a1f706a7e78c2f891fecffa8b984a3a791cfa41dda3c2e",
+        "bytes": 2556,
+        "sha256": "3e3fe77a21a51471bc12f5a8d9fc48e03ba415f34abe8ba80109983ec008123a"
+      }
+    },
+    "ritual-stele-shoe": {
+      "label": "立碑 · 通槽座与楔榫",
+      "part": "ritual",
+      "material": "stone",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "dimensions": [
+        12.27962,
+        2.24,
+        4.52962
+      ],
+      "sizeMeters": 12.27962,
+      "voxelMeters": 0.21171758620689654,
+      "lods": [
+        {
+          "file": "ritual-stele-shoe.glb",
+          "triangles": 1000,
+          "bytes": 31724,
+          "sha256": "d36d931fb93352ae63491e51c7731864629b9e9ae927dfd784c9fa87db3fd633",
+          "sourceSha256": "256e3c94e920af111b236691703656e861470593333022ca313b4f8abb4dfe52",
+          "bounds": {
+            "min": [
+              -6.1398115158081055,
+              0.00022969871443812018,
+              -2.2644618722660286
+            ],
+            "max": [
+              6.1398115158081055,
+              2.239770310822305,
+              2.2644618722660286
+            ],
+            "size": [
+              12.279623031616211,
+              2.2395406121078665,
+              4.528923744532057
+            ]
+          },
+          "dimensions": [
+            12.27962,
+            2.24,
+            4.52962
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-1024-base-f1860d12e7102276.ktx2",
+            "normal": "textures/stone-1024-normal-c2ef7329a89e7e56.ktx2",
+            "orm": "textures/stone-1024-orm-0a6b11defa370fb8.ktx2"
+          },
+          "textureBytes": 4194303,
+          "baseTextureBytes": 1398101
+        },
+        {
+          "file": "ritual-stele-shoe-lod1.glb",
+          "triangles": 648,
+          "bytes": 19416,
+          "sha256": "f728b05fadb9c91c2d39aee07e31e134a50ed10bdf7ba1f1f810ef3048c60a7c",
+          "sourceSha256": "c92a6424209f1a2a3c9dc03d9e49c9be08900768daeeb35315105f8a17e92e49",
+          "bounds": {
+            "min": [
+              -6.1398115158081055,
+              0.00022969871443812018,
+              -2.2644618722660286
+            ],
+            "max": [
+              6.1398115158081055,
+              2.239770310822305,
+              2.2644618722660286
+            ],
+            "size": [
+              12.279623031616211,
+              2.2395406121078665,
+              4.528923744532057
+            ]
+          },
+          "dimensions": [
+            12.27962,
+            2.24,
+            4.52962
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-512-base-9547d81f0c8f529d.ktx2",
+            "normal": "textures/stone-512-normal-3d457fbe336e166c.ktx2",
+            "orm": "textures/stone-512-orm-44daa3743ac4b2c1.ktx2"
+          },
+          "textureBytes": 1048575,
+          "baseTextureBytes": 349525
+        },
+        {
+          "file": "ritual-stele-shoe-lod2.glb",
+          "triangles": 216,
+          "bytes": 9688,
+          "sha256": "852a617dbd370a850d99d2176fbae4d49e6dc6cb9b75deda1abb5fa973bf4f5e",
+          "sourceSha256": "9d2dcf65d1cbd54818bb4d408a99df1bb9a56719be6ebf3950b6d535d39093ea",
+          "bounds": {
+            "min": [
+              -6.150000095367432,
+              -0.00012696960074465302,
+              -2.2749763834329855
+            ],
+            "max": [
+              6.150000095367432,
+              2.2401269791374876,
+              2.2749763834329855
+            ],
+            "size": [
+              12.300000190734863,
+              2.240253948738232,
+              4.549952766865971
+            ]
+          },
+          "dimensions": [
+            12.3,
+            2.24,
+            4.55
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-256-base-a93c1f87e7ff0a8e.ktx2",
+            "normal": "textures/stone-256-normal-8de9f8813fe81fd4.ktx2",
+            "orm": "textures/stone-256-orm-eda27e8600e46f5f.ktx2"
+          },
+          "textureBytes": 262143,
+          "baseTextureBytes": 87381
+        }
+      ],
+      "collider": {
+        "file": "colliders/ritual-stele-shoe.json",
+        "boxes": 19,
+        "voxel": 0.211718,
+        "source": "ritual-stele-shoe.glb",
+        "sourceSha256": "d36d931fb93352ae63491e51c7731864629b9e9ae927dfd784c9fa87db3fd633",
+        "bytes": 1168,
+        "sha256": "2956eb944ed6e81db29506c5331193431d510c909e11943c29531e6474023acf"
+      }
+    },
+    "wreck-bow-frame": {
+      "label": "船艏断口 · 肋材、断龙骨和舱口围板",
+      "part": "wreck",
+      "material": "wood",
+      "pivot": [
+        -15.51852,
+        0.9876,
+        0.00794
+      ],
+      "dimensions": [
+        14.4774,
+        12.7353,
+        13.70862
+      ],
+      "sizeMeters": 14.4774,
+      "voxelMeters": 0.2496103448275862,
+      "lods": [
+        {
+          "file": "wreck-bow-frame.glb",
+          "triangles": 5328,
+          "bytes": 155748,
+          "sha256": "1eb56291a667f8df768e304d81162adbe7feec84818c91aa79f575590a3e09a5",
+          "sourceSha256": "8b3da37c0e70af6f72ddae483bd07fbf9ce0f9ffb22d12e99e369a77e32217b9",
+          "bounds": {
+            "min": [
+              -7.2387003898620605,
+              0.00023630138544739054,
+              -6.854309427053137
+            ],
+            "max": [
+              7.2387003898620605,
+              12.735064716375783,
+              6.854309427053137
+            ],
+            "size": [
+              14.477400779724121,
+              12.734828414990336,
+              13.708618854106273
+            ]
+          },
+          "dimensions": [
+            14.4774,
+            12.7353,
+            13.70862
+          ],
+          "pivot": [
+            -15.51852,
+            0.9876,
+            0.00794
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/wood-512-base-a4a0cc74442a68da.ktx2",
+            "normal": "textures/wood-512-normal-c74b63baa9d5aa16.ktx2",
+            "orm": "textures/wood-512-orm-8263544f6625b97a.ktx2"
+          },
+          "textureBytes": 1048575,
+          "baseTextureBytes": 349525
+        },
+        {
+          "file": "wreck-bow-frame-lod1.glb",
+          "triangles": 2016,
+          "bytes": 71964,
+          "sha256": "30236a527dcf92c324bd56c9f9a5bcbd6819dfdd5b8d3ea9f45fc4e862c41ec2",
+          "sourceSha256": "15503f6b94235921751896e1a340955683c19fd5628836164e1e2165967a5299",
+          "bounds": {
+            "min": [
+              -7.238714218139648,
+              -0.00029806647348884496,
+              -6.854322521018673
+            ],
+            "max": [
+              7.238714218139648,
+              12.672698541021829,
+              6.854322521018673
+            ],
+            "size": [
+              14.477428436279297,
+              12.672996607495318,
+              13.708645042037347
+            ]
+          },
+          "dimensions": [
+            14.47743,
+            12.6724,
+            13.70892
+          ],
+          "pivot": [
+            -15.51854,
+            0.9876,
+            0.0084
+          ],
+          "pivotOffset": [
+            -0.00002,
+            0,
+            0.00046
+          ],
+          "textures": {
+            "base": "textures/wood-256-base-58e2b5b67a3b706b.ktx2",
+            "normal": "textures/wood-256-normal-104333ed3c57e761.ktx2",
+            "orm": "textures/wood-256-orm-d63c385690c2e722.ktx2"
+          },
+          "textureBytes": 262143,
+          "baseTextureBytes": 87381
+        },
+        {
+          "file": "wreck-bow-frame-lod2.glb",
+          "triangles": 784,
+          "bytes": 29480,
+          "sha256": "bbf0ba948657b8238c917f98cf4ebf133d7ee01f0206d146aec9d5f578b6599b",
+          "sourceSha256": "9659a16a7c24f568dbbd6c4ad8da72e991dbb633f805cb6c747b815f2e556758",
+          "bounds": {
+            "min": [
+              -7.22520112991333,
+              -0.00014131721929455665,
+              -6.8574031781723885
+            ],
+            "max": [
+              7.22520112991333,
+              12.642141515583553,
+              6.8574031781723885
+            ],
+            "size": [
+              14.45040225982666,
+              12.642282832802849,
+              13.714806356344777
+            ]
+          },
+          "dimensions": [
+            14.4504,
+            12.642,
+            13.71399
+          ],
+          "pivot": [
+            -15.53039,
+            0.988,
+            0.00606
+          ],
+          "pivotOffset": [
+            -0.01187,
+            0.0004,
+            -0.00188
+          ],
+          "textures": {
+            "base": "textures/wood-128-base-a0f4921bfc94861b.ktx2",
+            "normal": "textures/wood-128-normal-ee372b49d5e776a1.ktx2",
+            "orm": "textures/wood-128-orm-0b4f62f347dc0b3b.ktx2"
+          },
+          "textureBytes": 65535,
+          "baseTextureBytes": 21845
+        }
+      ],
+      "collider": {
+        "file": "colliders/wreck-bow-frame.json",
+        "boxes": 469,
+        "voxel": 0.24961,
+        "source": "wreck-bow-frame.glb",
+        "sourceSha256": "1eb56291a667f8df768e304d81162adbe7feec84818c91aa79f575590a3e09a5",
+        "bytes": 24182,
+        "sha256": "d0a201ca23d10f56a74133e719f8575f6d858064e76280e6a4ba95d93e2c9aaa"
+      }
+    },
+    "wreck-mast-rig": {
+      "label": "断桅 · 斜撑、抱箍和残索",
+      "part": "wreck",
+      "material": "wood",
+      "pivot": [
+        -0.66756,
+        0.40859,
+        0.53001
+      ],
+      "dimensions": [
+        30.6709,
+        7.54952,
+        13.85701
+      ],
+      "sizeMeters": 30.6709,
+      "voxelMeters": 0.35,
+      "lods": [
+        {
+          "file": "wreck-mast-rig.glb",
+          "triangles": 9128,
+          "bytes": 207148,
+          "sha256": "32181ae4ac35b9c2a224ae85810cc4b38ffffeb3a614335e4e3ca4ab4d1e3eac",
+          "sourceSha256": "0cd107b45f2282d9af8443a1b4922d2e75e1cc30927e45772f58b44896a2d5a7",
+          "bounds": {
+            "min": [
+              -15.335447311401367,
+              0.0006875723403019229,
+              -6.928961987527001
+            ],
+            "max": [
+              15.335447311401367,
+              7.548833397050567,
+              6.928961987527001
+            ],
+            "size": [
+              30.670894622802734,
+              7.548145824710264,
+              13.857923975054002
+            ]
+          },
+          "dimensions": [
+            30.6709,
+            7.54952,
+            13.85701
+          ],
+          "pivot": [
+            -0.66756,
+            0.40859,
+            0.53001
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/wood-512-base-a4a0cc74442a68da.ktx2",
+            "normal": "textures/wood-512-normal-c74b63baa9d5aa16.ktx2",
+            "orm": "textures/wood-512-orm-8263544f6625b97a.ktx2"
+          },
+          "textureBytes": 1048575,
+          "baseTextureBytes": 349525
+        },
+        {
+          "file": "wreck-mast-rig-lod1.glb",
+          "triangles": 2344,
+          "bytes": 57004,
+          "sha256": "2cb2b6f3054b5ae29722a39e2eb0902c61859cf3c7bc34fc0d14434dd2f8cbd0",
+          "sourceSha256": "c75bd6036e3b686bf1dfaa8b753f5202f2978b0b19220933b1e9e18f838af222",
+          "bounds": {
+            "min": [
+              -15.339919090270996,
+              0.0005621545267566752,
+              -6.816753498136418
+            ],
+            "max": [
+              15.339919090270996,
+              7.5396733648824235,
+              6.816753498136418
+            ],
+            "size": [
+              30.679838180541992,
+              7.539111210355667,
+              13.633506996272835
+            ]
+          },
+          "dimensions": [
+            30.67984,
+            7.54024,
+            13.63221
+          ],
+          "pivot": [
+            -0.66309,
+            0.40866,
+            0.53
+          ],
+          "pivotOffset": [
+            0.00447,
+            0.00007,
+            -0.00001
+          ],
+          "textures": {
+            "base": "textures/wood-256-base-58e2b5b67a3b706b.ktx2",
+            "normal": "textures/wood-256-normal-104333ed3c57e761.ktx2",
+            "orm": "textures/wood-256-orm-d63c385690c2e722.ktx2"
+          },
+          "textureBytes": 262143,
+          "baseTextureBytes": 87381
+        },
+        {
+          "file": "wreck-mast-rig-lod2.glb",
+          "triangles": 784,
+          "bytes": 24048,
+          "sha256": "a4820230bb3fd67b9dc90ce106979ea7ea250c6112318a26bd1966f811613a8c",
+          "sourceSha256": "0ac1e1740e77baac45270b036884a46ab67d7919caac09ce9b8043ba3ee5224f",
+          "bounds": {
+            "min": [
+              -15.339279174804688,
+              0.0003885145091624409,
+              -6.816469132490953
+            ],
+            "max": [
+              15.339279174804688,
+              7.550420392046013,
+              6.816469132490953
+            ],
+            "size": [
+              30.678558349609375,
+              7.550031877536851,
+              13.632938264981906
+            ]
+          },
+          "dimensions": [
+            30.67856,
+            7.55081,
+            13.63221
+          ],
+          "pivot": [
+            -0.66481,
+            0.40836,
+            0.53
+          ],
+          "pivotOffset": [
+            0.00275,
+            -0.00023,
+            -0.00001
+          ],
+          "textures": {
+            "base": "textures/wood-128-base-a0f4921bfc94861b.ktx2",
+            "normal": "textures/wood-128-normal-ee372b49d5e776a1.ktx2",
+            "orm": "textures/wood-128-orm-0b4f62f347dc0b3b.ktx2"
+          },
+          "textureBytes": 65535,
+          "baseTextureBytes": 21845
+        }
+      ],
+      "collider": {
+        "file": "colliders/wreck-mast-rig.json",
+        "boxes": 342,
+        "voxel": 0.35,
+        "source": "wreck-mast-rig.glb",
+        "sourceSha256": "32181ae4ac35b9c2a224ae85810cc4b38ffffeb3a614335e4e3ca4ab4d1e3eac",
+        "bytes": 15481,
+        "sha256": "4eaa9754ec356e4f6ad2b07d9c0b273892d23284c30720d04472fa61766df06f"
+      }
+    },
+    "wreck-rudder-frame": {
+      "label": "开孔舵 · 舵轴抱箍、护边和舵纽",
+      "part": "wreck",
+      "material": "wood",
+      "pivot": [
+        -0.07814,
+        0.37994,
+        -0.05708
+      ],
+      "dimensions": [
+        9.02392,
+        5.51827,
+        4.41552
+      ],
+      "sizeMeters": 9.02392,
+      "voxelMeters": 0.1555848275862069,
+      "lods": [
+        {
+          "file": "wreck-rudder-frame.glb",
+          "triangles": 3772,
+          "bytes": 93796,
+          "sha256": "d1a84265f696e3bda2e540dbfeea65e8add5c7554449af970db59bf819f34bc2",
+          "sourceSha256": "e7dda080312245c02060b64270700e183775bf0e6ef271a89d6c991dad1b3f4f",
+          "bounds": {
+            "min": [
+              -4.511960506439209,
+              -0.00006467099774365437,
+              -2.2077169957499874
+            ],
+            "max": [
+              4.511960506439209,
+              5.518332779365664,
+              2.2077169957499874
+            ],
+            "size": [
+              9.023921012878418,
+              5.518397450363407,
+              4.415433991499975
+            ]
+          },
+          "dimensions": [
+            9.02392,
+            5.51827,
+            4.41552
+          ],
+          "pivot": [
+            -0.07814,
+            0.37994,
+            -0.05708
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/wood-512-base-a4a0cc74442a68da.ktx2",
+            "normal": "textures/wood-512-normal-c74b63baa9d5aa16.ktx2",
+            "orm": "textures/wood-512-orm-8263544f6625b97a.ktx2"
+          },
+          "textureBytes": 1048575,
+          "baseTextureBytes": 349525
+        },
+        {
+          "file": "wreck-rudder-frame-lod1.glb",
+          "triangles": 1328,
+          "bytes": 38896,
+          "sha256": "7a958780f7eff75756a8ba7aa6dd7c66b4fd7292ef94c2f138cd2b52442fac25",
+          "sourceSha256": "2a23de4bcbed5aef2104be2e37768d2aa0be6d407d4bfcebf84810faad3a38c1",
+          "bounds": {
+            "min": [
+              -4.519425868988037,
+              -0.00021632683885774995,
+              -2.188749934842102
+            ],
+            "max": [
+              4.519425868988037,
+              5.518484435206778,
+              2.188749934842102
+            ],
+            "size": [
+              9.038851737976074,
+              5.518700762045636,
+              4.377499869684204
+            ]
+          },
+          "dimensions": [
+            9.03885,
+            5.51827,
+            4.37795
+          ],
+          "pivot": [
+            -0.07738,
+            0.37994,
+            -0.07586
+          ],
+          "pivotOffset": [
+            0.00076,
+            0,
+            -0.01878
+          ],
+          "textures": {
+            "base": "textures/wood-256-base-58e2b5b67a3b706b.ktx2",
+            "normal": "textures/wood-256-normal-104333ed3c57e761.ktx2",
+            "orm": "textures/wood-256-orm-d63c385690c2e722.ktx2"
+          },
+          "textureBytes": 262143,
+          "baseTextureBytes": 87381
+        },
+        {
+          "file": "wreck-rudder-frame-lod2.glb",
+          "triangles": 708,
+          "bytes": 23292,
+          "sha256": "1c72f76bd05515fa8c8a8be3105bdc548aac5301a17b18f5c06536f60a38d986",
+          "sourceSha256": "5910e7ad0a652515e466e19c616dce436961dc0aa17ca9efaf5de6df967af917",
+          "bounds": {
+            "min": [
+              -4.519425868988037,
+              0.00006217784388562464,
+              -2.1915084576662776
+            ],
+            "max": [
+              4.519425868988037,
+              5.50993566685216,
+              2.1915084576662776
+            ],
+            "size": [
+              9.038851737976074,
+              5.509873489008275,
+              4.383016915332555
+            ]
+          },
+          "dimensions": [
+            9.03885,
+            5.51,
+            4.383
+          ],
+          "pivot": [
+            -0.07738,
+            0.39117,
+            -0.07839
+          ],
+          "pivotOffset": [
+            0.00076,
+            0.01123,
+            -0.02131
+          ],
+          "textures": {
+            "base": "textures/wood-128-base-a0f4921bfc94861b.ktx2",
+            "normal": "textures/wood-128-normal-ee372b49d5e776a1.ktx2",
+            "orm": "textures/wood-128-orm-0b4f62f347dc0b3b.ktx2"
+          },
+          "textureBytes": 65535,
+          "baseTextureBytes": 21845
+        }
+      ],
+      "collider": {
+        "file": "colliders/wreck-rudder-frame.json",
+        "boxes": 406,
+        "voxel": 0.155585,
+        "source": "wreck-rudder-frame.glb",
+        "sourceSha256": "d1a84265f696e3bda2e540dbfeea65e8add5c7554449af970db59bf819f34bc2",
+        "bytes": 20723,
+        "sha256": "7bbf09e2eaf8b55719645857c7fb0d2942789c5c7bc9f5776b313b6be4f107dc"
+      }
+    },
+    "wreck-stern-frame": {
+      "label": "船艉断口 · 肋材、折板和舱口围板",
+      "part": "wreck",
+      "material": "wood",
+      "pivot": [
+        13.31484,
+        0.9876,
+        0.00131
+      ],
+      "dimensions": [
+        14.84346,
+        10.74352,
+        15.41053
+      ],
+      "sizeMeters": 15.41053,
+      "voxelMeters": 0.2656987931034483,
+      "lods": [
+        {
+          "file": "wreck-stern-frame.glb",
+          "triangles": 5344,
+          "bytes": 152992,
+          "sha256": "30e5b4e5d6acc733d1209dc95e1bee19fbad0aff0a26a79bf1b4b4e70b50b068",
+          "sourceSha256": "6529b73761dbb864d5ced2a823c66e95e25d46b75b51f5d8678c18fec3c26393",
+          "bounds": {
+            "min": [
+              -7.422139668561434,
+              0.0003920174657867648,
+              -7.705264091491699
+            ],
+            "max": [
+              7.422139668561434,
+              10.743129672902866,
+              7.705264091491699
+            ],
+            "size": [
+              14.844279337122869,
+              10.742737655437079,
+              15.410528182983398
+            ]
+          },
+          "dimensions": [
+            14.84346,
+            10.74352,
+            15.41053
+          ],
+          "pivot": [
+            13.31484,
+            0.9876,
+            0.00131
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/wood-512-base-a4a0cc74442a68da.ktx2",
+            "normal": "textures/wood-512-normal-c74b63baa9d5aa16.ktx2",
+            "orm": "textures/wood-512-orm-8263544f6625b97a.ktx2"
+          },
+          "textureBytes": 1048575,
+          "baseTextureBytes": 349525
+        },
+        {
+          "file": "wreck-stern-frame-lod1.glb",
+          "triangles": 2080,
+          "bytes": 72252,
+          "sha256": "91c88ab9d7026103fc1ee90f47f3236ac758fc017e028383765a53f509fee6af",
+          "sourceSha256": "e93b9656c3d9351757a0bbd73ac13312aa90596968a04481e47682d7acef6f38",
+          "bounds": {
+            "min": [
+              -7.422139668561434,
+              -0.000008778346957782901,
+              -7.705264091491699
+            ],
+            "max": [
+              7.422139668561434,
+              10.725797848476352,
+              7.705264091491699
+            ],
+            "size": [
+              14.844279337122869,
+              10.72580662682331,
+              15.410528182983398
+            ]
+          },
+          "dimensions": [
+            14.8434,
+            10.72579,
+            15.41053
+          ],
+          "pivot": [
+            13.3149,
+            0.9876,
+            0.00131
+          ],
+          "pivotOffset": [
+            0.00006,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/wood-256-base-58e2b5b67a3b706b.ktx2",
+            "normal": "textures/wood-256-normal-104333ed3c57e761.ktx2",
+            "orm": "textures/wood-256-orm-d63c385690c2e722.ktx2"
+          },
+          "textureBytes": 262143,
+          "baseTextureBytes": 87381
+        },
+        {
+          "file": "wreck-stern-frame-lod2.glb",
+          "triangles": 816,
+          "bytes": 29748,
+          "sha256": "46f053b66708841ce516597327a7ffed0d15e2e2ed20348744e9082cef3be72a",
+          "sourceSha256": "ca4330eadadedddfabbd935c778d9fa68ba61472a8b2904e74ff48a3d4b7ab11",
+          "bounds": {
+            "min": [
+              -7.410896230472303,
+              -0.00038492819662394595,
+              -7.706287860870361
+            ],
+            "max": [
+              7.410896230472303,
+              10.719320894688323,
+              7.706287860870361
+            ],
+            "size": [
+              14.821792460944605,
+              10.719705822884947,
+              15.412575721740723
+            ]
+          },
+          "dimensions": [
+            14.82173,
+            10.71894,
+            15.41258
+          ],
+          "pivot": [
+            13.32382,
+            0.988,
+            0.00029
+          ],
+          "pivotOffset": [
+            0.00898,
+            0.0004,
+            -0.00102
+          ],
+          "textures": {
+            "base": "textures/wood-128-base-a0f4921bfc94861b.ktx2",
+            "normal": "textures/wood-128-normal-ee372b49d5e776a1.ktx2",
+            "orm": "textures/wood-128-orm-0b4f62f347dc0b3b.ktx2"
+          },
+          "textureBytes": 65535,
+          "baseTextureBytes": 21845
+        }
+      ],
+      "collider": {
+        "file": "colliders/wreck-stern-frame.json",
+        "boxes": 485,
+        "voxel": 0.265699,
+        "source": "wreck-stern-frame.glb",
+        "sourceSha256": "30e5b4e5d6acc733d1209dc95e1bee19fbad0aff0a26a79bf1b4b4e70b50b068",
+        "bytes": 24224,
+        "sha256": "9ce9dd7065e9cd6c39ac05efdeb443e3657fc21de5c8d5566ec223bf23194d56"
+      }
+    },
+    "basin-grand-stair": {
+      "label": "神道下坑直阶",
+      "part": "terrain",
+      "material": "stone",
+      "pivot": [
+        0.00032,
+        -1.5,
+        -0.00015
+      ],
+      "dimensions": [
+        16.0356,
+        41.65667,
+        15.18914
+      ],
+      "sizeMeters": 41.65667,
+      "voxelMeters": 0.18,
+      "lods": [
+        {
+          "file": "basin-grand-stair.glb",
+          "triangles": 28704,
+          "bytes": 788804,
+          "sha256": "ad611ad8b0ecf7c02da9210700a93478e8421013e01de33898565d06813c2655",
+          "sourceSha256": "23f9da9c361951506859b196a4c797d253181a348e3cff6b13c9c5c9926e95b0",
+          "bounds": {
+            "min": [
+              -8.01744935088123,
+              0,
+              -7.595377966675639
+            ],
+            "max": [
+              8.01744935088123,
+              41.65666580200195,
+              7.595377966675639
+            ],
+            "size": [
+              16.03489870176246,
+              41.65666580200195,
+              15.190755933351278
+            ]
+          },
+          "dimensions": [
+            16.0356,
+            41.65667,
+            15.18914
+          ],
+          "pivot": [
+            0.00032,
+            -1.5,
+            -0.00015
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-1024-base-f1860d12e7102276.ktx2",
+            "normal": "textures/stone-1024-normal-c2ef7329a89e7e56.ktx2",
+            "orm": "textures/stone-1024-orm-0a6b11defa370fb8.ktx2"
+          },
+          "textureBytes": 4194303,
+          "baseTextureBytes": 1398101
+        },
+        {
+          "file": "basin-grand-stair-lod1.glb",
+          "triangles": 11616,
+          "bytes": 265208,
+          "sha256": "92e50492559ec0a58ff99dd117c8cf909d686b91cd432db020da98b60d05015c",
+          "sourceSha256": "506c146ebd9eafc0a3f945755d405f392a97f14d86b0689e716ff82cbb94521c",
+          "bounds": {
+            "min": [
+              -8.025077146981332,
+              0,
+              -7.605548361475774
+            ],
+            "max": [
+              8.025077146981332,
+              41.65666580200195,
+              7.605548361475774
+            ],
+            "size": [
+              16.050154293962663,
+              41.65666580200195,
+              15.211096722951549
+            ]
+          },
+          "dimensions": [
+            16.04965,
+            41.65667,
+            15.21176
+          ],
+          "pivot": [
+            -0.00026,
+            -1.5,
+            0.00065
+          ],
+          "pivotOffset": [
+            -0.00058,
+            0,
+            0.0008
+          ],
+          "textures": {
+            "base": "textures/stone-512-base-9547d81f0c8f529d.ktx2",
+            "normal": "textures/stone-512-normal-3d457fbe336e166c.ktx2",
+            "orm": "textures/stone-512-orm-44daa3743ac4b2c1.ktx2"
+          },
+          "textureBytes": 1048575,
+          "baseTextureBytes": 349525
+        },
+        {
+          "file": "basin-grand-stair-lod2.glb",
+          "triangles": 720,
+          "bytes": 25040,
+          "sha256": "f2d22410f1b2eb304a4abb1806cd657202b82fc107534708868db46974e998d3",
+          "sourceSha256": "dcd852c004f42fac1d8fa9546b828fb25db0061c8f61d2afbd3746c848434d03",
+          "bounds": {
+            "min": [
+              -8.00982155478113,
+              0,
+              -7.552153788775067
+            ],
+            "max": [
+              8.00982155478113,
+              41.65666580200195,
+              7.552153788775067
+            ],
+            "size": [
+              16.01964310956226,
+              41.65666580200195,
+              15.104307577550134
+            ]
+          },
+          "dimensions": [
+            16.019,
+            41.65667,
+            15.104
+          ],
+          "pivot": [
+            0,
+            -1.5,
+            0
+          ],
+          "pivotOffset": [
+            -0.00032,
+            0,
+            0.00015
+          ],
+          "textures": {
+            "base": "textures/stone-256-base-a93c1f87e7ff0a8e.ktx2",
+            "normal": "textures/stone-256-normal-8de9f8813fe81fd4.ktx2",
+            "orm": "textures/stone-256-orm-eda27e8600e46f5f.ktx2"
+          },
+          "textureBytes": 262143,
+          "baseTextureBytes": 87381
+        }
+      ],
+      "collider": {
+        "file": "colliders/basin-grand-stair.json",
+        "boxes": 888,
+        "voxel": 0.185967,
+        "source": "basin-grand-stair.glb",
+        "sourceSha256": "ad611ad8b0ecf7c02da9210700a93478e8421013e01de33898565d06813c2655",
+        "bytes": 45908,
+        "sha256": "d4ed3e2c645ef316a4d51ddd1e3487f1a2c25e38482ad5809350d83203fe0aa9"
+      }
+    },
+    "basin-giant-niche": {
+      "label": "北端巨像 · 南向崖槽",
+      "part": "terrain",
+      "material": "rock",
+      "pivot": [
+        0,
+        0,
+        -3.75
+      ],
+      "dimensions": [
+        49,
+        57,
+        51.5
+      ],
+      "sizeMeters": 57,
+      "voxelMeters": 0.55,
+      "lods": [
+        {
+          "file": "basin-giant-niche.glb",
+          "triangles": 55264,
+          "bytes": 823824,
+          "sha256": "481741abfcee382dade6cc66c2f1d18a0ad69a49237d0f272caeadd97f7527a3",
+          "sourceSha256": "fce8e8300907b12eaa9585f1e21effb7ee666dd2e9223c1c2999bceaec0d8038",
+          "bounds": {
+            "min": [
+              -24.499023407696768,
+              0,
+              -25.751503036591693
+            ],
+            "max": [
+              24.499023407696768,
+              57,
+              25.751503036591693
+            ],
+            "size": [
+              48.998046815393536,
+              57,
+              51.503006073183386
+            ]
+          },
+          "dimensions": [
+            49,
+            57,
+            51.5
+          ],
+          "pivot": [
+            0,
+            0,
+            -3.75
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/rock-1024-base-710cb8d29c600615.ktx2",
+            "normal": "textures/rock-1024-normal-9af65b7198d4e228.ktx2",
+            "orm": "textures/rock-1024-orm-ca291eb88ba31d99.ktx2"
+          },
+          "textureBytes": 4194303,
+          "baseTextureBytes": 1398101
+        },
+        {
+          "file": "basin-giant-niche-lod1.glb",
+          "triangles": 13056,
+          "bytes": 204080,
+          "sha256": "fc005abbf00c18cc8d4bd9b7cd8ef03eae8fc7a1400fb1b70d50e8e6d41c917a",
+          "sourceSha256": "f43b7315e446194421065177377d5486f2676ab68ce5d0340052ad5c266373bb",
+          "bounds": {
+            "min": [
+              -24.499023407696768,
+              0,
+              -25.751503036591693
+            ],
+            "max": [
+              24.499023407696768,
+              57,
+              25.751503036591693
+            ],
+            "size": [
+              48.998046815393536,
+              57,
+              51.503006073183386
+            ]
+          },
+          "dimensions": [
+            49,
+            57,
+            51.5
+          ],
+          "pivot": [
+            0,
+            0,
+            -3.75
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/rock-512-base-68e7f911e9ee66d1.ktx2",
+            "normal": "textures/rock-512-normal-29d0d3d8b2d63924.ktx2",
+            "orm": "textures/rock-512-orm-298ba880fbd86d2a.ktx2"
+          },
+          "textureBytes": 1048575,
+          "baseTextureBytes": 349525
+        },
+        {
+          "file": "basin-giant-niche-lod2.glb",
+          "triangles": 2500,
+          "bytes": 47424,
+          "sha256": "eba0a2ea6e52c885230368953dda296d26b5969c2a8850be9927616c4a39e130",
+          "sourceSha256": "75440394aa55f12c7b25fe504dd473f130685476491e2cc3246634d888ebbb15",
+          "bounds": {
+            "min": [
+              -24.499023407696768,
+              0,
+              -25.751503036591693
+            ],
+            "max": [
+              24.499023407696768,
+              57,
+              25.751503036591693
+            ],
+            "size": [
+              48.998046815393536,
+              57,
+              51.503006073183386
+            ]
+          },
+          "dimensions": [
+            49,
+            57,
+            51.5
+          ],
+          "pivot": [
+            0,
+            0,
+            -3.75
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/rock-256-base-b89b31dff64d59c6.ktx2",
+            "normal": "textures/rock-256-normal-ccc3b993fb7d45b2.ktx2",
+            "orm": "textures/rock-256-orm-26fdd34121e3c617.ktx2"
+          },
+          "textureBytes": 262143,
+          "baseTextureBytes": 87381
+        }
+      ],
+      "collider": {
+        "file": "colliders/basin-giant-niche.json",
+        "boxes": 4617,
+        "voxel": 0.55,
+        "source": "basin-giant-niche.glb",
+        "sourceSha256": "481741abfcee382dade6cc66c2f1d18a0ad69a49237d0f272caeadd97f7527a3",
+        "bytes": 197271,
+        "sha256": "e8024752f6456c575ba5cf3dd4066f32c1cfdf4673c486a10d2e75ff1b274cbc"
+      }
+    },
+    "basin-pedestal": {
+      "label": "三级方形祭坛",
+      "part": "terrain",
+      "material": "stone",
+      "pivot": [
+        -0.00028,
+        0,
+        0.00053
+      ],
+      "dimensions": [
+        43.02744,
+        9.82658,
+        30.00515
+      ],
+      "sizeMeters": 43.02744,
+      "voxelMeters": 0.35,
+      "lods": [
+        {
+          "file": "basin-pedestal.glb",
+          "triangles": 36516,
+          "bytes": 1042344,
+          "sha256": "4768be04b1df8ad51f4352d7234451a11dd0b5af6999f6cd0bd5beb39094eb5d",
+          "sourceSha256": "ca0f5e085cf91aa625e9b96935b1ab0df7697f5bf69c8e82c43cea1c9c7557c5",
+          "bounds": {
+            "min": [
+              -21.513721466064453,
+              -0.00045477515570535587,
+              -15.002549378935294
+            ],
+            "max": [
+              21.513721466064453,
+              9.827035776437445,
+              15.002549378935294
+            ],
+            "size": [
+              43.027442932128906,
+              9.82749055159315,
+              30.005098757870588
+            ]
+          },
+          "dimensions": [
+            43.02744,
+            9.82658,
+            30.00515
+          ],
+          "pivot": [
+            -0.00028,
+            0,
+            0.00053
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-1024-base-f1860d12e7102276.ktx2",
+            "normal": "textures/stone-1024-normal-c2ef7329a89e7e56.ktx2",
+            "orm": "textures/stone-1024-orm-0a6b11defa370fb8.ktx2"
+          },
+          "textureBytes": 4194303,
+          "baseTextureBytes": 1398101
+        },
+        {
+          "file": "basin-pedestal-lod1.glb",
+          "triangles": 12564,
+          "bytes": 302044,
+          "sha256": "21b3859e73cd8af339618192c60804505d353e8caf656b8ca5561dc60e6080ef",
+          "sourceSha256": "cc8ea696bdd55730aa54555289ba8f20150383344df399628cc0528a836bac5e",
+          "bounds": {
+            "min": [
+              -21.516193389892578,
+              0.0013741809215028766,
+              -15.02003258157301
+            ],
+            "max": [
+              21.516193389892578,
+              9.819487635484748,
+              15.02003258157301
+            ],
+            "size": [
+              43.032386779785156,
+              9.818113454563246,
+              30.04006516314602
+            ]
+          },
+          "dimensions": [
+            43.03239,
+            9.82086,
+            30.0403
+          ],
+          "pivot": [
+            -0.00047,
+            0,
+            -0.00105
+          ],
+          "pivotOffset": [
+            -0.00019,
+            0,
+            -0.00158
+          ],
+          "textures": {
+            "base": "textures/stone-512-base-9547d81f0c8f529d.ktx2",
+            "normal": "textures/stone-512-normal-3d457fbe336e166c.ktx2",
+            "orm": "textures/stone-512-orm-44daa3743ac4b2c1.ktx2"
+          },
+          "textureBytes": 1048575,
+          "baseTextureBytes": 349525
+        },
+        {
+          "file": "basin-pedestal-lod2.glb",
+          "triangles": 1824,
+          "bytes": 57812,
+          "sha256": "99bebf519cc4b9a3a31e47ecf55b63774a3ce16d88e2cf93e5bacf773722a8bd",
+          "sourceSha256": "ed462ac482ab3b8e0d36de4c9eede5020dc1ce70c50c026d6337fd6f5420f12e",
+          "bounds": {
+            "min": [
+              -21.50950050354004,
+              0.0015898074790010597,
+              -14.991728644668337
+            ],
+            "max": [
+              21.50950050354004,
+              9.853409734757328,
+              14.991728644668337
+            ],
+            "size": [
+              43.01900100708008,
+              9.851819927278328,
+              29.983457289336673
+            ]
+          },
+          "dimensions": [
+            43.019,
+            9.855,
+            29.984
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0.00028,
+            0,
+            -0.00053
+          ],
+          "textures": {
+            "base": "textures/stone-256-base-a93c1f87e7ff0a8e.ktx2",
+            "normal": "textures/stone-256-normal-8de9f8813fe81fd4.ktx2",
+            "orm": "textures/stone-256-orm-eda27e8600e46f5f.ktx2"
+          },
+          "textureBytes": 262143,
+          "baseTextureBytes": 87381
+        }
+      ],
+      "collider": {
+        "file": "colliders/basin-pedestal.json",
+        "boxes": 382,
+        "voxel": 0.35,
+        "source": "basin-pedestal.glb",
+        "sourceSha256": "4768be04b1df8ad51f4352d7234451a11dd0b5af6999f6cd0bd5beb39094eb5d",
+        "bytes": 17545,
+        "sha256": "d9e6151ff2522c72f3ee9520831e1b7c0dd6284ab54d7e7fd3cfc3d696d30dcf"
+      }
+    },
+    "basin-pit-ring-wall": {
+      "label": "下沉祭坛 · 面具壁龛弧墙",
+      "part": "terrain",
+      "material": "stone",
+      "pivot": [
+        0,
+        0,
+        -45.04276
+      ],
+      "dimensions": [
+        25.69297,
+        27.5,
+        9.18448
+      ],
+      "sizeMeters": 27.5,
+      "voxelMeters": 0.35,
+      "lods": [
+        {
+          "file": "basin-pit-ring-wall.glb",
+          "triangles": 14864,
+          "bytes": 414808,
+          "sha256": "bf376c35c7e228eb7dd68aac7bd09ab94be41d69d122c5ae868ad0e67552fbd3",
+          "sourceSha256": "c472f7a0df08d22114ecd567b147bcf8673b4f7d8983763af3c1848fc80c45db",
+          "bounds": {
+            "min": [
+              -12.846957304605242,
+              0,
+              -4.5928449354533525
+            ],
+            "max": [
+              12.846957304605242,
+              27.5,
+              4.5928449354533525
+            ],
+            "size": [
+              25.693914609210484,
+              27.5,
+              9.185689870906705
+            ]
+          },
+          "dimensions": [
+            25.69297,
+            27.5,
+            9.18448
+          ],
+          "pivot": [
+            0,
+            0,
+            -45.04276
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-1024-base-f1860d12e7102276.ktx2",
+            "normal": "textures/stone-1024-normal-c2ef7329a89e7e56.ktx2",
+            "orm": "textures/stone-1024-orm-0a6b11defa370fb8.ktx2"
+          },
+          "textureBytes": 4194303,
+          "baseTextureBytes": 1398101
+        },
+        {
+          "file": "basin-pit-ring-wall-lod1.glb",
+          "triangles": 7704,
+          "bytes": 210292,
+          "sha256": "aa2641d22441cc1137931ef632219b555d0613fde7e1511de21437590544ae2b",
+          "sourceSha256": "dd029eddf307fb186756b62689dba4d4ae20d30e9d1e8e466eff32af33712d11",
+          "bounds": {
+            "min": [
+              -12.846957304605242,
+              0,
+              -4.5928449354533525
+            ],
+            "max": [
+              12.846957304605242,
+              27.5,
+              4.5928449354533525
+            ],
+            "size": [
+              25.693914609210484,
+              27.5,
+              9.185689870906705
+            ]
+          },
+          "dimensions": [
+            25.69297,
+            27.5,
+            9.18448
+          ],
+          "pivot": [
+            0,
+            0,
+            -45.04276
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-512-base-9547d81f0c8f529d.ktx2",
+            "normal": "textures/stone-512-normal-3d457fbe336e166c.ktx2",
+            "orm": "textures/stone-512-orm-44daa3743ac4b2c1.ktx2"
+          },
+          "textureBytes": 1048575,
+          "baseTextureBytes": 349525
+        },
+        {
+          "file": "basin-pit-ring-wall-lod2.glb",
+          "triangles": 1224,
+          "bytes": 47888,
+          "sha256": "48a59e5b207fd2bd552cedc518654e68aa34e37facb5d3419c42405055c75a04",
+          "sourceSha256": "42735b1b78e0d9c9da6d91619ba1519251cdd450b2ac00ddc1beb9a56b9ad6b3",
+          "bounds": {
+            "min": [
+              -12.846957304605242,
+              0,
+              -4.5928449354533525
+            ],
+            "max": [
+              12.846957304605242,
+              27.5,
+              4.5928449354533525
+            ],
+            "size": [
+              25.693914609210484,
+              27.5,
+              9.185689870906705
+            ]
+          },
+          "dimensions": [
+            25.69297,
+            27.5,
+            9.18448
+          ],
+          "pivot": [
+            0,
+            0,
+            -45.04276
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-256-base-a93c1f87e7ff0a8e.ktx2",
+            "normal": "textures/stone-256-normal-8de9f8813fe81fd4.ktx2",
+            "orm": "textures/stone-256-orm-eda27e8600e46f5f.ktx2"
+          },
+          "textureBytes": 262143,
+          "baseTextureBytes": 87381
+        }
+      ],
+      "collider": {
+        "file": "colliders/basin-pit-ring-wall.json",
+        "boxes": 200,
+        "voxel": 0.35,
+        "source": "basin-pit-ring-wall.glb",
+        "sourceSha256": "bf376c35c7e228eb7dd68aac7bd09ab94be41d69d122c5ae868ad0e67552fbd3",
+        "bytes": 8585,
+        "sha256": "4ddf90efb905bdf0c8da7e12e17ea42fd36cd27d6d1a4b18bca0621c6f619066"
+      }
+    },
+    "basin-cliff-module": {
+      "label": "可拼接崖壁",
+      "part": "terrain",
+      "material": "rock",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "dimensions": [
+        17.04,
+        14.9,
+        20
+      ],
+      "sizeMeters": 20,
+      "voxelMeters": 0.3448275862068966,
+      "lods": [
+        {
+          "file": "basin-cliff-module.glb",
+          "triangles": 37448,
+          "bytes": 614516,
+          "sha256": "4cbc3651dc5b25de898ae6f5f78496793a8acccbcb50106960f0fe8a53eaf60a",
+          "sourceSha256": "508431ff5735a5fdae9572f3b1761609b124579ffa39cf2d8830c68b33754fe9",
+          "bounds": {
+            "min": [
+              -8.520462660603656,
+              0.00043164617422153384,
+              -10
+            ],
+            "max": [
+              8.520462660603656,
+              14.899567972356053,
+              10
+            ],
+            "size": [
+              17.04092532120731,
+              14.899136326181832,
+              20
+            ]
+          },
+          "dimensions": [
+            17.04,
+            14.9,
+            20
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/rock-1024-base-710cb8d29c600615.ktx2",
+            "normal": "textures/rock-1024-normal-9af65b7198d4e228.ktx2",
+            "orm": "textures/rock-1024-orm-ca291eb88ba31d99.ktx2"
+          },
+          "textureBytes": 4194303,
+          "baseTextureBytes": 1398101
+        },
+        {
+          "file": "basin-cliff-module-lod1.glb",
+          "triangles": 11854,
+          "bytes": 220140,
+          "sha256": "91c354a6e3a7cc8befb6aecaff7fc241f2bd10276d450f8cc3d62b67f33cb04c",
+          "sourceSha256": "dd7b7c9ecf088f3183978814f7f0edb5a99a6523f72fbb10b09993cecf6b2471",
+          "bounds": {
+            "min": [
+              -8.520462660603656,
+              0.00043164617422153384,
+              -10
+            ],
+            "max": [
+              8.520462660603656,
+              14.899567972356053,
+              10
+            ],
+            "size": [
+              17.04092532120731,
+              14.899136326181832,
+              20
+            ]
+          },
+          "dimensions": [
+            17.04,
+            14.9,
+            20
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/rock-512-base-68e7f911e9ee66d1.ktx2",
+            "normal": "textures/rock-512-normal-29d0d3d8b2d63924.ktx2",
+            "orm": "textures/rock-512-orm-298ba880fbd86d2a.ktx2"
+          },
+          "textureBytes": 1048575,
+          "baseTextureBytes": 349525
+        },
+        {
+          "file": "basin-cliff-module-lod2.glb",
+          "triangles": 2906,
+          "bytes": 64080,
+          "sha256": "82345073ae34a8e5a85a34c741f040d6f6ac99db4af105b8fd5ec318f4f5be5e",
+          "sourceSha256": "072bd025082aa3cf327216e8ed7f431b1ec680e63263d21281f0126fb9dbad01",
+          "bounds": {
+            "min": [
+              -8.520462660603656,
+              0.00043164617422153384,
+              -10
+            ],
+            "max": [
+              8.520462660603656,
+              14.899567972356053,
+              10
+            ],
+            "size": [
+              17.04092532120731,
+              14.899136326181832,
+              20
+            ]
+          },
+          "dimensions": [
+            17.04,
+            14.9,
+            20
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/rock-256-base-b89b31dff64d59c6.ktx2",
+            "normal": "textures/rock-256-normal-ccc3b993fb7d45b2.ktx2",
+            "orm": "textures/rock-256-orm-26fdd34121e3c617.ktx2"
+          },
+          "textureBytes": 262143,
+          "baseTextureBytes": 87381
+        }
+      ],
+      "collider": {
+        "file": "colliders/basin-cliff-module.json",
+        "boxes": 684,
+        "voxel": 0.344828,
+        "source": "basin-cliff-module.glb",
+        "sourceSha256": "4cbc3651dc5b25de898ae6f5f78496793a8acccbcb50106960f0fe8a53eaf60a",
+        "bytes": 35082,
+        "sha256": "544d796755f7e12ef016acfafd621c7d5a054601ea30214727d1fb51b027d5bc"
+      }
+    },
+    "basin-rock-pillar": {
+      "label": "南门岩柱",
+      "part": "terrain",
+      "material": "rock",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "dimensions": [
+        10.892,
+        28,
+        13.916
+      ],
+      "sizeMeters": 28,
+      "voxelMeters": 0.35,
+      "lods": [
+        {
+          "file": "basin-rock-pillar.glb",
+          "triangles": 57552,
+          "bytes": 1009468,
+          "sha256": "3e72e678ed29322e9e63c0874125f2daf1f8106bd7d61589345acf366b440a1f",
+          "sourceSha256": "1b1243f91c694df8e3522ea90c3e7fd9933ed983079d4e95da2833947181a4e4",
+          "bounds": {
+            "min": [
+              -5.445417645802179,
+              0,
+              -6.957914975432599
+            ],
+            "max": [
+              5.445417645802179,
+              28,
+              6.957914975432599
+            ],
+            "size": [
+              10.890835291604358,
+              28,
+              13.915829950865199
+            ]
+          },
+          "dimensions": [
+            10.892,
+            28,
+            13.916
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/rock-1024-base-710cb8d29c600615.ktx2",
+            "normal": "textures/rock-1024-normal-9af65b7198d4e228.ktx2",
+            "orm": "textures/rock-1024-orm-ca291eb88ba31d99.ktx2"
+          },
+          "textureBytes": 4194303,
+          "baseTextureBytes": 1398101
+        },
+        {
+          "file": "basin-rock-pillar-lod1.glb",
+          "triangles": 13984,
+          "bytes": 251288,
+          "sha256": "a95cf29a4c738131d599a9088bb7a235e998c2ed20d31aa41a8c919d00775795",
+          "sourceSha256": "3b204754e957fc4cd67505c621de35c698b6a5fbc8207f382b71bb84082250c1",
+          "bounds": {
+            "min": [
+              -5.445417645802179,
+              0,
+              -6.957914975432599
+            ],
+            "max": [
+              5.445417645802179,
+              28,
+              6.957914975432599
+            ],
+            "size": [
+              10.890835291604358,
+              28,
+              13.915829950865199
+            ]
+          },
+          "dimensions": [
+            10.892,
+            28,
+            13.916
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/rock-512-base-68e7f911e9ee66d1.ktx2",
+            "normal": "textures/rock-512-normal-29d0d3d8b2d63924.ktx2",
+            "orm": "textures/rock-512-orm-298ba880fbd86d2a.ktx2"
+          },
+          "textureBytes": 1048575,
+          "baseTextureBytes": 349525
+        },
+        {
+          "file": "basin-rock-pillar-lod2.glb",
+          "triangles": 2880,
+          "bytes": 60952,
+          "sha256": "1ec7f93dceb70ec806545721775e0848272a355c6d97aedcd9ff52dacb1e3ab6",
+          "sourceSha256": "15a1b54144a6941c0e069accf5e4485f40eaf17b1796d04dd43a5ad4b7699df1",
+          "bounds": {
+            "min": [
+              -5.445417645802179,
+              0,
+              -6.957914975432599
+            ],
+            "max": [
+              5.445417645802179,
+              28,
+              6.957914975432599
+            ],
+            "size": [
+              10.890835291604358,
+              28,
+              13.915829950865199
+            ]
+          },
+          "dimensions": [
+            10.892,
+            28,
+            13.916
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/rock-256-base-b89b31dff64d59c6.ktx2",
+            "normal": "textures/rock-256-normal-ccc3b993fb7d45b2.ktx2",
+            "orm": "textures/rock-256-orm-26fdd34121e3c617.ktx2"
+          },
+          "textureBytes": 262143,
+          "baseTextureBytes": 87381
+        }
+      ],
+      "collider": {
+        "file": "colliders/basin-rock-pillar.json",
+        "boxes": 1144,
+        "voxel": 0.35,
+        "source": "basin-rock-pillar.glb",
+        "sourceSha256": "3e72e678ed29322e9e63c0874125f2daf1f8106bd7d61589345acf366b440a1f",
+        "bytes": 48167,
+        "sha256": "72d97328502485a3fcadd37a567720cd3624a0f0c78c4830d48c6038b566ab14"
+      }
+    },
+    "basin-pit-frame": {
+      "label": "祭祀坑砌石框",
+      "part": "terrain",
+      "material": "stone",
+      "pivot": [
+        0.00034,
+        0,
+        0.0002
+      ],
+      "dimensions": [
+        19.99328,
+        3.4,
+        13.79302
+      ],
+      "sizeMeters": 19.99328,
+      "voxelMeters": 0.344711724137931,
+      "lods": [
+        {
+          "file": "basin-pit-frame.glb",
+          "triangles": 15232,
+          "bytes": 451904,
+          "sha256": "c1bdcb90a49248dfe92aca2afb9b05a5d6c2d3af5a41f0a9f6e38108b95f18fd",
+          "sourceSha256": "3064753290b8046fa5c16142eaca4507de8148464f4c2082e2704d71a4b5bdc4",
+          "bounds": {
+            "min": [
+              -9.996641159057617,
+              0.00007986767733614286,
+              -6.896696982990707
+            ],
+            "max": [
+              9.996641159057617,
+              3.3999202276900955,
+              6.896696982990707
+            ],
+            "size": [
+              19.993282318115234,
+              3.3998403600127594,
+              13.793393965981414
+            ]
+          },
+          "dimensions": [
+            19.99328,
+            3.4,
+            13.79302
+          ],
+          "pivot": [
+            0.00034,
+            0,
+            0.0002
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-1024-base-f1860d12e7102276.ktx2",
+            "normal": "textures/stone-1024-normal-c2ef7329a89e7e56.ktx2",
+            "orm": "textures/stone-1024-orm-0a6b11defa370fb8.ktx2"
+          },
+          "textureBytes": 4194303,
+          "baseTextureBytes": 1398101
+        },
+        {
+          "file": "basin-pit-frame-lod1.glb",
+          "triangles": 5568,
+          "bytes": 131140,
+          "sha256": "cbe7eb3226c5b78bf160d844245d12b51467f5070d5be987a9ff91d0da01e08a",
+          "sourceSha256": "4bce87d476d0674dd0cb0902ab05f593ef3bcf2963700b77f56c0f65d1efc4f1",
+          "bounds": {
+            "min": [
+              -10.000251770019531,
+              0.0006866575207851167,
+              -6.901629490866472
+            ],
+            "max": [
+              10.000251770019531,
+              3.3993134378466463,
+              6.901629490866472
+            ],
+            "size": [
+              20.000503540039062,
+              3.398626780325861,
+              13.803258981732943
+            ]
+          },
+          "dimensions": [
+            20.0005,
+            3.4,
+            13.8041
+          ],
+          "pivot": [
+            0.0006,
+            0,
+            0.00021
+          ],
+          "pivotOffset": [
+            0.00026,
+            0,
+            0.00001
+          ],
+          "textures": {
+            "base": "textures/stone-512-base-9547d81f0c8f529d.ktx2",
+            "normal": "textures/stone-512-normal-3d457fbe336e166c.ktx2",
+            "orm": "textures/stone-512-orm-44daa3743ac4b2c1.ktx2"
+          },
+          "textureBytes": 1048575,
+          "baseTextureBytes": 349525
+        },
+        {
+          "file": "basin-pit-frame-lod2.glb",
+          "triangles": 192,
+          "bytes": 9524,
+          "sha256": "44c10f4a9a1a0444be02f7ffedd9a1c5be694d99fd2784e9fc69e31ed5546a36",
+          "sourceSha256": "f8001ea6f10a506adcf941167cc60e87ee76dafe9a78902cb45bbdbdafd94f5a",
+          "bounds": {
+            "min": [
+              -9.991999626159668,
+              -0.0003506074103210022,
+              -6.892275019088133
+            ],
+            "max": [
+              9.991999626159668,
+              3.400350702777753,
+              6.892275019088133
+            ],
+            "size": [
+              19.983999252319336,
+              3.400701310188074,
+              13.784550038176265
+            ]
+          },
+          "dimensions": [
+            19.984,
+            3.4,
+            13.784
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "pivotOffset": [
+            -0.00034,
+            0,
+            -0.0002
+          ],
+          "textures": {
+            "base": "textures/stone-256-base-a93c1f87e7ff0a8e.ktx2",
+            "normal": "textures/stone-256-normal-8de9f8813fe81fd4.ktx2",
+            "orm": "textures/stone-256-orm-eda27e8600e46f5f.ktx2"
+          },
+          "textureBytes": 262143,
+          "baseTextureBytes": 87381
+        }
+      ],
+      "collider": {
+        "file": "colliders/basin-pit-frame.json",
+        "boxes": 26,
+        "voxel": 0.344712,
+        "source": "basin-pit-frame.glb",
+        "sourceSha256": "c1bdcb90a49248dfe92aca2afb9b05a5d6c2d3af5a41f0a9f6e38108b95f18fd",
+        "bytes": 1560,
+        "sha256": "a4f058b0da447adb1f94eebdb150a4014ed370ba4890a5304c9f706ed6bc80be"
+      }
+    },
+    "mirror-easel-bronze": {
+      "label": "十一米斜镜 · 叉撑铜架",
+      "part": "mirror",
+      "material": "bronze",
+      "pivot": [
+        0,
+        0.04,
+        -3.2025
+      ],
+      "dimensions": [
+        9.04,
+        6.64448,
+        10.155
+      ],
+      "sizeMeters": 10.155,
+      "voxelMeters": 0.17508620689655172,
+      "lods": [
+        {
+          "file": "mirror-easel-bronze.glb",
+          "triangles": 9768,
+          "bytes": 217380,
+          "sha256": "ac421c862a56b842e6c977f7f2b34904896a18c6cc8f0e12190d7fc88e3b27c0",
+          "sourceSha256": "7c883e74606223fc609280acd832fedeb3bb1bd9eee5674eca32983dbc0ae7a9",
+          "bounds": {
+            "min": [
+              -4.52027187735378,
+              0.00025729953043995835,
+              -5.077499866485596
+            ],
+            "max": [
+              4.52027187735378,
+              6.644224836242265,
+              5.077499866485596
+            ],
+            "size": [
+              9.04054375470756,
+              6.643967536711825,
+              10.154999732971191
+            ]
+          },
+          "dimensions": [
+            9.04,
+            6.64448,
+            10.155
+          ],
+          "pivot": [
+            0,
+            0.04,
+            -3.2025
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/bronze-512-base-382f59facf6229a8.ktx2",
+            "normal": "textures/bronze-512-normal-440773d3c4564388.ktx2",
+            "orm": "textures/bronze-512-orm-53b35e768a8e08bc.ktx2"
+          },
+          "textureBytes": 1048575,
+          "baseTextureBytes": 349525
+        },
+        {
+          "file": "mirror-easel-bronze-lod1.glb",
+          "triangles": 2752,
+          "bytes": 72148,
+          "sha256": "d7bbd5db81c4794cdb761920745b37795e17e2a656998eedd0286338732dd940",
+          "sourceSha256": "07d7cf47bec7d1f2bd5cdcdff06dbf56d95d998bc766c7e0d1d817a9a483751a",
+          "bounds": {
+            "min": [
+              -4.52027187735378,
+              0.00023974931232428887,
+              -5.077499866485596
+            ],
+            "max": [
+              4.52027187735378,
+              6.625612358689384,
+              5.077499866485596
+            ],
+            "size": [
+              9.04054375470756,
+              6.6253726093770595,
+              10.154999732971191
+            ]
+          },
+          "dimensions": [
+            9.04,
+            6.62585,
+            10.155
+          ],
+          "pivot": [
+            0,
+            0.04,
+            -3.2025
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/bronze-256-base-4c7e69b20ec0074c.ktx2",
+            "normal": "textures/bronze-256-normal-b9b773f6eed97f55.ktx2",
+            "orm": "textures/bronze-256-orm-e936e8c3a76c85ac.ktx2"
+          },
+          "textureBytes": 262143,
+          "baseTextureBytes": 87381
+        },
+        {
+          "file": "mirror-easel-bronze-lod2.glb",
+          "triangles": 948,
+          "bytes": 30408,
+          "sha256": "8fbefb930633a8370e185f273d691e24b11037149fb9dfce9bc111a4dac8f3db",
+          "sourceSha256": "753337fa83ce2cc50af2416e65604f908a0787ddb45ada4b81f14f8fa514c1c6",
+          "bounds": {
+            "min": [
+              -4.52027187735378,
+              -0.00017559353358675978,
+              -5.077499866485596
+            ],
+            "max": [
+              4.52027187735378,
+              6.635114310422015,
+              5.077499866485596
+            ],
+            "size": [
+              9.04054375470756,
+              6.635289903955602,
+              10.154999732971191
+            ]
+          },
+          "dimensions": [
+            9.04,
+            6.63494,
+            10.155
+          ],
+          "pivot": [
+            0,
+            0.04,
+            -3.2025
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/bronze-128-base-f9bb7855b5b9d688.ktx2",
+            "normal": "textures/bronze-128-normal-4ab07de94c86e479.ktx2",
+            "orm": "textures/bronze-128-orm-30b5a4e71092e8df.ktx2"
+          },
+          "textureBytes": 65535,
+          "baseTextureBytes": 21845
+        }
+      ],
+      "collider": {
+        "file": "colliders/mirror-easel-bronze.json",
+        "boxes": 485,
+        "voxel": 0.175086,
+        "source": "mirror-easel-bronze.glb",
+        "sourceSha256": "ac421c862a56b842e6c977f7f2b34904896a18c6cc8f0e12190d7fc88e3b27c0",
+        "bytes": 24929,
+        "sha256": "8e5bacebb0529beacc69a3698591657ced0b1bff39f3fb2d954dafa219de9008"
+      }
+    },
+    "mirror-plinth-stone": {
+      "label": "十三米立镜 · 分层嵌槽石座",
+      "part": "mirror",
+      "material": "stone",
+      "pivot": [
+        0,
+        0.025,
+        0
+      ],
+      "dimensions": [
+        11.96,
+        1.735,
+        5.9
+      ],
+      "sizeMeters": 11.96,
+      "voxelMeters": 0.20620689655172414,
+      "lods": [
+        {
+          "file": "mirror-plinth-stone.glb",
+          "triangles": 3136,
+          "bytes": 94116,
+          "sha256": "ea4665992672bd7664a3d50256280e4b5cf65250f6e7224caaac77c35ece431f",
+          "sourceSha256": "7ce4742b58726609d4f33fef78b9cff2e76733ffeab184731b15bef579797c7f",
+          "bounds": {
+            "min": [
+              -5.980000019073486,
+              0.00025674134741160426,
+              -2.9501236093729335
+            ],
+            "max": [
+              5.980000019073486,
+              1.734743272957703,
+              2.9501236093729335
+            ],
+            "size": [
+              11.960000038146973,
+              1.7344865316102913,
+              5.900247218745867
+            ]
+          },
+          "dimensions": [
+            11.96,
+            1.735,
+            5.9
+          ],
+          "pivot": [
+            0,
+            0.025,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-1024-base-f1860d12e7102276.ktx2",
+            "normal": "textures/stone-1024-normal-c2ef7329a89e7e56.ktx2",
+            "orm": "textures/stone-1024-orm-0a6b11defa370fb8.ktx2"
+          },
+          "textureBytes": 4194303,
+          "baseTextureBytes": 1398101
+        },
+        {
+          "file": "mirror-plinth-stone-lod1.glb",
+          "triangles": 1200,
+          "bytes": 33236,
+          "sha256": "4915bcdb3b4e037e2e7210ddd041b61dbde67d1c00ee51b11e07f53e8baa45b0",
+          "sourceSha256": "024d8c11ab3a67e4d48b2ae856024f370336bae908b9f97f086b5a4874e6397f",
+          "bounds": {
+            "min": [
+              -5.980000019073486,
+              0.00025674134741160426,
+              -2.9501236093729335
+            ],
+            "max": [
+              5.980000019073486,
+              1.734743272957703,
+              2.9501236093729335
+            ],
+            "size": [
+              11.960000038146973,
+              1.7344865316102913,
+              5.900247218745867
+            ]
+          },
+          "dimensions": [
+            11.96,
+            1.735,
+            5.9
+          ],
+          "pivot": [
+            0,
+            0.025,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-512-base-9547d81f0c8f529d.ktx2",
+            "normal": "textures/stone-512-normal-3d457fbe336e166c.ktx2",
+            "orm": "textures/stone-512-orm-44daa3743ac4b2c1.ktx2"
+          },
+          "textureBytes": 1048575,
+          "baseTextureBytes": 349525
+        },
+        {
+          "file": "mirror-plinth-stone-lod2.glb",
+          "triangles": 108,
+          "bytes": 6748,
+          "sha256": "7902e5c9d2e6516a6a7a146cfabbccae4d979ee1b66eb4fd7f1a1ca1cbac912b",
+          "sourceSha256": "0d394528f8694a77ed26c9a6a78b8bba7f0245958c5f1797e295802930a1e817",
+          "bounds": {
+            "min": [
+              -5.980000019073486,
+              0.00025674134741160426,
+              -2.9501236093729335
+            ],
+            "max": [
+              5.980000019073486,
+              1.734743272957703,
+              2.9501236093729335
+            ],
+            "size": [
+              11.960000038146973,
+              1.7344865316102913,
+              5.900247218745867
+            ]
+          },
+          "dimensions": [
+            11.96,
+            1.735,
+            5.9
+          ],
+          "pivot": [
+            0,
+            0.025,
+            0
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/stone-256-base-a93c1f87e7ff0a8e.ktx2",
+            "normal": "textures/stone-256-normal-8de9f8813fe81fd4.ktx2",
+            "orm": "textures/stone-256-orm-eda27e8600e46f5f.ktx2"
+          },
+          "textureBytes": 262143,
+          "baseTextureBytes": 87381
+        }
+      ],
+      "collider": {
+        "file": "colliders/mirror-plinth-stone.json",
+        "boxes": 72,
+        "voxel": 0.206207,
+        "source": "mirror-plinth-stone.glb",
+        "sourceSha256": "ea4665992672bd7664a3d50256280e4b5cf65250f6e7224caaac77c35ece431f",
+        "bytes": 3562,
+        "sha256": "f239bbdcc71a67d65d5a0c003e7aef6214909925e0f12cde0e50b60a0804baf8"
+      }
+    },
+    "mirror-rim-clamps": {
+      "label": "十三米立镜 · 双侧抱缘铜爪",
+      "part": "mirror",
+      "material": "bronze",
+      "pivot": [
+        -0.00014,
+        1.45,
+        -0.17961
+      ],
+      "dimensions": [
+        11.59561,
+        2.90359,
+        2.95892
+      ],
+      "sizeMeters": 11.59561,
+      "voxelMeters": 0.1999243103448276,
+      "lods": [
+        {
+          "file": "mirror-rim-clamps.glb",
+          "triangles": 7520,
+          "bytes": 162676,
+          "sha256": "e0ed8dbcc6e4fff0387e2b53b86ad1fa2893f62de713e8d1ac874da04738c808",
+          "sourceSha256": "225e4b43bd958cfe4fc013e1880bf72971da784dde3d840953f2214ed37f80a7",
+          "bounds": {
+            "min": [
+              -5.797802448272705,
+              8.647339342360283e-7,
+              -1.479397755974245
+            ],
+            "max": [
+              5.797802448272705,
+              2.9035910065276624,
+              1.479397755974245
+            ],
+            "size": [
+              11.59560489654541,
+              2.903590141793728,
+              2.95879551194849
+            ]
+          },
+          "dimensions": [
+            11.59561,
+            2.90359,
+            2.95892
+          ],
+          "pivot": [
+            -0.00014,
+            1.45,
+            -0.17961
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            0
+          ],
+          "textures": {
+            "base": "textures/bronze-512-base-382f59facf6229a8.ktx2",
+            "normal": "textures/bronze-512-normal-440773d3c4564388.ktx2",
+            "orm": "textures/bronze-512-orm-53b35e768a8e08bc.ktx2"
+          },
+          "textureBytes": 1048575,
+          "baseTextureBytes": 349525
+        },
+        {
+          "file": "mirror-rim-clamps-lod1.glb",
+          "triangles": 2096,
+          "bytes": 56732,
+          "sha256": "bc2d2e35b4c2d5842868fd46d98489ca2990e560f092e67f241fbcbc65fd5900",
+          "sourceSha256": "ce9eaeb89528bd5d569073350dbd0ad2e38d65fbc4ce4d7ab759587a9802b387",
+          "bounds": {
+            "min": [
+              -5.797802448272705,
+              8.647339342360283e-7,
+              -1.461703727078488
+            ],
+            "max": [
+              5.797802448272705,
+              2.9035910065276624,
+              1.461703727078488
+            ],
+            "size": [
+              11.59560489654541,
+              2.903590141793728,
+              2.923407454156976
+            ]
+          },
+          "dimensions": [
+            11.59561,
+            2.90359,
+            2.92386
+          ],
+          "pivot": [
+            -0.00014,
+            1.45,
+            -0.19895
+          ],
+          "pivotOffset": [
+            0,
+            0,
+            -0.01934
+          ],
+          "textures": {
+            "base": "textures/bronze-256-base-4c7e69b20ec0074c.ktx2",
+            "normal": "textures/bronze-256-normal-b9b773f6eed97f55.ktx2",
+            "orm": "textures/bronze-256-orm-e936e8c3a76c85ac.ktx2"
+          },
+          "textureBytes": 262143,
+          "baseTextureBytes": 87381
+        },
+        {
+          "file": "mirror-rim-clamps-lod2.glb",
+          "triangles": 720,
+          "bytes": 23892,
+          "sha256": "df3dc31d1c46e828707e89d6f412164832ff2cd3f44128c4456d25042dfbb377",
+          "sourceSha256": "fe0278fc233d76e68d915e7e0c9132ada641da3b4a73cf1afecf177c49dacc15",
+          "bounds": {
+            "min": [
+              -5.791494369506836,
+              0.00011908447760267116,
+              -1.465769304676052
+            ],
+            "max": [
+              5.791494369506836,
+              2.9104479607341895,
+              1.465769304676052
+            ],
+            "size": [
+              11.582988739013672,
+              2.910328876256587,
+              2.931538609352104
+            ]
+          },
+          "dimensions": [
+            11.58299,
+            2.91057,
+            2.93117
+          ],
+          "pivot": [
+            0.00319,
+            1.45,
+            -0.1953
+          ],
+          "pivotOffset": [
+            0.00333,
+            0,
+            -0.01569
+          ],
+          "textures": {
+            "base": "textures/bronze-128-base-f9bb7855b5b9d688.ktx2",
+            "normal": "textures/bronze-128-normal-4ab07de94c86e479.ktx2",
+            "orm": "textures/bronze-128-orm-30b5a4e71092e8df.ktx2"
+          },
+          "textureBytes": 65535,
+          "baseTextureBytes": 21845
+        }
+      ],
+      "collider": {
+        "file": "colliders/mirror-rim-clamps.json",
+        "boxes": 128,
+        "voxel": 0.199924,
+        "source": "mirror-rim-clamps.glb",
+        "sourceSha256": "e0ed8dbcc6e4fff0387e2b53b86ad1fa2893f62de713e8d1ac874da04738c808",
+        "bytes": 6747,
+        "sha256": "817d20579030e6a51375ecc9d84edd5cf09feb3fffa472722c8fceb3ed4cf770"
+      }
+    }
+  },
+  "surfaces": {
+    "stone": {
+      "inputSha256": "3d934c15271318ccc130b7bc16d207362f95b2122d237032177a0499d9353405",
+      "source": "surfaces",
+      "lods": [
+        {
+          "level": 0,
+          "maps": {
+            "base": {
+              "file": "textures/stone-1024-base-f1860d12e7102276.ktx2",
+              "sha256": "f1860d12e7102276da5f38d4c2ddf7be7bfcc8b059b5e527ce9096da2c2638a2",
+              "bytes": 1136675,
+              "width": 1024,
+              "height": 1024
+            },
+            "normal": {
+              "file": "textures/stone-1024-normal-c2ef7329a89e7e56.ktx2",
+              "sha256": "c2ef7329a89e7e56408d5cf9fe09900472305755880c43fefae23057524995a0",
+              "bytes": 1218935,
+              "width": 1024,
+              "height": 1024
+            },
+            "orm": {
+              "file": "textures/stone-1024-orm-0a6b11defa370fb8.ktx2",
+              "sha256": "0a6b11defa370fb899cdb4a173b0eab3796ab06bf5d440a934cd8b2afcee0374",
+              "bytes": 879547,
+              "width": 1024,
+              "height": 1024
+            }
+          }
+        },
+        {
+          "level": 1,
+          "maps": {
+            "base": {
+              "file": "textures/stone-512-base-9547d81f0c8f529d.ktx2",
+              "sha256": "9547d81f0c8f529d94b1c95ec3a5d86d27bca3fccb946b631e5ba04a862d8b25",
+              "bytes": 93479,
+              "width": 512,
+              "height": 512
+            },
+            "normal": {
+              "file": "textures/stone-512-normal-3d457fbe336e166c.ktx2",
+              "sha256": "3d457fbe336e166c8e600ac26b7e7661a0095993d949d01b3fd8d436e33ff919",
+              "bytes": 282182,
+              "width": 512,
+              "height": 512
+            },
+            "orm": {
+              "file": "textures/stone-512-orm-44daa3743ac4b2c1.ktx2",
+              "sha256": "44daa3743ac4b2c14d3e4c8e77ba818851a9b2c69efc59b0b12352460d4de462",
+              "bytes": 209835,
+              "width": 512,
+              "height": 512
+            }
+          }
+        },
+        {
+          "level": 2,
+          "maps": {
+            "base": {
+              "file": "textures/stone-256-base-a93c1f87e7ff0a8e.ktx2",
+              "sha256": "a93c1f87e7ff0a8e58d66c43065b1baeec66806d0e123dd6b542af9641f0468b",
+              "bytes": 25089,
+              "width": 256,
+              "height": 256
+            },
+            "normal": {
+              "file": "textures/stone-256-normal-8de9f8813fe81fd4.ktx2",
+              "sha256": "8de9f8813fe81fd45b1bf0a679c0d71c0787234b2811e8b63d399f35ecec536d",
+              "bytes": 57571,
+              "width": 256,
+              "height": 256
+            },
+            "orm": {
+              "file": "textures/stone-256-orm-eda27e8600e46f5f.ktx2",
+              "sha256": "eda27e8600e46f5f383b85aa65853737c05604f7e3a4011a61fd6f77b6409e1f",
+              "bytes": 38031,
+              "width": 256,
+              "height": 256
+            }
+          }
+        }
+      ]
+    },
+    "wood": {
+      "inputSha256": "2482760cb9dc2deceade97ccc43279112908bc187af4a41270c7d14d7c63bd53",
+      "source": "surfaces",
+      "lods": [
+        {
+          "level": 0,
+          "maps": {
+            "base": {
+              "file": "textures/wood-512-base-a4a0cc74442a68da.ktx2",
+              "sha256": "a4a0cc74442a68da74650d17ee7953b7f8bfd69689e704de29941bd56fd1baca",
+              "bytes": 299790,
+              "width": 512,
+              "height": 512
+            },
+            "normal": {
+              "file": "textures/wood-512-normal-c74b63baa9d5aa16.ktx2",
+              "sha256": "c74b63baa9d5aa164ec8431928dde90b62b792564a94137a31e6155391ce984a",
+              "bytes": 268929,
+              "width": 512,
+              "height": 512
+            },
+            "orm": {
+              "file": "textures/wood-512-orm-8263544f6625b97a.ktx2",
+              "sha256": "8263544f6625b97a350f7895a7903d2d9cbf2fcb10bab6636e9e9c70175172eb",
+              "bytes": 228420,
+              "width": 512,
+              "height": 512
+            }
+          }
+        },
+        {
+          "level": 1,
+          "maps": {
+            "base": {
+              "file": "textures/wood-256-base-58e2b5b67a3b706b.ktx2",
+              "sha256": "58e2b5b67a3b706ba3db12c2b9fde3e5c1e015abc5974b21885d7eca5cdb2947",
+              "bytes": 26217,
+              "width": 256,
+              "height": 256
+            },
+            "normal": {
+              "file": "textures/wood-256-normal-104333ed3c57e761.ktx2",
+              "sha256": "104333ed3c57e761fae9f8a069ba29065217dd19b85a1d93a700a0f9856f50a9",
+              "bytes": 59572,
+              "width": 256,
+              "height": 256
+            },
+            "orm": {
+              "file": "textures/wood-256-orm-d63c385690c2e722.ktx2",
+              "sha256": "d63c385690c2e72289167101e1e9990bb9bd8b95445f6c2358d4b79c869e5faf",
+              "bytes": 57521,
+              "width": 256,
+              "height": 256
+            }
+          }
+        },
+        {
+          "level": 2,
+          "maps": {
+            "base": {
+              "file": "textures/wood-128-base-a0f4921bfc94861b.ktx2",
+              "sha256": "a0f4921bfc94861b5b95f98442a37748dcf8e1584917f048ff50a7c05cc6999b",
+              "bytes": 7158,
+              "width": 128,
+              "height": 128
+            },
+            "normal": {
+              "file": "textures/wood-128-normal-ee372b49d5e776a1.ktx2",
+              "sha256": "ee372b49d5e776a1d146d9af0ac4bca94425ae7f173b1bad079b2a005de70910",
+              "bytes": 14597,
+              "width": 128,
+              "height": 128
+            },
+            "orm": {
+              "file": "textures/wood-128-orm-0b4f62f347dc0b3b.ktx2",
+              "sha256": "0b4f62f347dc0b3bd4e78439986740975be4a48c629c5c3d12d1e75c94d114df",
+              "bytes": 15063,
+              "width": 128,
+              "height": 128
+            }
+          }
+        }
+      ]
+    },
+    "rock": {
+      "inputSha256": "af8696917c1b6e4ae03ef4908c9d04fe6fbee990b9569ac8c54b58a2b7a4d7a6",
+      "source": "surfaces",
+      "lods": [
+        {
+          "level": 0,
+          "maps": {
+            "base": {
+              "file": "textures/rock-1024-base-710cb8d29c600615.ktx2",
+              "sha256": "710cb8d29c6006155abb01a610027470ef37a38660d86bb85d7742436a5f41ea",
+              "bytes": 1110358,
+              "width": 1024,
+              "height": 1024
+            },
+            "normal": {
+              "file": "textures/rock-1024-normal-9af65b7198d4e228.ktx2",
+              "sha256": "9af65b7198d4e2289f54a799ca604285037d32df688d4a7a69c3433b2fdae287",
+              "bytes": 1300311,
+              "width": 1024,
+              "height": 1024
+            },
+            "orm": {
+              "file": "textures/rock-1024-orm-ca291eb88ba31d99.ktx2",
+              "sha256": "ca291eb88ba31d99fabeaf456b5ee6db0323065d3ea97364ccf89c21ec5f7088",
+              "bytes": 1042729,
+              "width": 1024,
+              "height": 1024
+            }
+          }
+        },
+        {
+          "level": 1,
+          "maps": {
+            "base": {
+              "file": "textures/rock-512-base-68e7f911e9ee66d1.ktx2",
+              "sha256": "68e7f911e9ee66d1a4b440c0a35086edd27e4e1852451c9adbea12e826b17c94",
+              "bytes": 91115,
+              "width": 512,
+              "height": 512
+            },
+            "normal": {
+              "file": "textures/rock-512-normal-29d0d3d8b2d63924.ktx2",
+              "sha256": "29d0d3d8b2d6392413d6df294122fc91d74a9424f447dae68ffb2110a5d95f41",
+              "bytes": 322331,
+              "width": 512,
+              "height": 512
+            },
+            "orm": {
+              "file": "textures/rock-512-orm-298ba880fbd86d2a.ktx2",
+              "sha256": "298ba880fbd86d2ad0b8fd5a9c2012697844bc2abc9ec35666f1324d9506dd2b",
+              "bytes": 258881,
+              "width": 512,
+              "height": 512
+            }
+          }
+        },
+        {
+          "level": 2,
+          "maps": {
+            "base": {
+              "file": "textures/rock-256-base-b89b31dff64d59c6.ktx2",
+              "sha256": "b89b31dff64d59c6264828e1e84337744bc623f9bd5f524bb13717f8c9df1b09",
+              "bytes": 26734,
+              "width": 256,
+              "height": 256
+            },
+            "normal": {
+              "file": "textures/rock-256-normal-ccc3b993fb7d45b2.ktx2",
+              "sha256": "ccc3b993fb7d45b2ef8730a9feab3d8b81b14e3e1df51183dedd92f4194c10c0",
+              "bytes": 80935,
+              "width": 256,
+              "height": 256
+            },
+            "orm": {
+              "file": "textures/rock-256-orm-26fdd34121e3c617.ktx2",
+              "sha256": "26fdd34121e3c617e16fce411d1a1eddfb42a1d98212310a7e76f7243b348b48",
+              "bytes": 66373,
+              "width": 256,
+              "height": 256
+            }
+          }
+        }
+      ]
+    },
+    "bronze": {
+      "inputSha256": "8569d5be005bb8331301448dbf131f4ee72c5f12c84ce37f165826895ed6ba3e",
+      "source": "surfaces",
+      "lods": [
+        {
+          "level": 0,
+          "maps": {
+            "base": {
+              "file": "textures/bronze-512-base-382f59facf6229a8.ktx2",
+              "sha256": "382f59facf6229a82ea4c915b18f93e68f2ca95200a9bd08c9c1f0296d91f0d5",
+              "bytes": 274666,
+              "width": 512,
+              "height": 512
+            },
+            "normal": {
+              "file": "textures/bronze-512-normal-440773d3c4564388.ktx2",
+              "sha256": "440773d3c45643880f4e58caf58499df62d25c66ae112f30c5b1b8a389f75b2c",
+              "bytes": 129816,
+              "width": 512,
+              "height": 512
+            },
+            "orm": {
+              "file": "textures/bronze-512-orm-53b35e768a8e08bc.ktx2",
+              "sha256": "53b35e768a8e08bc74ecc6b2336cc4187601808ca50150e6f9edf979bd4e07ef",
+              "bytes": 261576,
+              "width": 512,
+              "height": 512
+            }
+          }
+        },
+        {
+          "level": 1,
+          "maps": {
+            "base": {
+              "file": "textures/bronze-256-base-4c7e69b20ec0074c.ktx2",
+              "sha256": "4c7e69b20ec0074ca96bf20a4a4a834aab707af4830f14db56a627f169e62ef0",
+              "bytes": 25638,
+              "width": 256,
+              "height": 256
+            },
+            "normal": {
+              "file": "textures/bronze-256-normal-b9b773f6eed97f55.ktx2",
+              "sha256": "b9b773f6eed97f55410bdc4fcfd1242f6dc4fedf9e152a436e4df81f1251bbf9",
+              "bytes": 33196,
+              "width": 256,
+              "height": 256
+            },
+            "orm": {
+              "file": "textures/bronze-256-orm-e936e8c3a76c85ac.ktx2",
+              "sha256": "e936e8c3a76c85ac13cb6bd827ad7d47332d0d7b00b07c81839cab3c18298fa3",
+              "bytes": 74025,
+              "width": 256,
+              "height": 256
+            }
+          }
+        },
+        {
+          "level": 2,
+          "maps": {
+            "base": {
+              "file": "textures/bronze-128-base-f9bb7855b5b9d688.ktx2",
+              "sha256": "f9bb7855b5b9d6880d0586c90ad8024e7c9813e95cdfd2a7ac9fd970dc04a261",
+              "bytes": 7145,
+              "width": 128,
+              "height": 128
+            },
+            "normal": {
+              "file": "textures/bronze-128-normal-4ab07de94c86e479.ktx2",
+              "sha256": "4ab07de94c86e4790d0bf01935dd69cba0a4da4961d142a29419d1e6538a15f8",
+              "bytes": 7009,
+              "width": 128,
+              "height": 128
+            },
+            "orm": {
+              "file": "textures/bronze-128-orm-30b5a4e71092e8df.ktx2",
+              "sha256": "30b5a4e71092e8dfb82530a8ab72f484b78f5655926879d95b92085ef50762b3",
+              "bytes": 20426,
+              "width": 128,
+              "height": 128
+            }
+          }
+        }
+      ]
+    }
+  },
+  "generatedAt": "2026-12-10T09:41:15.127Z"
+}

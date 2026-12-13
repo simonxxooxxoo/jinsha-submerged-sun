@@ -1,0 +1,327 @@
+{
+  "generatedAt": "2026-12-11T17:17:50.735Z",
+  "source": "Nika Board 生成：视差层图 Nano Banana Pro / Nano Banana 3；演员片段 Seedance 2.5（纯绿底），用 tools/key-clip.mjs 抠像打包成“左彩色、右遮罩”的 H.264 MP4",
+  "layers": {
+    "fusang/far": {
+      "file": "fusang/far.webp",
+      "size": [
+        2048,
+        869
+      ],
+      "aspect": 2.3567318757192175,
+      "box": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    "fusang/mid": {
+      "file": "fusang/mid.webp",
+      "size": [
+        1865,
+        1873
+      ],
+      "aspect": 1.3333333333333333,
+      "box": [
+        0.1367,
+        0.0245,
+        0.8652,
+        1
+      ]
+    },
+    "fusang/near": {
+      "file": "fusang/near.webp",
+      "size": [
+        3072,
+        795
+      ],
+      "aspect": 2.4419713831478536,
+      "box": [
+        0,
+        0.368,
+        1,
+        1
+      ]
+    },
+    "rite/far": {
+      "file": "rite/far.webp",
+      "size": [
+        2048,
+        869
+      ],
+      "aspect": 2.3567318757192175,
+      "box": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    "rite/mid": {
+      "file": "rite/mid.webp",
+      "size": [
+        3072,
+        1582
+      ],
+      "aspect": 2.357636224098235,
+      "box": [
+        0,
+        0.086,
+        1,
+        1.3001
+      ]
+    },
+    "rite/near": {
+      "file": "rite/near.webp",
+      "size": [
+        3072,
+        691
+      ],
+      "aspect": 4.445730824891462,
+      "box": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    "invert/far": {
+      "file": "invert/far.webp",
+      "size": [
+        2048,
+        869
+      ],
+      "aspect": 2.3567318757192175,
+      "box": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    "invert/mid": {
+      "file": "invert/mid.webp",
+      "size": [
+        2690,
+        1116
+      ],
+      "aspect": 2.6189258312020463,
+      "box": [
+        0.0762,
+        0.0486,
+        0.9518,
+        1
+      ]
+    },
+    "invert/near": {
+      "file": "invert/near.webp",
+      "size": [
+        3072,
+        835
+      ],
+      "aspect": 2.357636224098235,
+      "box": [
+        0,
+        0.3592,
+        1,
+        1
+      ]
+    },
+    "dawn/far": {
+      "file": "dawn/far.webp",
+      "size": [
+        2048,
+        1115
+      ],
+      "aspect": 1.8367713004484305,
+      "box": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    "dawn/mid": {
+      "file": "dawn/mid.webp",
+      "size": [
+        4096,
+        1892
+      ],
+      "aspect": 2.3567318757192175,
+      "box": [
+        0,
+        0.2112,
+        1,
+        1.2998
+      ]
+    },
+    "dawn/near": {
+      "file": "dawn/near.webp",
+      "size": [
+        2560,
+        989
+      ],
+      "aspect": 1.4143646408839778,
+      "box": [
+        0,
+        0.4536,
+        1,
+        1
+      ]
+    }
+  },
+  "actors": {
+    "crow_idle": {
+      "file": "actors/crow_idle.mp4",
+      "size": [
+        854,
+        480
+      ],
+      "packed": [
+        1708,
+        480
+      ],
+      "fps": 24,
+      "duration": 4.76,
+      "box": [
+        0,
+        0.194,
+        0.734,
+        1
+      ],
+      "foot": 1,
+      "cropped": true,
+      "edges": [
+        "bottom",
+        "left"
+      ],
+      "bytes": 658400
+    },
+    "crow_fly": {
+      "file": "actors/crow_fly.mp4",
+      "size": [
+        854,
+        480
+      ],
+      "packed": [
+        1708,
+        480
+      ],
+      "fps": 24,
+      "duration": 6,
+      "box": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "foot": 1,
+      "cropped": true,
+      "edges": [
+        "top",
+        "bottom",
+        "left",
+        "right"
+      ],
+      "bytes": 1908437
+    },
+    "procession": {
+      "file": "actors/procession.mp4",
+      "size": [
+        1120,
+        480
+      ],
+      "packed": [
+        2240,
+        480
+      ],
+      "fps": 24,
+      "duration": 6,
+      "box": [
+        0.031,
+        0.111,
+        0.875,
+        0.926
+      ],
+      "foot": 0.926,
+      "cropped": false,
+      "edges": [],
+      "bytes": 1851082
+    },
+    "child": {
+      "file": "actors/child.mp4",
+      "size": [
+        854,
+        592
+      ],
+      "packed": [
+        1708,
+        592
+      ],
+      "fps": 24,
+      "duration": 8,
+      "box": [
+        0.109,
+        0.054,
+        0.813,
+        1
+      ],
+      "foot": 1,
+      "cropped": true,
+      "edges": [
+        "bottom"
+      ],
+      "bytes": 1284818,
+      "topPadding": 112
+    },
+    "priest": {
+      "file": "actors/priest.mp4",
+      "size": [
+        854,
+        480
+      ],
+      "packed": [
+        1708,
+        480
+      ],
+      "fps": 24,
+      "duration": 8,
+      "box": [
+        0.313,
+        0.056,
+        0.688,
+        1
+      ],
+      "foot": 1,
+      "cropped": true,
+      "edges": [
+        "bottom"
+      ],
+      "bytes": 996366
+    },
+    "diver": {
+      "file": "actors/diver.mp4",
+      "size": [
+        854,
+        480
+      ],
+      "packed": [
+        1708,
+        480
+      ],
+      "fps": 24,
+      "duration": 6,
+      "box": [
+        0.406,
+        0.056,
+        0.594,
+        0.944
+      ],
+      "foot": 0.944,
+      "cropped": false,
+      "edges": [],
+      "bytes": 693209
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "inputs": {
+    "raw/bronze-v2-512-normal.png": {
+      "source": "detail_surfaces.py / seed 274",
+      "sha256": "610cbaf878e1674e6465f359544893eed62614324662490d4b1c12b31498ef28"
+    },
+    "raw/bronze-v2-512-orm.png": {
+      "source": "detail_surfaces.py / seed 274",
+      "sha256": "177c94a2ffed1ca310641ddf1f195a27cc29f6d12b6b7a3531704a7846ac384c"
+    },
+    "raw/bronze-v2-512-base.png": {
+      "source": "detail_surfaces.py / seed 274",
+      "sha256": "54e46d57ca5aedb5626de81046ea40732ea46ba8c8bf070fbbcb6b0b16466bba"
+    },
+    "sources/rough_wood_arm_1k.png": {
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/rough_wood/rough_wood_arm_1k.png",
+      "sha256": "9522364862f900ec89e0789a7a7cb83e7ca88a1302bab250753d0e3b1228d7d2"
+    },
+    "sources/rough_wood_diff_1k.png": {
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/rough_wood/rough_wood_diff_1k.png",
+      "sha256": "28d3e4ec2307aa739feddd10532eb8c460f02f434dd327bbc4e663d454fb61bc"
+    },
+    "sources/rough_wood_nor_gl_1k.png": {
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/rough_wood/rough_wood_nor_gl_1k.png",
+      "sha256": "acd7cfd9ebb63baed0a31e144ee60bb98d4f2b244121a0836c4dc2b7829608c8"
+    },
+    "sources/nb-normal.jpg": {
+      "source": "Nika Board / run-20261210_172108-ef7606351d",
+      "sha256": "b5b75261bcc0d814f0124d6b535840e3c67485c830829c2a2a1a3ae3e2c0c044"
+    },
+    "sources/nb-base.jpg": {
+      "source": "Nika Board / run-20261210_171944-9d3b322400",
+      "sha256": "d028803443dc87c5d1953675f2d0bea741ba361bfc9e0ce6bbd6ebe8997311ed"
+    },
+    "sources/rock_face_03_arm_1k.png": {
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/rock_face_03/rock_face_03_arm_1k.png",
+      "sha256": "eaaa652739e6ba9374251cd639ba855885b189bfc0e80e1a15359b13eb10543a"
+    },
+    "sources/rock_face_03_diff_1k.png": {
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/rock_face_03/rock_face_03_diff_1k.png",
+      "sha256": "6f3be181a09c1489e9a355f86810bcfe5e43e4de9f9e21648cef51fa68220f91"
+    },
+    "sources/rock_face_03_nor_gl_1k.png": {
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/rock_face_03/rock_face_03_nor_gl_1k.png",
+      "sha256": "69cb133b4c6e7d046820bf5d1642dde3bbbaa56e5d4c889992ba251db8cf5218"
+    }
+  },
+  "excluded": [
+    "nb-depth.jpg"
+  ]
+}

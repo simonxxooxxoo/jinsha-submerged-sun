@@ -1,0 +1,360 @@
+{
+  "generator": "Tripo Studio texture_model on an imported mesh (mesh: Tripo HD, PICO 泪海 eel)",
+  "generatedAt": "2026-12-08T10:19:19.015Z",
+  "assets": {
+    "bronze-giant-fish": {
+      "label": "青铜巨鱼",
+      "category": "creature",
+      "license": "项目自有：概念图由 Nika Board（gemini-3-pro-image）生成，网格由 Tripo HD 生成，底色贴图由 Tripo 重新生成后在本工具里做了青铜校色（见 grade）；无第三方素材",
+      "grade": {
+        "note": "本地青铜校色（tools/build-giant-fish.mjs gradeBronze）：Tripo 原贴图偏白灰绿、无金属度；按亮度重映射为绿锈 / 露铜 / 棕金并重写金属粗糙图。--raw 输出原贴图。",
+        "gold": [
+          160,
+          118,
+          56
+        ],
+        "brown": [
+          84,
+          62,
+          34
+        ],
+        "dark": [
+          24,
+          22,
+          17
+        ],
+        "patinaDeep": [
+          24,
+          44,
+          35
+        ],
+        "patinaLight": [
+          74,
+          112,
+          88
+        ],
+        "bandStart": 0.7,
+        "bandEnd": 0.88,
+        "darkStart": 0.18,
+        "darkEnd": 0.38,
+        "metal": {
+          "gold": 0.92,
+          "brown": 0.78,
+          "dark": 0.6,
+          "patina": 0.12
+        },
+        "roughness": {
+          "gold": 0.36,
+          "brown": 0.5,
+          "dark": 0.55,
+          "patina": 0.86
+        }
+      },
+      "masterTriangles": 1931083,
+      "pose": {
+        "axis": {
+          "forward": "+X (snout)",
+          "up": "+Y (back)",
+          "side": "±Z"
+        },
+        "length": 1,
+        "pivot": "bounding-box centre at origin; snout at x = +0.5, tail tip at x = -0.5",
+        "bounds": {
+          "min": [
+            -0.5,
+            -0.1751,
+            -0.1365
+          ],
+          "max": [
+            0.5,
+            0.1751,
+            0.1409
+          ]
+        },
+        "sourceLength": 1,
+        "turnedAround": true,
+        "straightened": {
+          "bins": 40,
+          "maxMidlineShift": 0.1454
+        },
+        "endWidths": {
+          "minusX": 0.1807,
+          "plusX": 0.0697
+        }
+      },
+      "swim": {
+        "method": "spine bend in the vertex shader (Catmull-Rom through K points, as PICO BEND_V) + eel travelling wave on the spine points",
+        "axis": "+X",
+        "spinePoints": 14,
+        "lengthMeters": 64,
+        "stretchAlongLength": 1.15,
+        "beatPeriodSeconds": 8,
+        "waveNumber": 7.5,
+        "pico": {
+          "lengthMeters": 50,
+          "stretchAlongLength": 1.3,
+          "speed": 2.1,
+          "laneRadius": 92,
+          "depth": -15,
+          "phaseRate": 0.9
+        }
+      },
+      "lods": [
+        {
+          "file": "bronze-giant-fish.glb",
+          "triangles": 150000,
+          "bytes": 7826560,
+          "sha256": "4562b721106c27bf4e2347ed8793243804699fe1fa358221cea803befd064b14",
+          "textures": [
+            {
+              "name": "extracted_normal_tripo_node_b8ca348d-10de-4e80-b75e-60243",
+              "size": [
+                4096,
+                4096
+              ],
+              "bytes": 2571104,
+              "format": "image/ktx2"
+            },
+            {
+              "name": "tripo_rgb_01a25510-6376-76c5-aafd-8534491b357b",
+              "size": [
+                4096,
+                4096
+              ],
+              "bytes": 3361248,
+              "format": "image/ktx2"
+            },
+            {
+              "name": "tripo_node_b8ca348d-10de-4e80-b75e-60243_metallic-tripo_node_b8ca348d-10de-4e80-b75e-60243_roughness",
+              "size": [
+                2048,
+                2048
+              ],
+              "bytes": 530885,
+              "format": "image/ktx2"
+            }
+          ],
+          "maps": {
+            "baseColor": true,
+            "normal": true,
+            "metallicRoughness": true,
+            "occlusion": false
+          }
+        },
+        {
+          "file": "bronze-giant-fish-lod1.glb",
+          "triangles": 29971,
+          "bytes": 3965076,
+          "sha256": "cfe1bdaeef7830651875dc7412af0edb8ab77d2df1b243660294dd9c551b0675",
+          "textures": [
+            {
+              "name": "extracted_normal_tripo_node_b8ca348d-10de-4e80-b75e-60243",
+              "size": [
+                2048,
+                2048
+              ],
+              "bytes": 2615269,
+              "format": "image/ktx2"
+            },
+            {
+              "name": "tripo_rgb_01a25510-6376-76c5-aafd-8534491b357b",
+              "size": [
+                2048,
+                2048
+              ],
+              "bytes": 880719,
+              "format": "image/ktx2"
+            },
+            {
+              "name": "tripo_node_b8ca348d-10de-4e80-b75e-60243_metallic-tripo_node_b8ca348d-10de-4e80-b75e-60243_roughness",
+              "size": [
+                1024,
+                1024
+              ],
+              "bytes": 142041,
+              "format": "image/ktx2"
+            }
+          ],
+          "maps": {
+            "baseColor": true,
+            "normal": true,
+            "metallicRoughness": true,
+            "occlusion": false
+          }
+        }
+      ]
+    },
+    "bronze-predator-fish": {
+      "label": "青铜巨鱼 · 掠食者",
+      "category": "creature",
+      "license": "项目自有：概念图由 Nika Board（gemini-3-pro-image）生成，网格由 Tripo HD 生成，底色贴图由 Tripo 重新生成后在本工具里做了青铜校色（见 grade）；无第三方素材",
+      "files": [
+        "bronze-predator-fish.glb",
+        "bronze-predator-fish-lod1.glb",
+        "bronze-predator-fish-lod2.glb"
+      ],
+      "triangles": [
+        150000,
+        30000,
+        2998
+      ],
+      "textures": [
+        {
+          "baseColor": [
+            4096,
+            4096
+          ],
+          "normal": [
+            2048,
+            2048
+          ],
+          "orm": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "baseColor": [
+            2048,
+            2048
+          ],
+          "normal": [
+            2048,
+            2048
+          ],
+          "orm": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "baseColor": [
+            512,
+            512
+          ],
+          "normal": [
+            512,
+            512
+          ],
+          "orm": [
+            512,
+            512
+          ]
+        }
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "file": "bronze-predator-fish.glb",
+          "triangles": 150000,
+          "vertices": 143673,
+          "bytes": 9698040,
+          "sha256": "4265554963bfe3f49637882563b8ed5cf0586f699c3cf87d3a303a0e1a518e30",
+          "textures": [
+            {
+              "name": "base-4096",
+              "size": [
+                4096,
+                4096
+              ],
+              "bytes": 2485431,
+              "format": "image/ktx2"
+            },
+            {
+              "name": "normal-4096",
+              "size": [
+                2048,
+                2048
+              ],
+              "bytes": 2151569,
+              "format": "image/ktx2"
+            },
+            {
+              "name": "orm-4096",
+              "size": [
+                2048,
+                2048
+              ],
+              "bytes": 617429,
+              "format": "image/ktx2"
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "file": "bronze-predator-fish-lod1.glb",
+          "triangles": 30000,
+          "vertices": 36834,
+          "bytes": 5165716,
+          "sha256": "1e57b732e6988498e3f005def957b1301d6292916617bbd6fb45c696e7bd4b2f",
+          "textures": [
+            {
+              "name": "base-2048",
+              "size": [
+                2048,
+                2048
+              ],
+              "bytes": 776647,
+              "format": "image/ktx2"
+            },
+            {
+              "name": "normal-2048",
+              "size": [
+                2048,
+                2048
+              ],
+              "bytes": 2577549,
+              "format": "image/ktx2"
+            },
+            {
+              "name": "orm-2048",
+              "size": [
+                2048,
+                2048
+              ],
+              "bytes": 619993,
+              "format": "image/ktx2"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "file": "bronze-predator-fish-lod2.glb",
+          "triangles": 2998,
+          "vertices": 3744,
+          "bytes": 559652,
+          "sha256": "51f96938ac3c9b880ee2d68307eb838893e6b6ef14a0e0d1d8c816187303878e",
+          "textures": [
+            {
+              "name": "base-512",
+              "size": [
+                512,
+                512
+              ],
+              "bytes": 92379,
+              "format": "image/ktx2"
+            },
+            {
+              "name": "normal-512",
+              "size": [
+                512,
+                512
+              ],
+              "bytes": 293936,
+              "format": "image/ktx2"
+            },
+            {
+              "name": "orm-512",
+              "size": [
+                512,
+                512
+              ],
+              "bytes": 54542,
+              "format": "image/ktx2"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
