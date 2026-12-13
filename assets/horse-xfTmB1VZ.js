@@ -1,5 +1,5 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/sculpt-C5WciWQl.js","assets/sculpt-Cmngo0-p.js","assets/three.core-Ciyd7U8o.js","assets/profile-D6wfX6Ch.js"])))=>i.map(i=>d[i]);
-import{t as e}from"./preload-helper-DA47V38c.js";import{At as t,Nt as n,Ot as r,nn as i,q as a}from"./three.core-Ciyd7U8o.js";var o=`
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/sculpt-DfFzo7Xy.js","assets/sculpt-Cc89lgCl.js","assets/three.core-B6YkZBRj.js","assets/profile-D6wfX6Ch.js"])))=>i.map(i=>d[i]);
+import{t as e}from"./preload-helper-DA47V38c.js";import{At as t,Nt as n,Ot as r,nn as i,q as a}from"./three.core-B6YkZBRj.js";var o=`
 attribute vec4 aMetal,aSwim;
 varying vec4 vMetal;
 varying vec3 vLocal;
@@ -78,7 +78,7 @@ vec3 swim(vec3 p) {
     outgoingLight+=vec3(.032,.132,.087)*(.65+.56*abs(dot(normal,normalize(vViewPosition))));
   #endif
   #include <opaque_fragment>
-`;async function u({map:u,geometries:d}={}){let f=performance.now(),[p,m]=d??(await e(async()=>{let{sculpt:e}=await import(`./sculpt-C5WciWQl.js`);return{sculpt:e}},__vite__mapDeps([0,1,2,3]))).sculpt(),h={uPhase:{value:0},uMinerals:{value:u}};function g(e,t){return e.onBeforeCompile=e=>{Object.assign(e.uniforms,h),e.vertexShader=o+e.vertexShader.replace(`#include <begin_vertex>`,`vec3 transformed=swim(position); vMetal=aMetal;vLocal=position;`),t!==`depth`&&(e.vertexShader=e.vertexShader.replace(`#include <beginnormal_vertex>`,`
+`;async function u({map:u,geometries:d}={}){let f=performance.now(),[p,m]=d??(await e(async()=>{let{sculpt:e}=await import(`./sculpt-DfFzo7Xy.js`);return{sculpt:e}},__vite__mapDeps([0,1,2,3]))).sculpt(),h={uPhase:{value:0},uMinerals:{value:u}};function g(e,t){return e.onBeforeCompile=e=>{Object.assign(e.uniforms,h),e.vertexShader=o+e.vertexShader.replace(`#include <begin_vertex>`,`vec3 transformed=swim(position); vMetal=aMetal;vLocal=position;`),t!==`depth`&&(e.vertexShader=e.vertexShader.replace(`#include <beginnormal_vertex>`,`
         vec3 axis=abs(normal.x)<.82?vec3(1.,0.,0.):vec3(0.,1.,0.);
         vec3 p=normalize(cross(axis,normal)),q=cross(normal,p);
         vec3 centre=swim(position);
