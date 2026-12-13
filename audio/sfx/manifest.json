@@ -12,15 +12,6 @@
       "sha256": "ecb68fbf420b533d691e5e3d2203df80c61a5be53bf73f29e3152c77b686d28f"
     },
     {
-      "id": "amb_underwater_deep",
-      "group": "amb_underwater_deep",
-      "file": "amb_underwater_deep.mp3",
-      "duration": 26.044,
-      "loop": true,
-      "status": "game-mix",
-      "sha256": "471596803c3e9ed5d3b9ae9cc9de32078dc1c544dc31b569c4cf550c32d88266"
-    },
-    {
       "id": "amb_swim_rush",
       "group": "amb_swim_rush",
       "file": "amb_swim_rush.mp3",
