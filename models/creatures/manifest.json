@@ -248,8 +248,8 @@
           "file": "bronze-predator-fish.glb",
           "triangles": 150000,
           "vertices": 143673,
-          "bytes": 9698040,
-          "sha256": "4265554963bfe3f49637882563b8ed5cf0586f699c3cf87d3a303a0e1a518e30",
+          "bytes": 9250132,
+          "sha256": "47553ed4eb5f8f9f875a0f0c18ed0a6bbd68be9a27b0f878ab2b4557f4663b01",
           "textures": [
             {
               "name": "base-4096",
@@ -266,7 +266,7 @@
                 2048,
                 2048
               ],
-              "bytes": 2151569,
+              "bytes": 1703642,
               "format": "image/ktx2"
             },
             {
@@ -285,8 +285,8 @@
           "file": "bronze-predator-fish-lod1.glb",
           "triangles": 30000,
           "vertices": 36834,
-          "bytes": 5165716,
-          "sha256": "1e57b732e6988498e3f005def957b1301d6292916617bbd6fb45c696e7bd4b2f",
+          "bytes": 4639876,
+          "sha256": "0725bacadb68fad2c320b9d147fc2a4e0a36e2d37236ef694b9acc4d3adee265",
           "textures": [
             {
               "name": "base-2048",
@@ -303,7 +303,7 @@
                 2048,
                 2048
               ],
-              "bytes": 2577549,
+              "bytes": 2051690,
               "format": "image/ktx2"
             },
             {
