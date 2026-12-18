@@ -1,4 +1,4 @@
-import{a as e,c as t,u as n}from"./sunbirdArt-D5Z768x-.js";var r=`/jinsha-submerged-sun/assets/inscription-CZahWMSS.webp`,i=`/jinsha-submerged-sun/assets/inscription-normal-ik_g2jYO.webp`,a=`/jinsha-submerged-sun/assets/deep-Dhb7-tq3.webp`,o=`#version 300 es
+import{a as e,c as t,u as n}from"./sunbirdArt-BhcyxlO5.js";var r=`/jinsha-submerged-sun/assets/inscription-CZahWMSS.webp`,i=`/jinsha-submerged-sun/assets/inscription-normal-ik_g2jYO.webp`,a=`/jinsha-submerged-sun/assets/deep-Dhb7-tq3.webp`,o=`#version 300 es
 out vec2 screen;
 void main() {
   vec2 p = vec2(float((gl_VertexID << 1) & 2), float(gl_VertexID & 2));
